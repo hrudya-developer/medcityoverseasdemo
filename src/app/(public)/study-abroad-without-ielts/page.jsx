@@ -179,7 +179,7 @@ export default async function WithoutIeltsPage() {
                     You can study abroad without IELTS in many cases, but you still prove your English. The UK lets universities assess degree level students themselves to CEFR B2. Ireland and Australia accept other tests such as PTE Academic, TOEFL iBT or Duolingo (Ireland). Germany&apos;s English taught programmes usually ask for English, not German. Always check the visa rules as well as the university&apos;s.
                 </QuickAnswer>
 
-                <QuestionAnswer
+                <QuestionAnswer className="py-0!"
                     eyebrow="The short answer"
                     question="What does study abroad without IELTS really mean?"
                     answer="It means proving your English another way. That can be a different test such as PTE Academic, TOEFL iBT or Duolingo, an English assessment run by the university, or a waiver based on earlier study in English. The university decides admission, but the visa has its own English rules, and a university waiver does not always satisfy them."
@@ -572,7 +572,7 @@ export default async function WithoutIeltsPage() {
                     intro="English rules change. These are the official pages behind this guide, checked on 24 October 2026."
                 />
 
-                <RelatedLinks
+                <RelatedLinks className="mt-12"
                     links={[
                         { href: "/universities", title: "All universities", text: "Browse every university we list." },
                         { href: "/study-abroad-after-12th", title: "Study abroad after 12th", text: "Degree and vocational routes for Class 12 students." },

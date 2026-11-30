@@ -177,7 +177,7 @@ export default async function AddOnServicesPage() {
                 }
                 beforeFaq={
                     <QuestionAnswer
-                        className="py-14"
+                        className="py-10"
                         eyebrow="Add-on services"
                         question="What are study abroad add-on services?"
                         answer="Add-on services are extra help around your university application. Medcity Overseas can help you write your statement of purpose, understand education loans, prepare for a visa interview and sort out travel essentials such as a travel card, an international SIM and flight tickets. You choose only the services you need."
@@ -192,7 +192,7 @@ export default async function AddOnServicesPage() {
                 afterFaq={
                     <>
                         <OfficialSources
-                            className="pb-12"
+                            className="pb-12 shadow-sm"
                             links={[
                                 {
                                     label: "Passport Seva (Ministry of External Affairs)",
