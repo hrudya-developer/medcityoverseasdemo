@@ -243,7 +243,7 @@ export default function LogoutButton() {
 
                 bg-black/[0.08]
 
-                p-3
+                p-2
 
                 backdrop-blur-2xl
 
@@ -296,6 +296,8 @@ export default function LogoutButton() {
                     flex
                     w-full
                     items-center
+                    justify-center
+                    p-2
 
                     overflow-hidden
 
@@ -330,9 +332,6 @@ export default function LogoutButton() {
 
                     disabled:pointer-events-none
                     disabled:opacity-50
-
-                    md:justify-center
-                    md:p-2
 
                     xl:justify-start
                     xl:gap-3
@@ -442,7 +441,7 @@ export default function LogoutButton() {
 
                         text-left
 
-                        md:hidden
+                        hidden
 
                         xl:block
                     "

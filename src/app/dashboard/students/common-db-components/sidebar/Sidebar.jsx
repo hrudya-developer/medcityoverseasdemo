@@ -36,7 +36,7 @@ export default function Sidebar({
                 z-50
 
                 flex
-                w-[292px]
+                w-[112px]
                 flex-col
 
                 overflow-hidden
@@ -169,7 +169,7 @@ function SidebarBackground() {
                     absolute
                     inset-0
 
-                    bg-[linear-gradient(155deg,#000000_0%,#111322_52%,#301226_83%,#081323_100%)]
+                    bg-[linear-gradient(155deg,#000_0%,#000000_48%,#631a33_78%,#000000_100%)]
                 "
             />
 
@@ -306,7 +306,7 @@ function SidebarHeader({
 
                 bg-white/[0.025]
 
-                px-5
+                px-2
 
                 backdrop-blur-xl
 
@@ -318,7 +318,7 @@ function SidebarHeader({
             "
         >
             {/* Full logo */}
-            <div className="md:hidden xl:block">
+            <div className="hidden xl:block">
                 <Image
                     src="/logo.png"
                     alt="Medcity Study Abroad"
@@ -333,32 +333,30 @@ function SidebarHeader({
             {/* Compact logo */}
             <div
                 className="
-                    hidden
-
-                    md:grid
+                    grid
+                    h-10
+                    w-10
+                    place-items-center
+                    rounded-[14px]
+                    border
+                    border-white/[0.18]
+                    bg-gradient-to-br
+                    from-[#ff8eb2]
+                    via-[#c01f53]
+                    to-[#68183d]
+                    shadow-[0_12px_30px_rgba(192,31,83,0.28)]
                     md:h-12
                     md:w-12
-                    md:place-items-center
-
-                    md:rounded-[17px]
-
-                    md:border
-                    md:border-white/[0.12]
-
-                    md:bg-white/[0.07]
-
-                    md:text-lg
-                    md:font-black
-                    md:text-white
-
-                    md:shadow-[inset_0_1px_0_rgba(255,255,255,0.12),0_12px_30px_rgba(0,0,0,0.28)]
-
-                    md:backdrop-blur-xl
-
                     xl:hidden
                 "
             >
-                M
+                <Image
+                    src="/logo-sidebar.png"
+                    alt="Medcity Study Abroad"
+                    width={53}
+                    height={53}
+                    className="h-8 w-8 object-contain md:h-10 md:w-10"
+                />
             </div>
 
 
@@ -421,11 +419,10 @@ function WorkspaceLabel() {
     return (
         <div
             className="
+                hidden
                 px-5
                 pb-2
                 pt-5
-
-                md:hidden
 
                 xl:block
             "

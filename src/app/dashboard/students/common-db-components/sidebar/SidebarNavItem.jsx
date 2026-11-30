@@ -27,6 +27,11 @@ export default function SidebarNavItem({
                         ? `${label} (${count})`
                         : label
                 }
+                title={
+                    hasCount
+                        ? `${label} (${count})`
+                        : label
+                }
                 onClick={(event) => {
                     if (href === "#") {
                         event.preventDefault();
@@ -40,9 +45,12 @@ export default function SidebarNavItem({
                     flex
                     min-h-[52px]
                     items-center
+                    justify-center
                     overflow-hidden
                     rounded-[16px]
                     border
+                    px-0
+                    py-2
                     transition-all
                     duration-200
 
@@ -94,7 +102,6 @@ export default function SidebarNavItem({
                             to-[#ff9b42]
                             shadow-[0_0_14px_rgba(255,198,66,0.78)]
 
-                            md:hidden
                             xl:block
                         "
                     />
@@ -151,7 +158,6 @@ export default function SidebarNavItem({
                                 absolute
                                 -right-1
                                 -top-1
-                                hidden
                                 h-2.5
                                 w-2.5
                                 rounded-full
@@ -160,7 +166,6 @@ export default function SidebarNavItem({
                                 bg-[#ffd958]
                                 shadow-[0_0_9px_rgba(255,217,88,0.85)]
 
-                                md:block
                                 xl:hidden
                             "
                         />
@@ -174,8 +179,6 @@ export default function SidebarNavItem({
                                 absolute
                                 -bottom-1
                                 -right-1
-
-                                hidden
 
                                 min-w-[18px]
                                 items-center
@@ -197,7 +200,7 @@ export default function SidebarNavItem({
 
                                 shadow-[0_4px_12px_rgba(192,31,83,0.38)]
 
-                                md:inline-flex
+                                inline-flex
                                 xl:hidden
                             "
                         >
@@ -216,7 +219,7 @@ export default function SidebarNavItem({
                         font-semibold
                         tracking-[-0.01em]
 
-                        md:hidden
+                        hidden
                         xl:flex
                         xl:items-center
                         xl:gap-1.5
@@ -253,7 +256,7 @@ export default function SidebarNavItem({
                         transition-all
                         duration-200
 
-                        md:hidden
+                        hidden
                         xl:block
 
                         ${
@@ -281,7 +284,6 @@ export default function SidebarNavItem({
                     top-1/2
                     z-[100]
 
-                    hidden
                     -translate-y-1/2
                     translate-x-1
 
@@ -308,7 +310,7 @@ export default function SidebarNavItem({
                     group-hover/nav:translate-x-0
                     group-hover/nav:opacity-100
 
-                    md:block
+                    block
                     xl:hidden
                 "
             >
