@@ -26,14 +26,15 @@ const WHATSAPP_LINK = "https://wa.me/919072982555";
 /* Images uploaded in the admin are optimised by Next.js; older images on
    the previous server are shown as they are, so the site never fetches
    them server-side. */
-function PostImage({ src, alt, className, sizes, priority = false }) {
+function PostImage({ src, alt, className, sizes, fetchPriority }) {
   return (
     <Image
       src={src}
       alt={alt}
       fill
       sizes={sizes}
-      priority={priority}
+      loading={fetchPriority === "high" ? "eager" : undefined}
+      fetchPriority={fetchPriority}
       unoptimized={!src.startsWith("/media/")}
       className={className}
     />
@@ -380,7 +381,7 @@ export default function BlogArticle({ post, related, replacementBody = null, sou
                 <PostImage
                   src={post.cover}
                   alt={post.coverAlt}
-                  priority
+                  fetchPriority="high"
                   sizes="(max-width: 1152px) 100vw, 1104px"
                   className="object-cover"
                 />

@@ -270,7 +270,7 @@ export default function AddOnServicesClient({
 
             <section
                 aria-labelledby="all-services-heading"
-                className="relative overflow-hidden bg-gradient-to-b from-white via-slate-50 to-primary/[0.04] px-4 py-16 lg:px-8 lg:py-20"
+                className="relative overflow-hidden bg-gradient-to-b from-white via-slate-50 to-primary/[0.04] px-4 py-12 lg:px-8 lg:py-20"
             >
                 <BackgroundDecorations />
 
@@ -612,7 +612,7 @@ function ServicesCTA() {
     return (
         <section
             aria-labelledby="services-cta-heading"
-            className="container mx-auto max-w-7xl px-4 py-16 lg:px-8 lg:py-20"
+            className="container mx-auto max-w-7xl px-4 py-12 lg:px-8 lg:py-12"
         >
             <div
                 className="relative overflow-hidden rounded-[36px] bg-gradient-to-r from-secondary via-[#235f96] to-primary px-6 py-12 text-center text-white shadow-[0_24px_70px_rgba(15,23,42,0.18)] sm:px-10"

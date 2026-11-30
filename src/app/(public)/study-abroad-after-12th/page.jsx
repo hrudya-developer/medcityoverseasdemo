@@ -588,7 +588,7 @@ export default async function AfterTwelfthPage() {
                         { label: "Make it in Germany: training visa", href: SRC.training, note: "The visa for vocational training." },
                     ]}
                     intro="Admission and visa rules change. These are the official pages behind this guide, checked on 24 October 2026."
-                    className="!my-0"
+                    className="!my-0 !pb-10"
                 />
 
                 <RelatedLinks
@@ -598,7 +598,7 @@ export default async function AfterTwelfthPage() {
                         { href: "/scholarships-for-indian-students", title: "Scholarships for Indian students", text: "University and government scholarships." },
                         { href: "/study-in-germany", title: "Study in Germany", text: "All our Germany programmes." },
                     ]}
-                    className="!my-0 rounded-[2rem] border border-rose-100/80 bg-gradient-to-br from-white via-rose-50/70 to-sky-50/60 !px-5 !py-8 shadow-[0_20px_60px_rgba(15,23,42,0.06)] ring-1 ring-white/80 sm:!px-8 sm:!py-10"
+                    className="!my-5 rounded-[2rem] border border-rose-100/80 bg-gradient-to-br from-white via-rose-50/70 to-sky-50/60 !px-5 !py-8 shadow-[0_20px_60px_rgba(15,23,42,0.06)] ring-1 ring-white/80 sm:!px-8 sm:!py-10"
                 />
 
                 <ContactBand />
