@@ -168,9 +168,9 @@ export default async function EventPage({ params }) {
                     </ol>
                 </nav>
 
-                <div className="mt-6 grid gap-8 lg:mt-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-12">
+                <div className="mt-6 grid gap-8 lg:mt-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-5">
                     {event.poster && (
-                        <div className="mx-auto w-full max-w-md lg:max-w-none">
+                        <div className="mx-auto w-full max-w-md lg:max-w-none shadow-xs">
                             <Image
                                 src={event.poster}
                                 unoptimized={/^https?:/i.test(event.poster)}
@@ -184,7 +184,7 @@ export default async function EventPage({ params }) {
                         </div>
                     )}
 
-                    <div className="min-w-0">
+                    <div className="min-w-0 shadow-xs bg-blue-50/75 rounded-3xl p-10">
                         <p className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1.5 text-xs font-bold uppercase tracking-[0.12em] text-primary">
                             {online ? <Video className="size-4" aria-hidden="true" /> : <MapPin className="size-4" aria-hidden="true" />}
                             {event.isPast ? "Past event" : online ? "Online event" : "In person event"}

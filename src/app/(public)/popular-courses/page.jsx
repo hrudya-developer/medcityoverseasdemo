@@ -297,7 +297,7 @@ export default async function PopularCoursesPage() {
                     <StudyTabContent />
                 </section>
 
-                <div className="space-y-14 py-12">
+                <div className="space-y-14 py-10">
                     <QuestionAnswer
                         eyebrow="Choosing a course"
                         question="How do you choose a popular study abroad course?"

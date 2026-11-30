@@ -10,7 +10,7 @@ import { ArrowRight, BookOpen, Building2, ChevronRight, GraduationCap, MapPin } 
 
 function Stat({ icon: Icon, value, label }) {
     return (
-        <div className="rounded-2xl border border-slate-200 bg-white p-5">
+        <div className="rounded-2xl bg-[#fd86861f]/50 p-5 shadow-xs border border-blue-100/50">
             <Icon size={20} className="text-primary" aria-hidden="true" />
             <p className="mt-3 text-2xl font-black text-slate-900">{value}</p>
             <p className="text-sm text-slate-500">{label}</p>
@@ -28,7 +28,7 @@ export default function CountryFacts({ countryName, countrySlug, facts, faqs }) 
     return (
         <section className="bg-slate-50 py-14 sm:py-16" aria-labelledby="country-facts-heading">
             <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-                <h2 id="country-facts-heading" className="text-2xl font-black text-secondary sm:text-3xl">
+                <h2 id="country-facts-heading" className="text-3xl font-black text-darkPrimary sm:text-4xl">
                     Studying in {countryName}: key facts
                 </h2>
                 <p className="mt-3 max-w-3xl leading-7 text-slate-600">
@@ -53,7 +53,7 @@ export default function CountryFacts({ countryName, countrySlug, facts, faqs }) 
                         <h3 className="font-bold text-slate-900">Most common course durations</h3>
                         <ul className="mt-3 flex flex-wrap gap-2">
                             {facts.durations.map((duration) => (
-                                <li key={duration.name} className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm text-slate-700">
+                                <li key={duration.name} className="rounded-full border border-slate-200 bg-blue-50 px-3 py-1.5 text-sm text-slate-700">
                                     {duration.name} <span className="text-slate-400">({duration.count} {duration.count === 1 ? "course" : "courses"})</span>
                                 </li>
                             ))}
@@ -66,7 +66,7 @@ export default function CountryFacts({ countryName, countrySlug, facts, faqs }) 
                         <h3 className="font-bold text-slate-900">Cities with the most universities</h3>
                         <ul className="mt-3 flex flex-wrap gap-2">
                             {facts.cities.map((city) => (
-                                <li key={city.name} className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm text-slate-700">
+                                <li key={city.name} className="rounded-full border border-slate-200 bg-purple-50 px-3 py-1.5 text-sm text-slate-700">
                                     {city.name} <span className="text-slate-400">({city.count})</span>
                                 </li>
                             ))}
@@ -90,8 +90,8 @@ export default function CountryFacts({ countryName, countrySlug, facts, faqs }) 
                 </div>
 
                 {faqs.length > 0 && (
-                    <div className="mt-12">
-                        <h2 className="text-2xl font-black text-secondary sm:text-3xl">
+                    <div className="mt-20">
+                        <h2 className="text-3xl font-black text-darkPrimary sm:text-4xl">
                             Universities in {countryName}: questions students ask
                         </h2>
                         <div className="mt-6 divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white">
