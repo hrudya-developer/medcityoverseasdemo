@@ -287,8 +287,7 @@ const Topbar = () => {
                     />
 
                     <ActionCard
-                        external
-                        href="https://medcityacademy.com/courses/"
+                        href="/courses-at-medcity"
                         icon={
                             <Languages
                                 size={16}

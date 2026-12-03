@@ -7,7 +7,7 @@ const CoreValues = () => {
     return (
         <section
             aria-labelledby="core-values-heading"
-            className="bg-gradient-to-b from-white to-[#f7faff] px-4 py-16 sm:px-6 sm:py-20 lg:px-8"
+            className="bg-[#183b5d] px-4 py-16 sm:px-6 sm:py-20 lg:px-8"
         >
             <div className="mx-auto max-w-[1600px]">
                 <div id="core-values-heading">

@@ -25,7 +25,7 @@ const StorySection = () => {
   return (
     <section
       aria-labelledby="our-story-heading"
-      className="relative overflow-hidden bg-gradient-to-b from-white via-[#fffafd] to-white px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20"
+      className="relative overflow-hidden bg-gradient-to-b from-white via-[#fffafd] to-white px-4 py-10 sm:px-6 sm:py-10 lg:px-8 lg:py-10"
     >
       <div
         aria-hidden="true"

@@ -27,6 +27,7 @@ import GuideLinks, { GUIDES } from "@/components/landing/GuideLinks";
 import OfficialSources from "@/components/seo/OfficialSources";
 import QuickAnswer from "@/components/seo/QuickAnswer";
 import { STUDY_ABROAD_SOURCES } from "@/lib/officialSources";
+import CoursesAtMedcity from "@/components/home/courses-at-medcity/CoursesAtMedcity";
 
 // Update when the home page content is reviewed.
 const HOME_UPDATED = "2026-10-23";
@@ -561,11 +562,13 @@ export default async function Home() {
       <PlacementAssistanceSection />
 
       <CounsellingSection />
+        <MigrationCTA />
+        <CoursesAtMedcity />
 
       <OurBranches />
 
       
-      <MigrationCTA />
+    
       <FAQ />
 
       <OfficialSources

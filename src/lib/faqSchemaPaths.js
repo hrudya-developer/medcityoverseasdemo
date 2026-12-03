@@ -21,6 +21,7 @@ const PATTERNS = [
     /^\/universities\/[^/]+$/,
     /^\/courses$/,
     /^\/courses\/[^/]+$/,
+    /^\/courses-at-medcity$/,
     /^\/branch\/[^/]+$/,
     /^\/branches$/,
     /^\/about-us$/,

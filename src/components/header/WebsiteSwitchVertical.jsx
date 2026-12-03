@@ -16,7 +16,7 @@ import germanFlag from "@/assets/germanFlag.png";
 
 const ACADEMY_URL = "https://medcityacademy.com/";
 const BRANCHES_URL = "https://medcityacademy.com/centers/";
-const LANGUAGE_PROGRAM_URL = "https://medcityacademy.com/courses/";
+const LANGUAGE_PROGRAM_URL = "/courses-at-medcity";
 const MOBILE_APP_URL = "https://play.google.com/store/apps/details?id=com.medcity.overseas";
 
 const WebsiteSwitchVertical = () => {
@@ -47,7 +47,7 @@ const WebsiteSwitchVertical = () => {
                     iconClassName="shadow-[0_5px_14px_rgba(4,102,175,0.32)] group-hover:bg-[#03558f]"
                 />
 
-                <VerticalExternalLink
+                <VerticalInternalLink
                     href={LANGUAGE_PROGRAM_URL}
                     label="Our Language Program"
                     icon={Languages}

@@ -14,8 +14,7 @@ import {
 import germanFlag from "@/assets/germanFlag.png";
 
 const ACADEMY_URL = "https://medcityacademy.com/";
-const LANGUAGE_PROGRAM_URL =
-    "https://medcityacademy.com/courses/";
+const LANGUAGE_PROGRAM_URL = "/courses-at-medcity";
 const MOBILE_APP_URL =
     "https://play.google.com/store/apps/details?id=com.medcity.overseas";
 
@@ -48,7 +47,7 @@ const WebsiteSwitchHorizontal = ({ onNavigate }) => {
                 onNavigate={onNavigate}
             />
 
-            <HorizontalExternalLink
+            <HorizontalInternalLink
                 href={LANGUAGE_PROGRAM_URL}
                 label="Language Programs"
                 icon={Languages}

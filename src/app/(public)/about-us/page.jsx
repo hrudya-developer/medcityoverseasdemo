@@ -15,6 +15,7 @@ import QuickAnswer from "@/components/seo/QuickAnswer";
 import { STUDY_ABROAD_SOURCES } from "@/lib/officialSources";
 import { applySeoOverrides, withPageSeoFaqs } from "@/lib/pageSeo";
 import { faqPageNode, jsonLdString, ORG_ID } from "@/lib/seoSchema";
+import CoursesAtMedcity from "@/components/home/courses-at-medcity/CoursesAtMedcity";
 
 const SITE_URL = "https://medcityoverseas.com";
 const ABOUT_URL = `${SITE_URL}/about-us`;
@@ -125,7 +126,7 @@ export default async function AboutUsPage() {
         <StorySection />
 
         <QuestionAnswer
-          className="py-14"
+          className="py-5"
           eyebrow="What we do"
           question="What does Medcity Overseas do for students?"
           answer="Medcity Overseas guides students from the first counselling session to departure. Counsellors help you compare countries, courses and universities, prepare and submit applications, find scholarships and apply for a student visa. German classes are available at Medcity International Academy. Visa decisions are made by each country's embassy or immigration authority, not by Medcity."
@@ -143,6 +144,7 @@ export default async function AboutUsPage() {
         <AboutTeamMembers />
 
         <CoreValues />
+        <CoursesAtMedcity />
 
         <AboutFAQ />
 
