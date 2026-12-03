@@ -7,6 +7,7 @@ import { faqPageNode, jsonLdString } from "@/lib/seoSchema";
 import CoursesAtMedcityFAQ, {
   COURSE_FAQS,
 } from "./CoursesAtMedcityFAQ";
+import CoursesAtMedcityPartners from "./CoursesAtMedcityPartners";
 
 const PAGE_PATH = "/courses-at-medcity";
 
@@ -96,6 +97,7 @@ export default async function CoursesAtMedcityPage() {
       />
 
       <CoursesAtMedcity />
+      <CoursesAtMedcityPartners />
 
       <QuestionAnswer
         eyebrow="Choosing an academy course"
