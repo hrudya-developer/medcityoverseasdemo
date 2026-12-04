@@ -1,17 +1,19 @@
 import Image from "next/image";
 import Link from "next/link";
 import {
-    ArrowRight,
     BookOpen,
     Check,
     ChevronDown,
     CircleHelp,
     Compass,
     FileCheck,
+    GraduationCap,
     HeartPulse,
     House,
     MapPin,
+    MessageCircle,
     Plane,
+    Phone,
     ShieldCheck,
     Sparkles,
     Wallet,
@@ -19,6 +21,7 @@ import {
 
 import PageSchema from "@/components/seo/PageSchema";
 import { guideMetadata } from "@/lib/guideMeta";
+import { CONTACT_PHONE, CONTACT_PHONE_DISPLAY, CONTACT_WHATSAPP } from "@/lib/seoSchema";
 
 const PATH = "/parent-information-centre";
 const TITLE = "Parent Information Centre";
@@ -286,6 +289,79 @@ function SectionHeading({ number, eyebrow, title, intro, icon: Icon, dark = fals
     );
 }
 
+function CounsellorActions({
+    callText = "",
+    whatsappText = "",
+    outline = false,
+    dark = false,
+    className = "",
+}) {
+    const callAppearance = dark
+        ? "bg-logoYellow text-darkPrimary hover:brightness-95 focus-visible:ring-logoYellow focus-visible:ring-offset-secondary"
+        : outline
+            ? "border border-slate-200 bg-white/80 text-slate-800 hover:border-secondary/30 hover:text-secondary focus-visible:ring-secondary focus-visible:ring-offset-white"
+            : "bg-primary text-white hover:bg-darkPrimary focus-visible:ring-primary focus-visible:ring-offset-white";
+    const whatsappAppearance =
+        "bg-primary text-white hover:bg-darkPrimary focus-visible:ring-primary focus-visible:ring-offset-white";
+    const buttonClassName = "inline-flex h-14 min-h-14 max-w-full shrink-0 items-center justify-center gap-2 rounded-xl px-4 text-sm font-bold shadow-sm transition hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2";
+
+    return (
+        <div className={`flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap ${className}`}>
+            {callText && (
+                <a
+                    href={`tel:${CONTACT_PHONE}`}
+                    aria-label={`Call ${CONTACT_PHONE_DISPLAY}: ${callText}`}
+                    className={`${buttonClassName} ${callAppearance}`}
+                >
+                    <Phone size={17} aria-hidden="true" />
+                    <span className="min-w-0">{callText}</span>
+                </a>
+            )}
+            {whatsappText && (
+                <a
+                    href={CONTACT_WHATSAPP}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Message Medcity Overseas on WhatsApp at ${CONTACT_PHONE_DISPLAY}`}
+                    className={`${buttonClassName} ${whatsappAppearance}`}
+                >
+                    <MessageCircle size={17} aria-hidden="true" />
+                    <span className="min-w-0">{whatsappText}</span>
+                </a>
+            )}
+        </div>
+    );
+}
+
+function PageCTA({ href, children, icon: Icon, variant = "primary", className = "" }) {
+    const appearances = {
+        primary:
+            "bg-primary text-white shadow-[0_12px_28px_rgba(192,31,83,0.22)] hover:bg-darkPrimary focus-visible:ring-primary",
+        darkPrimary:
+            "bg-darkPrimary text-white shadow-[0_12px_28px_rgba(99,26,51,0.2)] hover:bg-primary focus-visible:ring-darkPrimary",
+        secondary:
+            "bg-secondary text-white shadow-[0_12px_28px_rgba(4,102,175,0.2)] hover:bg-darkPrimary focus-visible:ring-secondary",
+        logoYellow:
+            "bg-logoYellow text-darkPrimary shadow-[0_12px_28px_rgba(247,236,34,0.2)] hover:brightness-95 focus-visible:ring-darkPrimary",
+    };
+    const iconBackground =
+        variant === "logoYellow" ? "bg-darkPrimary/10" : "bg-white/15";
+    const borderColor =
+        variant === "logoYellow" ? "border-darkPrimary/10" : "border-white/20";
+
+    return (
+        <Link
+            href={href}
+            className={`group inline-flex h-14 min-h-14 max-w-full items-center justify-center gap-2.5 rounded-2xl border px-4 text-sm font-extrabold shadow-sm ring-1 ring-black/5 transition duration-200 hover:-translate-y-0.5 hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-white sm:px-5 ${borderColor} ${appearances[variant]} ${className}`}
+        >
+            <span className={`flex size-8 shrink-0 items-center justify-center rounded-xl ${iconBackground}`}>
+                <Icon size={17} aria-hidden="true" />
+            </span>
+            <span>{children}</span>
+        </Link>
+    );
+}
+
 function AdviceCard({ item, index }) {
     const Icon = item.icon;
     const accents = [
@@ -390,20 +466,13 @@ export default function ParentInformationCentrePage() {
                                     A clearer plan for their next big step. Thoughtful guidance for the family behind the student, from choosing a study path to feeling ready for departure.
                                 </p>
 
-                                <div className="mt-7 flex flex-col justify-center gap-3 sm:flex-row lg:justify-start">
-                                    <Link
-                                        href="#parents-guide"
-                                        className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-bold text-white shadow-[0_12px_28px_rgba(192,31,83,0.22)] transition hover:-translate-y-0.5 hover:bg-darkPrimary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
-                                    >
-                                        Explore the guide
-                                        <ArrowRight size={17} aria-hidden="true" />
-                                    </Link>
-                                    <Link
-                                        href="/contact-us"
-                                        className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white/80 px-6 py-3 text-sm font-bold text-slate-800 transition hover:border-secondary/30 hover:text-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2"
-                                    >
-                                        Talk to our team
-                                    </Link>
+                                <div className="mt-7 flex flex-wrap items-center justify-center gap-3 lg:justify-start">
+                                    <PageCTA href="#parents-guide" icon={BookOpen} variant="primary">
+                                    Check the guide
+                                    </PageCTA>
+                                    <PageCTA href="/destinations" icon={Compass} variant="secondary">
+                                        Explore destinations
+                                    </PageCTA>
                                 </div>
 
                                 <div className="mt-7 flex flex-wrap items-center justify-center gap-2 lg:justify-start">
@@ -461,13 +530,23 @@ export default function ParentInformationCentrePage() {
                 className="scroll-mt-32 px-4 pb-16 pt-20 sm:px-6 sm:pb-20 lg:px-8 lg:pt-28"
             >
                 <div className="mx-auto grid max-w-7xl gap-9 lg:grid-cols-[0.78fr_1.22fr] lg:gap-14">
-                    <SectionHeading
-                        number="01"
-                        eyebrow="Start with the big picture"
-                        title="Parent's Guide to Studying Abroad"
-                        intro="Offer perspective, encouragement and practical support while keeping your student's goals and choices at the centre of the plan."
-                        icon={Compass}
-                    />
+                    <div className="flex flex-col items-start">
+                        <SectionHeading
+                            number="01"
+                            eyebrow="Start with the big picture"
+                            title="Parent's Guide to Studying Abroad"
+                            intro="Offer perspective, encouragement and practical support while keeping your student's goals and choices at the centre of the plan."
+                            icon={Compass}
+                        />
+                        <PageCTA
+                            href="/universities"
+                            icon={GraduationCap}
+                            variant="darkPrimary"
+                            className="mt-8"
+                        >
+                            All universities
+                        </PageCTA>
+                    </div>
                     <div className="grid gap-4 sm:grid-cols-2">
                         {PARENT_GUIDE.map((item, index) => (
                             <AdviceCard key={item.title} item={item} index={index} />
@@ -481,13 +560,23 @@ export default function ParentInformationCentrePage() {
                 className="scroll-mt-32 border-y border-slate-100 bg-[#f7f9fc] px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
             >
                 <div className="mx-auto grid max-w-7xl gap-9 lg:grid-cols-[0.78fr_1.22fr] lg:gap-14">
-                    <SectionHeading
-                        number="02"
-                        eyebrow="Confidence comes from preparation"
-                        title="Student Safety & Wellbeing"
-                        intro="Build a practical support plan before departure, while giving your student room to adjust and grow their independence."
-                        icon={ShieldCheck}
-                    />
+                    <div className="flex flex-col items-start">
+                        <SectionHeading
+                            number="02"
+                            eyebrow="Confidence comes from preparation"
+                            title="Student Safety & Wellbeing"
+                            intro="Build a practical support plan before departure, while giving your student room to adjust and grow their independence."
+                            icon={ShieldCheck}
+                        />
+                        <PageCTA
+                            href="/student-visa-guidance"
+                            icon={ShieldCheck}
+                            variant="secondary"
+                            className="mt-8"
+                        >
+                            Read visa guidance
+                        </PageCTA>
+                    </div>
                     <div className="grid gap-4 sm:grid-cols-2">
                         {SAFETY_GUIDE.map((item, index) => (
                             <AdviceCard key={item.title} item={item} index={index} />
@@ -511,14 +600,28 @@ export default function ParentInformationCentrePage() {
                     />
 
                     <div className="relative grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-center lg:gap-16">
-                        <SectionHeading
-                            number="03"
-                            eyebrow="Plan with the full picture"
-                            title="Financial Planning"
-                            intro="Build a realistic budget with current figures from the institution, service providers and official government sources. Leave room for the unexpected."
-                            icon={Wallet}
-                            dark
-                        />
+                        <div className="flex flex-col items-start">
+                            <SectionHeading
+                                number="03"
+                                eyebrow="Plan with the full picture"
+                                title="Financial Planning"
+                                intro="Build a realistic budget with current figures from the institution, service providers and official government sources. Leave room for the unexpected."
+                                icon={Wallet}
+                                dark
+                            />
+                            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                                <PageCTA
+                                    href="/scholarships-for-indian-students"
+                                    icon={Wallet}
+                                    variant="logoYellow"
+                                >
+                                    Explore scholarships
+                                </PageCTA>
+                                <PageCTA href="/courses" icon={BookOpen} variant="primary">
+                                    Check all the courses
+                                </PageCTA>
+                            </div>
+                        </div>
 
                         <div>
                             <div className="grid gap-3 sm:grid-cols-2">
@@ -560,6 +663,7 @@ export default function ParentInformationCentrePage() {
                         <p className="mt-4 text-base leading-7 text-slate-600">
                             A shared checklist helps make the transition from planning to travel feel more manageable.
                         </p>
+                    
                     </div>
 
                     <ol className="mt-10 grid gap-4 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4">
@@ -588,13 +692,23 @@ export default function ParentInformationCentrePage() {
                 className="scroll-mt-32 px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
             >
                 <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:gap-16">
-                    <SectionHeading
-                        number="05"
-                        eyebrow="Good questions, clear answers"
-                        title="Frequently Asked Questions"
-                        intro="A few common questions families ask while planning for study abroad."
-                        icon={CircleHelp}
-                    />
+                    <div className="flex flex-col items-start">
+                        <SectionHeading
+                            number="05"
+                            eyebrow="Good questions, clear answers"
+                            title="Frequently Asked Questions"
+                            intro="A few common questions families ask while planning for study abroad."
+                            icon={CircleHelp}
+                        />
+                        <PageCTA
+                            href="/branches"
+                            icon={MapPin}
+                            variant="darkPrimary"
+                            className="mt-8"
+                        >
+                            Find a nearby office
+                        </PageCTA>
+                    </div>
                     <div className="space-y-3">
                         {FAQS.map((faq, index) => (
                             <details
@@ -654,11 +768,6 @@ export default function ParentInformationCentrePage() {
                                     <span className="font-extrabold text-slate-900 group-hover:text-secondary">
                                         {title}
                                     </span>
-                                    <ArrowRight
-                                        size={17}
-                                        aria-hidden="true"
-                                        className="shrink-0 text-secondary transition group-hover:translate-x-1"
-                                    />
                                 </span>
                                 <span className="mt-1 text-sm leading-6 text-slate-600">{text}</span>
                             </Link>
@@ -673,7 +782,7 @@ export default function ParentInformationCentrePage() {
                         aria-hidden="true"
                         className="pointer-events-none absolute -right-16 -top-32 size-80 rounded-full bg-white/10 blur-[90px]"
                     />
-                    <div className="relative flex flex-col gap-7 md:flex-row md:items-center md:justify-between">
+                    <div className="relative">
                         <div className="max-w-2xl">
                             <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-sky-200">
                                 Here for the whole family
@@ -684,14 +793,13 @@ export default function ParentInformationCentrePage() {
                             <p className="mt-3 text-sm leading-6 text-white/75 sm:text-base">
                                 Talk through your student&apos;s goals and questions with the Medcity Overseas team.
                             </p>
+                            <CounsellorActions
+                                dark
+                                className="mt-6"
+                                callText="Call Medcity"
+                                whatsappText="WhatsApp our team"
+                            />
                         </div>
-                        <Link
-                            href="/contact-us"
-                            className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-xl bg-white px-6 py-3 text-sm font-extrabold text-darkPrimary transition hover:-translate-y-0.5 hover:bg-sky-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-secondary"
-                        >
-                            Talk to our team
-                            <ArrowRight size={17} aria-hidden="true" />
-                        </Link>
                     </div>
                 </div>
             </section>
