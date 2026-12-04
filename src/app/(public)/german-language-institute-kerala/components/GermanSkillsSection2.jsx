@@ -74,6 +74,12 @@ const foundations = [
   },
 ];
 
+const foundationCardStyles = [
+  "border-[#d6e3ef] bg-[#eef5fa]",
+  "border-[#d4e2ee] bg-[#e9f2f8]",
+  "border-[#dbe6f0] bg-[#f3f7fb]",
+];
+
 export default function GermanSkillsSection() {
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-[#eef4fa] via-white to-[#e8f1f9] px-4 py-16 sm:px-6 sm:py-20 lg:px-10 lg:py-24">
@@ -258,61 +264,48 @@ export default function GermanSkillsSection() {
         </div>
 
         {/* FOUNDATION SECTION */}
-        <div className="mt-8 overflow-hidden rounded-[1.6rem] border border-[#dce7f0] bg-[#f0f5f9] shadow-sm">
+        <div className="mt-8 grid gap-3 lg:grid-cols-[0.8fr_2.2fr]">
 
-          <div className="grid lg:grid-cols-[0.8fr_2.2fr]">
+          {/* Foundation title card */}
+          <div className="flex flex-col justify-center rounded-[1.4rem] bg-[#2f3b49] px-7 py-8 text-white shadow-sm sm:px-9">
 
-            {/* Foundation title */}
-            <div className="flex flex-col justify-center bg-gradient-to-br from-[#7c4292] to-[#345b88] px-7 py-8 text-white sm:px-9">
+            <span className="text-[10px] font-extrabold uppercase tracking-[0.18em] text-white/75">
+              Beyond the four modules
+            </span>
 
-              <span className="text-[10px] font-extrabold uppercase tracking-[0.18em] text-white/75">
-                Beyond the four modules
-              </span>
-
-              <h3 className="mt-3 max-w-xs text-2xl font-black leading-tight sm:text-3xl">
-                The foundation of fluent German.
-              </h3>
-
-            </div>
-
-            {/* Foundation items */}
-            <div className="grid grid-cols-1 sm:grid-cols-3">
-
-              {foundations.map((item, index) => (
-                <div
-                  key={item.letter}
-                  className={`flex items-center gap-4 px-6 py-6 sm:px-5 sm:py-8 lg:px-6 ${
-                    index !== 0
-                    ? "border-t border-slate-200 sm:border-l sm:border-t-0"
-                      : ""
-                  }`}
-                >
-
-                  <div className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border bg-white font-black ${
-                  index % 2 === 0
-                    ? "border-[#d8e5ef] text-[#3d6f91]"
-                    : "border-[#dce8f1] text-[#527a9a]"
-                  }`}>
-                    {item.letter}
-                  </div>
-
-                  <div>
-                    <h4 className="text-sm font-extrabold text-slate-900">
-                      {item.title}
-                    </h4>
-
-                    <p className="mt-1.5 text-xs leading-5 text-slate-600">
-                      {item.description}
-                    </p>
-                  </div>
-
-                </div>
-              ))}
-
-            </div>
+            <h3 className="mt-3 max-w-xs font-nunito text-2xl font-black leading-tight sm:text-3xl">
+              The foundation of fluent German.
+            </h3>
 
           </div>
 
+          {/* Foundation cards */}
+          <div className="grid gap-3 sm:grid-cols-3">
+
+            {foundations.map((item, index) => (
+              <div
+                key={item.letter}
+                className={`flex h-full items-center gap-4 rounded-[1.25rem] border p-5 shadow-[0_8px_24px_rgba(27,58,87,0.05)] transition duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_30px_rgba(27,58,87,0.09)] sm:flex-col sm:items-start sm:justify-center sm:p-5 lg:flex-row lg:items-center ${foundationCardStyles[index]}`}
+              >
+
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-white/80 bg-white/80 font-black text-[#426b8c] shadow-sm">
+                  {item.letter}
+                </div>
+
+                <div className="min-w-0">
+                  <h4 className="text-sm font-extrabold text-slate-900">
+                    {item.title}
+                  </h4>
+
+                  <p className="mt-1.5 text-xs leading-5 text-slate-600">
+                    {item.description}
+                  </p>
+                </div>
+
+              </div>
+            ))}
+
+          </div>
         </div>
 
         {/* BOTTOM NOTE */}
