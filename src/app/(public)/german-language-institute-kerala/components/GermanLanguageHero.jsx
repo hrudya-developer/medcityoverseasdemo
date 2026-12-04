@@ -73,7 +73,7 @@ export default function GermanLanguageHero() {
                             id="german-language-hero-title"
                             className="mt-5 max-w-3xl font-nunito text-3xl sm:text-4xl font-black leading-[1.06] tracking-tight text-slate-950 sm:mt-6 lg:text-5xl"
                         >
-                            Learn German for your{" "}
+                            Learn German in Kerala for your{" "}
                             <span className="bg-gradient-to-r from-primary via-[#92305e] to-secondary bg-clip-text text-transparent">
                                 next chapter
                             </span>
