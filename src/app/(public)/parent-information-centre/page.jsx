@@ -75,6 +75,13 @@ const GUIDE_NAV_COLORS = [
     "bg-amber-50 text-amber-700 ring-amber-100 group-hover:bg-amber-500",
     "bg-emerald-50 text-emerald-700 ring-emerald-100 group-hover:bg-emerald-500",
 ];
+const GUIDE_NAV_BOX_COLORS = [
+    "border-rose-200 bg-gradient-to-br from-rose-50 to-white hover:from-rose-100 hover:to-rose-50",
+    "border-violet-200 bg-gradient-to-br from-violet-50 to-white hover:from-violet-100 hover:to-violet-50",
+    "border-sky-200 bg-gradient-to-br from-sky-50 to-white hover:from-sky-100 hover:to-sky-50",
+    "border-amber-200 bg-gradient-to-br from-amber-50 to-white hover:from-amber-100 hover:to-amber-50",
+    "border-emerald-200 bg-gradient-to-br from-emerald-50 to-white hover:from-emerald-100 hover:to-emerald-50",
+];
 
 const PARENT_GUIDE = [
     {
@@ -350,7 +357,7 @@ export default function ParentInformationCentrePage() {
                 />
 
                 <div className="relative mx-auto max-w-7xl px-4 pb-20 pt-8 sm:px-6 sm:pb-24 lg:px-8 lg:pt-10">
-                    <nav aria-label="Breadcrumb" className="text-sm text-slate-500">
+                    <nav aria-label="Breadcrumb" className="text-sm text-slate-500 pb-3">
                         <ol className="flex items-center gap-2">
                             <li>
                                 <Link href="/" className="transition hover:text-primary">
@@ -430,17 +437,17 @@ export default function ParentInformationCentrePage() {
                 aria-label="Parent Information Centre sections"
                 className="relative z-10 mx-auto -mt-7 max-w-6xl px-4 sm:px-6 lg:px-8"
             >
-                <ul className="grid grid-cols-2 overflow-hidden rounded-2xl bg-darkPrimary shadow-[0_20px_60px_rgba(15,23,42,0.22)] backdrop-blur sm:grid-cols-3 lg:grid-cols-5">
+                <ul className="grid grid-cols-2 gap-2 overflow-hidden rounded-2xl border border-white/10 bg-darkPrimary p-2 shadow-[0_20px_60px_rgba(15,23,42,0.22)] sm:grid-cols-3 lg:grid-cols-5">
                     {GUIDE_NAV.map(([id, label], index) => (
-                        <li key={id} className="border-b border-slate-700/70 last:border-b-0 sm:border-r sm:last:border-r-0 lg:border-b-0">
+                        <li key={id} className="min-w-0">
                             <Link
                                 href={`#${id}`}
-                                className="group flex min-h-16 min-w-0 items-center gap-2.5 px-3 py-3 transition-colors hover:bg-white/[0.06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary sm:gap-3 sm:px-4 lg:px-3 xl:px-4"
+                                className={`group flex min-h-16 min-w-0 items-center gap-2.5 rounded-xl border px-2.5 py-3 text-slate-800 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary sm:gap-3 sm:px-3 ${GUIDE_NAV_BOX_COLORS[index]}`}
                             >
                                 <span className={`flex size-7 shrink-0 items-center justify-center rounded-lg text-[0.65rem] font-black tracking-[0.08em] ring-1 ring-inset transition-colors group-hover:text-white ${GUIDE_NAV_COLORS[index]}`}>
                                     0{index + 1}
                                 </span>
-                                <span className="min-w-0 text-[0.7rem] font-bold leading-snug text-slate-100 transition-colors group-hover:text-white sm:text-sm">
+                                <span className="min-w-0 text-[0.7rem] font-bold leading-snug text-slate-800 transition-colors group-hover:text-slate-950 sm:text-sm">
                                     {label}
                                 </span>
                             </Link>
