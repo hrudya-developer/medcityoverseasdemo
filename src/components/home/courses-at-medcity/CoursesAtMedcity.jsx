@@ -54,18 +54,54 @@ export default function CoursesAtMedcity() {
     <section
       id="courses-at-medcity"
       aria-labelledby="courses-at-medcity-heading"
-      className="scroll-mt-10 bg-gray-50 py-14 sm:py-16 lg:py-20"
+      className="scroll-mt-10 bg-gray-50 py-14 sm:py-16 lg:py-16"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" data-aos="fade-up">
-        <div className="relative isolate overflow-hidden rounded-[2rem] border-2 border-white/80 bg-[#e9f5ff] p-5 shadow-md shadow-slate-900/[0.06] sm:p-8 lg:p-10">
-          {/* <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -right-20 -top-24 size-80 rounded-full bg-gradient-to-br from-pink-300/25 to-indigo-400/20 blur-3xl"
-          /> */}
+        <div className="relative isolate overflow-hidden rounded-[2rem] border-2 border-white/90 bg-[#f7fbff] p-5 shadow-md shadow-slate-900/[0.06] sm:p-8 lg:p-10">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -bottom-40 left-[28%] size-72 rounded-full bg-gradient-to-tr from-amber-200/25 to-indigo-200/35 blur-3xl"
+            className="pointer-events-none absolute -right-20 -top-24 size-80 rounded-full bg-gradient-to-br from-pink-200/10 to-indigo-300/15 blur-3xl"
           />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -bottom-40 left-[28%] size-72 rounded-full bg-gradient-to-tr from-amber-200/15 to-indigo-200/20 blur-3xl"
+          />
+          <svg
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 size-full opacity-[0.14]"
+            viewBox="0 0 640 420"
+            preserveAspectRatio="xMidYMid slice"
+          >
+            <defs>
+              <pattern
+                id="courses-at-medcity-pattern"
+                width="160"
+                height="160"
+                patternUnits="userSpaceOnUse"
+              >
+                <path
+                  d="M-40 0h80l40 40v40l-40 40h-80M-40 12h74l34 34v28l-34 34h-74M-40 24h68l28 28v16l-28 28h-68"
+                  fill="none"
+                  stroke="#7189a3"
+                  strokeWidth="1.2"
+                />
+              </pattern>
+              <linearGradient id="courses-at-medcity-pattern-fade" x2="1" y2="1">
+                <stop stopColor="white" stopOpacity="0.8" />
+                <stop offset="0.5" stopColor="white" stopOpacity="0.35" />
+                <stop offset="1" stopColor="white" stopOpacity="0.75" />
+              </linearGradient>
+              <mask id="courses-at-medcity-pattern-mask">
+                <rect width="640" height="420" fill="url(#courses-at-medcity-pattern-fade)" />
+              </mask>
+            </defs>
+            <rect
+              width="640"
+              height="420"
+              fill="url(#courses-at-medcity-pattern)"
+              mask="url(#courses-at-medcity-pattern-mask)"
+            />
+          </svg>
 
           <div className="relative grid items-center gap-8 md:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] lg:gap-10">
             <div className="max-w-2xl text-center md:text-left">
