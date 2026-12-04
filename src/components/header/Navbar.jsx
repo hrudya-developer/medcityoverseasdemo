@@ -70,7 +70,7 @@ export default function Navbar() {
                         }
                     />
 
-                    <div className="ml-auto flex items-center lg:hidden">
+                    <div className="ml-auto flex items-center xl:hidden">
                         <MobileMenuButton
                             mobileOpen={
                                 mobileOpen

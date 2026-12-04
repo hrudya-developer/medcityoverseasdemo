@@ -27,7 +27,7 @@ export default function DesktopNavigation() {
   return (
     <nav
       aria-label="Primary navigation"
-      className="hidden flex-1 items-center justify-center lg:flex"
+      className="hidden flex-1 items-center justify-center xl:flex"
     >
       <ul className="flex items-center gap-1 text-sm font-semibold text-white xl:text-base">
         {navigationItems.map((item) => (

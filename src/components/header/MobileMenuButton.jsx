@@ -27,7 +27,7 @@ export default function MobileMenuButton({
                     ? "Close navigation menu"
                     : "Open navigation menu"
             }
-            className="grid size-10 place-content-center rounded-full border border-white/15 bg-white/10 text-white shadow-sm backdrop-blur-md transition-all duration-300 hover:scale-105 hover:bg-white hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-primary lg:hidden"
+            className="grid size-10 place-content-center rounded-full border border-white/15 bg-white/10 text-white shadow-sm backdrop-blur-md transition-all duration-300 hover:scale-105 hover:bg-white hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-primary xl:hidden"
         >
             {mobileOpen ? (
                 <X

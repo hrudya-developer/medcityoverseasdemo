@@ -33,7 +33,7 @@ export default function NavbarActions({
   };
 
   return (
-    <div className="ml-auto hidden items-center gap-3 lg:flex">
+    <div className="ml-auto hidden items-center gap-3 xl:flex">
       <button
         type="button"
         onClick={

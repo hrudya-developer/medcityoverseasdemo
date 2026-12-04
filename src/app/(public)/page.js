@@ -30,6 +30,7 @@ import OfficialSources from "@/components/seo/OfficialSources";
 import QuickAnswer from "@/components/seo/QuickAnswer";
 import { STUDY_ABROAD_SOURCES } from "@/lib/officialSources";
 import CoursesAtMedcity from "@/components/home/courses-at-medcity/CoursesAtMedcity";
+import GermanLanguageMarquee from "@/components/landing/GermanLanguageMarquee";
 
 // Update when the home page content is reviewed.
 const HOME_UPDATED = "2026-10-23";
@@ -548,11 +549,21 @@ export default async function Home() {
       <MobileApp />
 
       <GermanCoursesLayout />
+      <GermanLanguageMarquee />
 
       <GuideLinks
         className="py-8 my-10"
-        title="Germany and nursing guides"
-        links={[GUIDES.nursingAusbildung, GUIDES.nurses, GUIDES.after12th, GUIDES.visa]}
+        title="Germany, language and visa guides"
+        links={[
+          GUIDES.nursingAusbildung,
+          GUIDES.nurses,
+          GUIDES.after12th,
+          {
+            href: "/german-language-institute-kerala",
+            label: "German language courses",
+          },
+          GUIDES.visa,
+        ]}
       />
 
       <section

@@ -1,0 +1,21 @@
+.track {
+  animation: german-language-marquee 22s linear infinite;
+}
+
+@media (min-width: 640px) {
+  .track {
+    animation-duration: 30s;
+  }
+}
+
+@keyframes german-language-marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    animation: none;
+  }
+}
