@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import OurBranches from "@/components/home/branches-section/OurBranches";
 import Carousel from "@/components/home/carousel/Carousel";
 import DepartureStoriesSection from "@/components/home/departure-videos/DepartureStoriesSection";
@@ -552,6 +554,34 @@ export default async function Home() {
         title="Germany and nursing guides"
         links={[GUIDES.nursingAusbildung, GUIDES.nurses, GUIDES.after12th, GUIDES.visa]}
       />
+
+      <section
+        aria-labelledby="parent-information-centre-title"
+        className="mx-auto my-8 max-w-7xl px-4 sm:px-6 lg:px-8"
+      >
+        <div className="flex flex-col items-start justify-between gap-5 rounded-3xl border border-sky-100 bg-gradient-to-r from-sky-50 via-white to-rose-50 p-6 sm:flex-row sm:items-center sm:p-8">
+          <div>
+            <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-secondary">
+              For parents and families
+            </p>
+            <h2
+              id="parent-information-centre-title"
+              className="mt-2 text-xl font-extrabold text-slate-900 sm:text-2xl"
+            >
+              Planning a study abroad journey together?
+            </h2>
+            <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600 sm:text-base">
+              Explore practical guidance on student wellbeing, budgeting, and preparing for departure.
+            </p>
+          </div>
+          <Link
+            href="/parent-information-centre"
+            className="inline-flex shrink-0 items-center justify-center rounded-xl bg-secondary px-5 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-darkPrimary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2"
+          >
+            Visit the Parent Information Centre
+          </Link>
+        </div>
+      </section>
 
       <EssentialServices />
 

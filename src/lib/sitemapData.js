@@ -52,6 +52,7 @@ const STATIC_PAGES = [
     ["/msc-nursing-in-uk", "monthly", 0.8],
     ["/nursing-in-germany-for-indian-nurses", "monthly", 0.8],
     ["/study-abroad-for-nurses", "monthly", 0.8],
+    ["/parent-information-centre", "monthly", 0.8],
     ["/study-abroad-without-ielts", "monthly", 0.8],
     ["/study-abroad-after-12th", "monthly", 0.8],
     ["/student-visa-guidance", "monthly", 0.8],
