@@ -56,7 +56,7 @@ export default function GermanLanguageMarquee() {
         </div>
 
         <Link
-          href="/german-language-institute-kerala"
+          href="https://www.medcityacademy.com/best-german-language-institute-kerala/"
           aria-label="Read more about the German language institute in Kerala"
           className="inline-flex min-h-11 shrink-0 items-center justify-center gap-1.5 rounded-full border border-white/70 bg-white px-3 py-2 text-xs font-extrabold text-darkPrimary shadow-[0_8px_24px_rgba(15,23,42,0.25)] transition hover:-translate-y-0.5 hover:bg-logoYellow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-primary sm:min-h-12 sm:gap-2 sm:px-5 sm:text-sm"
         >
