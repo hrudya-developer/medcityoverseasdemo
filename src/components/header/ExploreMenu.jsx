@@ -22,6 +22,18 @@ import {
 const exploreItems = [
     {
         title:
+            "Courses at Medcity",
+        description:
+            "Browse Medcity's online course catalog",
+        href:
+            "https://medcityacademy.com/online-courses/#mia-course-catalog",
+        icon:
+            Compass,
+        external:
+            true,
+    },
+    {
+        title:
             "Popular Courses",
         description:
             "Explore popular study-abroad courses and programs",
@@ -50,6 +62,7 @@ const exploreItems = [
         icon:
             StickyNote,
     },
+    
 ];
 
 const cn = (...classes) =>
@@ -313,6 +326,7 @@ function ExploreMenuItem({
     description,
     href,
     icon: Icon,
+    external,
     mobile,
     onNavigate,
 }) {
@@ -321,6 +335,16 @@ function ExploreMenuItem({
             <Link
                 href={href}
                 role="menuitem"
+                target={
+                    external
+                        ? "_blank"
+                        : undefined
+                }
+                rel={
+                    external
+                        ? "noopener noreferrer"
+                        : undefined
+                }
                 onClick={
                     onNavigate
                 }

@@ -23,6 +23,11 @@ import WebsiteSwitchHorizontal from "./WebsiteSwitchHorizontal";
 
 const exploreItems = [
     {
+        name: "Courses at Medcity",
+        path: "https://medcityacademy.com/online-courses/#mia-course-catalog",
+        external: true,
+    },
+    {
         name: "German Programs",
         path: "/study-in-germany",
     },
@@ -466,6 +471,16 @@ export default function MobileMenu({
                                                     }
                                                     href={
                                                         item.path
+                                                    }
+                                                    target={
+                                                        item.external
+                                                            ? "_blank"
+                                                            : undefined
+                                                    }
+                                                    rel={
+                                                        item.external
+                                                            ? "noopener noreferrer"
+                                                            : undefined
                                                     }
                                                     onClick={
                                                         closeMenu
