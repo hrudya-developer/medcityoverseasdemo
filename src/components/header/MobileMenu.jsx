@@ -22,11 +22,7 @@ import navItems from "./navItems";
 import WebsiteSwitchHorizontal from "./WebsiteSwitchHorizontal";
 
 const exploreItems = [
-    {
-        name: "Courses at Medcity",
-        path: "https://medcityacademy.com/online-courses/#mia-course-catalog",
-        external: true,
-    },
+   
     {
         name: "German Programs",
         path: "/study-in-germany",
@@ -38,6 +34,11 @@ const exploreItems = [
     {
         name: "Add-on Services",
         path: "/add-on-services",
+    },
+     {
+        name: "Online Courses at Medcity",
+        path: "https://medcityacademy.com/online-courses/#mia-course-catalog",
+        external: true,
     },
     // {
     //     name: "Branches",

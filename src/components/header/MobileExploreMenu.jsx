@@ -14,11 +14,7 @@ import {
 } from "lucide-react";
 
 const exploreItems = [
-    {
-        name: "Courses at Medcity",
-        path: "https://medcityacademy.com/online-courses/#mia-course-catalog",
-        external: true,
-    },
+  
     {
         name: "German Programs",
         path: "/study-in-germany",
@@ -34,6 +30,11 @@ const exploreItems = [
     {
         name: "Branches",
         path: "/branches",
+    },
+      {
+        name: "Online Courses at Medcity",
+        path: "https://medcityacademy.com/online-courses/#mia-course-catalog",
+        external: true,
     },
 ];
 

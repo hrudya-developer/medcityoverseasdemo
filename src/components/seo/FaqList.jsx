@@ -2,7 +2,11 @@
 import { ChevronDown, MessageCircleQuestion, Sparkles } from "lucide-react";
 
 import { faqsWithPageSeo } from "@/lib/pageSeo";
-import { faqPageNode, jsonLdString } from "@/lib/seoSchema";
+import {
+    CONTACT_WHATSAPP,
+    faqPageNode,
+    jsonLdString,
+} from "@/lib/seoSchema";
 
 /*
  * Frequently asked questions with their FAQPage structured data.
@@ -158,10 +162,15 @@ export default async function FaqList({
                             </p>
                         </div>
 
-                        <div className="hidden shrink-0 items-center gap-2 rounded-xl border border-white/15 bg-white/10 px-4 py-2.5 text-xs font-semibold text-logoYellow sm:flex">
+                        <a
+                            href={CONTACT_WHATSAPP}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="hidden shrink-0 items-center gap-2 rounded-xl border border-white/15 bg-white/10 px-4 py-2.5 text-xs font-semibold text-logoYellow transition hover:border-white/25 hover:bg-white/15 sm:flex"
+                        >
                             <MessageCircleQuestion size={16} />
-                            We're here to help
-                        </div>
+                            We&apos;re here to help
+                        </a>
                     </div>
 
                 </div>

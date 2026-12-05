@@ -20,18 +20,7 @@ import {
 } from "lucide-react";
 
 const exploreItems = [
-    {
-        title:
-            "Courses at Medcity",
-        description:
-            "Browse Medcity's online course catalog",
-        href:
-            "https://medcityacademy.com/online-courses/#mia-course-catalog",
-        icon:
-            Compass,
-        external:
-            true,
-    },
+    
     {
         title:
             "Popular Courses",
@@ -61,6 +50,18 @@ const exploreItems = [
             "/community-posts",
         icon:
             StickyNote,
+    },
+    {
+        title:
+            "Online Courses at Medcity",
+        description:
+            "Browse Medcity's online course catalog",
+        href:
+            "https://medcityacademy.com/online-courses/#mia-course-catalog",
+        icon:
+            Compass,
+        external:
+            true,
     },
     
 ];
