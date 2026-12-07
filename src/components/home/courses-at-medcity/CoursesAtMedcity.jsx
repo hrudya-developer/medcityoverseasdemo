@@ -57,7 +57,7 @@ export default function CoursesAtMedcity({ showLearningJourney = true }) {
       className="scroll-mt-10 bg-gray-50 py-14 sm:py-16 lg:py-16"
     >
       <div
-        className="relative isolate mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"
+        className="relative isolate mx-auto max-w-9xl px-4 sm:px-6 lg:px-8"
         data-aos="fade-up"
       >
         <div
@@ -65,7 +65,7 @@ export default function CoursesAtMedcity({ showLearningJourney = true }) {
           className="pointer-events-none absolute inset-0 [background-image:radial-gradient(rgba(113,137,163,0.14)_1px,transparent_1px)] [background-size:24px_24px]"
         />
 
-        <div className="relative z-10 isolate overflow-hidden rounded-[2rem] border-2 border-white/90 bg-[#f7fbff]/80 p-5 sm:p-8 lg:p-10">
+        <div className="relative z-10 isolate overflow-hidden rounded-[2rem] border-2 border-white/90 bg-[#ffe1d642] p-5 sm:p-8 lg:p-10">
           <div
             aria-hidden="true"
             className="pointer-events-none absolute -right-20 -top-24 size-80 rounded-full bg-gradient-to-br from-pink-200/10 to-indigo-300/15 blur-3xl"
