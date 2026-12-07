@@ -16,6 +16,7 @@ import { STUDY_ABROAD_SOURCES } from "@/lib/officialSources";
 import { applySeoOverrides, withPageSeoFaqs } from "@/lib/pageSeo";
 import { faqPageNode, jsonLdString, ORG_ID } from "@/lib/seoSchema";
 import CoursesAtMedcity from "@/components/home/courses-at-medcity/CoursesAtMedcity";
+import Counsellors from "./components/Counsellors";
 
 const SITE_URL = "https://medcityoverseas.com";
 const ABOUT_URL = `${SITE_URL}/about-us`;
@@ -142,9 +143,10 @@ export default async function AboutUsPage() {
         <ChairmanSection />
 
         <AboutTeamMembers />
+        <Counsellors />
 
         <CoreValues />
-        <CoursesAtMedcity />
+        <CoursesAtMedcity showLearningJourney={false} />
 
         <AboutFAQ />
 
