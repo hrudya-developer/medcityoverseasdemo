@@ -523,10 +523,7 @@ export default async function Home() {
       <Carousel />
 
       <SearchSection />
-
-      <ServicesSection />
-
-      <QuickAnswer updated={HOME_UPDATED} className="pb-12">
+      <QuickAnswer updated={HOME_UPDATED} className="pb-12 mt-10">
         <p>
           {`Medcity Overseas (Medcity International Overseas Corporation) is a study abroad consultancy in Kerala with ${centers.length} branches across Kerala and in Mangalore. It helps students choose countries, universities and courses, and supports admissions, scholarships, student visas, Ausbildung and pre-departure preparation. German classes are available at `}
           <a href="https://medcityacademy.com/" target="_blank" rel="noopener" className="font-bold text-primary hover:underline">
@@ -535,6 +532,10 @@ export default async function Home() {
           .
         </p>
       </QuickAnswer>
+
+      <ServicesSection />
+
+      
 
       <ProgramsSection />
 
