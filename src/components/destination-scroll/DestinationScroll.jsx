@@ -72,7 +72,6 @@ const DestinationScroll = () => {
                       fill
                       sizes="(min-width: 1024px) 96px, (min-width: 768px) 80px, (min-width: 640px) 72px, 56px"
                       quality={95}
-                      loading="lazy"
                       className="object-contain"
                     />
                   </div>
