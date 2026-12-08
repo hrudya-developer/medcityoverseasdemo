@@ -45,6 +45,7 @@ export default function RootLayout({
       `}
     >
       <body
+        id="page-top"
         className="
           flex
           min-h-full

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ArrowUp } from "lucide-react";
 
 export default function FooterBottom() {
     const currentYear =
@@ -53,6 +54,45 @@ export default function FooterBottom() {
                     <BottomLink href="/privacy-policy">
                         Privacy Policy
                     </BottomLink>
+
+                    <a
+                        href="#page-top"
+                        aria-label="Back to top"
+                        title="Back to top"
+                        className="
+                            group
+                            flex
+                            size-10
+                            items-center
+                            justify-center
+                            rounded-full
+                            border
+                            border-logoYellow/60
+                            bg-logoYellow
+                            text-darkPrimary
+                            shadow-md
+                            transition-all
+                            duration-300
+
+                            hover:-translate-y-1
+                            hover:border-primary
+                            hover:bg-primary
+                            hover:text-white
+
+                            focus-visible:outline-none
+                            focus-visible:ring-2
+                            focus-visible:ring-logoYellow
+                            focus-visible:ring-offset-2
+                            focus-visible:ring-offset-[#070707]
+                        "
+                    >
+                        <ArrowUp
+                            aria-hidden="true"
+                            size={18}
+                            strokeWidth={2.5}
+                            className="transition-transform group-hover:-translate-y-0.5"
+                        />
+                    </a>
 
                     {/* <BottomLink href="/terms-and-conditions">
                         Terms and Conditions
