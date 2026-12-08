@@ -233,12 +233,8 @@ const HeroVisual = () => {
                     src={contactHero}
                     alt="Student planning overseas education with Medcity Study Abroad consultants"
                     fill
-                    priority
-                    sizes="
-            (max-width: 639px) 280px,
-            (max-width: 1023px) 315px,
-            355px
-          "
+                    preload
+                    sizes="(max-width: 639px) 280px, (max-width: 1023px) 315px, 355px"
                     className="object-cover object-center transition-transform duration-700 hover:scale-[1.025]"
                 />
 

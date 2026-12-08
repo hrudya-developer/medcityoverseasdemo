@@ -1,6 +1,7 @@
 import { ChevronRight } from "lucide-react";
 
 import cn from "@/lib/cn";
+import Link from "next/link";
 
 const StudyAbroadStepCard = ({
     id,
@@ -8,6 +9,7 @@ const StudyAbroadStepCard = ({
     description,
     Icon,
     index,
+    link,
 }) => {
     const isPrimary = index % 2 === 1;
 
@@ -107,14 +109,18 @@ const StudyAbroadStepCard = ({
                     </p>
                 </div>
 
-                <div
-                    className="relative z-10 hidden h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-50 text-secondary transition-all duration-300 group-hover:translate-x-1 group-hover:bg-secondary group-hover:text-white sm:flex"
-                >
-                    <ChevronRight
-                        aria-hidden="true"
-                        className="h-4 w-4"
-                    />
-                </div>
+              <div className="relative z-10 hidden h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-50 text-secondary transition-all duration-300 group-hover:translate-x-1 group-hover:bg-secondary group-hover:text-white sm:flex">
+    <Link
+        href={link}
+        aria-label={`Learn more about ${title}`}
+        className="absolute inset-0 flex items-center justify-center"
+    >
+        <ChevronRight
+            aria-hidden="true"
+            className="h-4 w-4"
+        />
+    </Link>
+</div>
             </div>
         </article>
     );
