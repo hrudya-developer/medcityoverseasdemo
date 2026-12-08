@@ -31,6 +31,7 @@ import QuickAnswer from "@/components/seo/QuickAnswer";
 import { STUDY_ABROAD_SOURCES } from "@/lib/officialSources";
 import CoursesAtMedcity from "@/components/home/courses-at-medcity/CoursesAtMedcity";
 import GermanLanguageMarquee from "@/components/landing/GermanLanguageMarquee";
+import DestinationScroll from "@/components/destination-scroll/DestinationScroll";
 
 // Update when the home page content is reviewed.
 const HOME_UPDATED = "2026-10-23";
@@ -523,7 +524,7 @@ export default async function Home() {
       <Carousel />
 
       <SearchSection />
-      <QuickAnswer updated={HOME_UPDATED} className="pb-12 mt-10">
+      <QuickAnswer updated={HOME_UPDATED} className="mt-10">
         <p>
           {`Medcity Overseas (Medcity International Overseas Corporation) is a study abroad consultancy in Kerala with ${centers.length} branches across Kerala and in Mangalore. It helps students choose countries, universities and courses, and supports admissions, scholarships, student visas, Ausbildung and pre-departure preparation. German classes are available at `}
           <a href="https://medcityacademy.com/" target="_blank" rel="noopener" className="font-bold text-primary hover:underline">
@@ -532,6 +533,7 @@ export default async function Home() {
           .
         </p>
       </QuickAnswer>
+      <DestinationScroll />
 
       <ServicesSection />
 

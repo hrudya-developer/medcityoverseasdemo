@@ -116,6 +116,11 @@ const nextConfig = {
                 hostname:
                     "placehold.co",
             },
+            {
+                protocol: "https",
+                hostname: "flagcdn.com",
+                pathname: "/w320/**",
+            },
         ],
 
         qualities: [
