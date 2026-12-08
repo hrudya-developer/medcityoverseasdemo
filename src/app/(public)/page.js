@@ -607,7 +607,10 @@ export default async function Home() {
 
       <CounsellingSection />
         <MigrationCTA />
-        <CoursesAtMedcity />
+        <CoursesAtMedcity
+          showLearningJourney={false}
+          editorialLayout
+        />
 
       <OurBranches />
 

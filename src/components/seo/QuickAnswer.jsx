@@ -9,7 +9,6 @@ import {
   Users,
   CalendarDays,
   ArrowUpRight,
-  Plane,
 } from "lucide-react";
 
 import { currentPagePath, getPageSeo } from "@/lib/pageSeo";
@@ -59,7 +58,7 @@ export default async function QuickAnswer({
       icon: MapPin,
       value: "25+",
       label: "Study Destinations",
-      gradient: "from-[#eaf7ff] to-white",
+      gradient: "from-[#f1edff] to-white",
       iconColor: "text-[#d41462]",
     },
     {
@@ -86,13 +85,10 @@ export default async function QuickAnswer({
       <div
         className="
           relative isolate overflow-hidden
-          rounded-[26px] sm:rounded-[32px]
-          border border-white/80
-          bg-gradient-to-br
-          from-[#fff7fa]
-          via-white
-          to-[#f2f8ff]
-          shadow-[0_22px_65px_rgba(22,39,72,0.10)]
+          rounded-[28px] border border-slate-200/70
+          bg-gradient-to-br from-[#e7e7e7]/30 via-white to-[#e6e6e6]/40
+          shadow-[0_24px_70px_rgba(16,44,78,0.12)]
+          sm:rounded-[34px]
         " data-aos="fade-left" data-aos-delay="100" data-aos-duration="800"
       >
         {/* Decorative background */}
@@ -101,7 +97,7 @@ export default async function QuickAnswer({
           className="pointer-events-none absolute inset-0 z-0"
           style={{
             backgroundImage:
-              "linear-gradient(rgba(148,163,184,0.11) 1px, transparent 1px), linear-gradient(90deg, rgba(148,163,184,0.11) 1px, transparent 1px)",
+              "linear-gradient(rgba(148,163,184,0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(148,163,184,0.07) 1px, transparent 1px)",
             backgroundSize: "32px 32px",
             maskImage: "linear-gradient(to bottom, black, transparent 96%)",
           }}
@@ -112,7 +108,7 @@ export default async function QuickAnswer({
             pointer-events-none absolute
             -left-24 -top-28 z-0
             h-64 w-64 rounded-full
-            bg-pink-200/25 blur-3xl
+            bg-slate-200/10 blur-3xl
             sm:h-80 sm:w-80
           "
         />
@@ -122,7 +118,7 @@ export default async function QuickAnswer({
             pointer-events-none absolute
             -right-24 top-1/4 z-0
             h-72 w-72 rounded-full
-            bg-sky-200/25 blur-3xl
+            bg-slate-200/35 blur-3xl
           "
         />
 
@@ -168,7 +164,7 @@ export default async function QuickAnswer({
               "
             >
               About{" "}
-              <span className="text-[#d41462]">
+              <span className="text-primary">
                 Medcity Overseas
               </span>
             </h2>
@@ -177,7 +173,7 @@ export default async function QuickAnswer({
               aria-hidden="true"
               className="
                 mt-4 h-1 w-20
-                rounded-full bg-[#d41462]
+                rounded-full bg-primary
               "
             />
 
@@ -185,6 +181,7 @@ export default async function QuickAnswer({
               className="
                 mt-6 space-y-4
                 break-words
+                border-l-2 border-primary/20 pl-4
                 text-[15px]
                 leading-7
                 text-slate-700
@@ -221,21 +218,21 @@ export default async function QuickAnswer({
                         flex-col items-center
                         justify-center
                         rounded-[20px] sm:rounded-[24px]
-                        border border-white/90
+                        border border-slate-200/70
                         bg-gradient-to-br ${feature.gradient}
                         px-2.5 py-4 sm:px-4 sm:py-5
                         text-center
-                        shadow-[0_8px_24px_rgba(15,23,42,0.05)]
+                        shadow-[0_12px_30px_rgba(15,23,42,0.07)]
                         transition-all duration-300
-                        hover:-translate-y-1 hover:shadow-[0_14px_32px_rgba(15,23,42,0.10)]
+                        hover:-translate-y-1 hover:border-primary/20 hover:shadow-[0_18px_38px_rgba(15,23,42,0.13)]
                         sm:min-h-[160px] sm:p-5
                       `}
                     >
                       <div
                         className={`
-                          mb-2.5 flex h-10 w-10 items-center justify-center
-                          rounded-xl border border-white/80 bg-white/80 shadow-sm
-                          sm:mb-3 sm:h-12 sm:w-12
+                          mb-2.5 flex h-11 w-11 items-center justify-center
+                          rounded-2xl border border-white bg-white/90 shadow-[0_6px_18px_rgba(15,23,42,0.08)]
+                          sm:mb-3 sm:h-14 sm:w-14
                           ${feature.iconColor}
                         `}
                       >
@@ -272,21 +269,6 @@ export default async function QuickAnswer({
                 })}
               </div>
 
-              {/* Decorative travel element */}
-              {/* <div
-                aria-hidden="true"
-                className="
-                  pointer-events-none
-                  absolute -top-5 right-4
-                  hidden text-[#d41462]
-                  sm:block
-                "
-              >
-                <Plane
-                  size={25}
-                  className="rotate-[-25deg]"
-                />
-              </div> */}
             </div>
           </div>
         </div>
@@ -297,7 +279,7 @@ export default async function QuickAnswer({
             className="
               relative z-10
               mx-4 mb-4
-              rounded-[22px]
+              rounded-[24px]
               bg-gradient-to-r
               from-[#103e6b]
               via-[#102e52]
@@ -315,9 +297,9 @@ export default async function QuickAnswer({
             <div
               className="
                 flex flex-col gap-5
-                xl:flex-row
-                xl:items-center
-                xl:justify-between
+                lg:flex-row
+                lg:items-center
+                lg:justify-between
               "
             >
               {showContact && (
@@ -413,10 +395,10 @@ export default async function QuickAnswer({
                     pt-4
                     text-xs text-white/80
                     sm:text-sm
-                    xl:border-l
-                    xl:border-t-0
-                    xl:pl-6
-                    xl:pt-0
+                    lg:border-l
+                    lg:border-t-0
+                    lg:pl-6
+                    lg:pt-0
                   "
                 >
                   <CalendarDays
