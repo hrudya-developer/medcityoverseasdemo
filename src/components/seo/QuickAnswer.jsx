@@ -369,7 +369,7 @@ export default async function QuickAnswer({
           >
             <span
               aria-hidden="true"
-              className="absolute -left-5 top-0 h-full w-9 rounded-full bg-primary"
+              className="absolute -left-5 top-0 h-full w-7 rounded-full bg-primary"
             />
 
             <div

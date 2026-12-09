@@ -10,6 +10,7 @@ import {
 
 import HeroVideo from "./HeroVideo";
 import HeroSocialLinks from "./HeroSocialLinks";
+import TrustedUsersBadge from "./TrustedUsersBadge";
 
 const heroSlides = [
     {
@@ -532,6 +533,7 @@ export default function Carousel() {
                 </div>
 
                 <HeroSocialLinks />
+                <TrustedUsersBadge />
             </div>
         </section>
     );
