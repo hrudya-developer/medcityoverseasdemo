@@ -261,7 +261,7 @@ const Topbar = () => {
                 className="relative z-10 mx-auto flex h-full w-full max-w-[1600px] items-center justify-between gap-4 px-3 xl:px-6 2xl:px-8"
             >
                 <div
-                    className="min-w-0 shrink-0 overflow-hidden rounded-2xl border border-white/80 bg-white/90 shadow-[0_6px_20px_rgba(15,23,42,0.10)] backdrop-blur-md"
+                    className="min-w-0 shrink-0 overflow-hidden rounded-2xl"
                 >
                     <WebsiteSwitch />
                 </div>
@@ -321,7 +321,7 @@ const Topbar = () => {
                         title="Download Mobile App"
                     />
 
-                    <ActionCard
+                    {/* <ActionCard
                         href="/contact-us"
                         icon={
                             <PhoneCall
@@ -345,7 +345,7 @@ const Topbar = () => {
               hover:to-rose-50
             "
                         title="Contact Us"
-                    />
+                    /> */}
 
                     <ActionCard
                         href="/study-in-germany"

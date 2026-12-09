@@ -261,7 +261,7 @@ export default function Carousel() {
                 <div className="home-hero-content relative z-20 flex h-full items-center">
                     <div
                         className="
-                            mx-auto w-full max-w-[1440px]
+                            mx-auto w-full max-w-[1600px]
                             px-5 sm:px-10
                             lg:px-16 xl:px-24
                         "
@@ -406,7 +406,7 @@ export default function Carousel() {
                                             sm:text-sm
                                         "
                                     >
-                                        Get free counselling
+                                        Talk to Our Experts
 
                                         <ArrowUpRight
                                             size={17}

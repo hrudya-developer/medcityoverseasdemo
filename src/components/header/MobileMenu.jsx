@@ -59,6 +59,11 @@ export default function MobileMenu({
         setExploreOpen,
     ] = useState(false);
 
+    const [
+        topOffset,
+        setTopOffset,
+    ] = useState(56);
+
     useEffect(() => {
         closeMenu();
 
@@ -86,12 +91,37 @@ export default function MobileMenu({
             }
         };
 
+        const navbar =
+            document.querySelector(
+                "[data-site-navbar]"
+            );
+
+        const syncToNavbar = () => {
+            if (!navbar) {
+                return;
+            }
+
+            setTopOffset(
+                Math.round(
+                    navbar.getBoundingClientRect()
+                        .bottom
+                )
+            );
+        };
+
+        syncToNavbar();
+
         document.body.style.overflow =
             "hidden";
 
         document.addEventListener(
             "keydown",
             handleEscape
+        );
+
+        window.addEventListener(
+            "resize",
+            syncToNavbar
         );
 
         return () => {
@@ -101,6 +131,11 @@ export default function MobileMenu({
             document.removeEventListener(
                 "keydown",
                 handleEscape
+            );
+
+            window.removeEventListener(
+                "resize",
+                syncToNavbar
             );
         };
     }, [
@@ -144,28 +179,44 @@ export default function MobileMenu({
         <div
             className="
                 fixed
-                inset-0
-                top-16
-                z-40
-                bg-black/70
-                backdrop-blur-md
-                lg:hidden
+                inset-x-0
+                bottom-0
+                z-[55]
+                xl:hidden
             "
-            onClick={
-                closeMenu
-            }
+            style={{
+                top: topOffset,
+            }}
         >
+            <button
+                type="button"
+                aria-label="Close navigation menu"
+                className="
+                    absolute
+                    inset-0
+                    bg-black/70
+                    backdrop-blur-md
+                "
+                onClick={
+                    closeMenu
+                }
+            />
+
             <nav
                 id="mobile-navigation"
                 aria-label="Mobile navigation"
                 className="
-                    relative
+                    absolute
+                    inset-y-0
+                    right-0
                     isolate
-                    max-h-[calc(100dvh-4rem)]
+                    flex
+                    w-[min(88vw,22.85rem)]
+                    flex-col
                     overflow-x-hidden
                     overflow-y-auto
 
-                    border-t
+                    border-l
                     border-white/10
 
                     bg-gradient-to-b
@@ -176,13 +227,8 @@ export default function MobileMenu({
                     px-4
                     py-5
 
-                    shadow-[0_30px_90px_rgba(0,0,0,0.55)]
+                    shadow-[-24px_0_70px_rgba(0,0,0,0.45)]
                 "
-                onClick={(
-                    event
-                ) =>
-                    event.stopPropagation()
-                }
             >
                 {/* BACKGROUND GLOW */}
 
