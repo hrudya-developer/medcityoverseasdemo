@@ -1,15 +1,17 @@
 
 import {
   MessageCircle,
-  Phone,
-  Sparkles,
+  Plane,
   GraduationCap,
   MapPin,
-  Award,
+  Trophy,
   Users,
   CalendarDays,
-  ArrowUpRight,
+  ArrowRight,
+  ChevronRight,
 } from "lucide-react";
+import Link from "next/link";
+import QuickAnswerCount from "./QuickAnswerCount";
 
 import { currentPagePath, getPageSeo } from "@/lib/pageSeo";
 import { templateShowsQuickAnswer } from "@/lib/quickAnswerPaths";
@@ -50,30 +52,39 @@ export default async function QuickAnswer({
     {
       icon: GraduationCap,
       value: "10,000+",
+      count: 10000,
+      suffix: "+",
       label: "Students Guided",
-      gradient: "from-[#fff0f5] to-white",
-      iconColor: "text-[#d41462]",
+      gradient: "from-[#fff0f5] to-[#fffafd]",
+      iconColor: "text-[#e74782]",
+      cornerColor: "bg-pink-200/55",
     },
     {
       icon: MapPin,
       value: "25+",
+      count: 25,
+      suffix: "+",
       label: "Study Destinations",
-      gradient: "from-[#f1edff] to-white",
-      iconColor: "text-[#d41462]",
+      gradient: "from-[#edf5ff] to-[#fafdff]",
+      iconColor: "text-[#4099f4]",
+      cornerColor: "bg-blue-200/60",
     },
     {
-      icon: Award,
+      icon: Trophy,
       value: "18",
+      count: 18,
       label: "Branches in South India",
-      gradient: "from-[#fff7ec] to-white",
-      iconColor: "text-[#d41462]",
+      gradient: "from-[#fff7eb] to-[#fffdf8]",
+      iconColor: "text-[#f5b83d]",
+      cornerColor: "bg-amber-200/60",
     },
     {
       icon: Users,
       value: "Expert",
       label: "Visa & Admission Support",
-      gradient: "from-[#edf9f3] to-white",
-      iconColor: "text-[#d41462]",
+      gradient: "from-[#f3efff] to-[#fcfaff]",
+      iconColor: "text-[#8b6df0]",
+      cornerColor: "bg-violet-200/60",
     },
   ];
 
@@ -85,11 +96,11 @@ export default async function QuickAnswer({
       <div
         className="
           relative isolate overflow-hidden
-          rounded-[28px] border border-slate-200/70
+          rounded-2xl border border-slate-200/70
           bg-gradient-to-br from-[#e7e7e7]/30 via-white to-[#e6e6e6]/40
           shadow-[0_24px_70px_rgba(16,44,78,0.12)]
           sm:rounded-[34px]
-        " data-aos="fade-left" data-aos-delay="100" data-aos-duration="800"
+        "
       >
         {/* Decorative background */}
         <div
@@ -128,7 +139,7 @@ export default async function QuickAnswer({
             relative z-10
             grid grid-cols-1
             gap-8
-            p-5 sm:p-8
+            p-4 sm:p-8
             lg:grid-cols-12
             lg:gap-10
             lg:p-10
@@ -139,31 +150,35 @@ export default async function QuickAnswer({
           <div className="min-w-0 lg:col-span-6 xl:col-span-6">
             <div
               className="
-                inline-flex items-center gap-2
+                inline-flex items-center gap-2.5
                 rounded-full
-                border border-pink-100
-                bg-white/85
-                px-4 py-2
-                text-xs font-extrabold uppercase tracking-[0.14em]
-                text-[#c81058]
-                shadow-sm
+                border border-pink-200/80
+                bg-white/90
+                px-3.5 py-2 sm:px-4
+                text-[clamp(0.65rem,0.8vw,0.75rem)] font-extrabold uppercase tracking-[0.16em]
+                text-primary shadow-[0_5px_16px_rgba(192,31,83,0.06)]
+                transition-all duration-300
+                hover:shadow-[0_8px_20px_rgba(192,31,83,0.1)]
+                shadow-[0_5px_16px_rgba(192,31,83,0.06)]
               "
+              data-aos="fade-down"
+              data-aos-delay="80"
             >
-              <Sparkles size={16} aria-hidden="true" />
+              <Plane size={17} fill="currentColor" aria-hidden="true" />
               In Short
             </div>
 
             <h2
               className="
-                mt-5
-                text-[1.65rem] font-black leading-tight
-                tracking-tight
-                text-[#102c4e]
-                sm:text-3xl
-                xl:text-[40px]
+                mt-4 flex flex-col
+                text-[clamp(1.9rem,5vw,3.25rem)]
+                font-black leading-[0.98]
+                tracking-[-0.045em]
               "
+              data-aos="fade-up"
+              data-aos-delay="140"
             >
-              About{" "}
+              <span className="text-[#10234b]">About</span>
               <span className="text-primary">
                 Medcity Overseas
               </span>
@@ -172,23 +187,22 @@ export default async function QuickAnswer({
             <div
               aria-hidden="true"
               className="
-                mt-4 h-1 w-20
-                rounded-full bg-primary
+                mt-3 h-[5px] w-[clamp(5rem,9vw,9rem)]
+                -rotate-[2deg] rounded-[100%]
+                bg-[#ffc43b]
               "
             />
 
             <div
               className="
-                mt-6 space-y-4
+                mt-5 space-y-3
                 break-words
-                border-l-2 border-primary/20 pl-4
-                text-[15px]
-                leading-7
-                text-slate-700
-                sm:text-base
-                sm:leading-8
-                lg:text-[17px]
+                text-[clamp(0.875rem,1.05vw,1.0625rem)]
+                leading-[1.55]
+                text-[#354158]
               "
+              data-aos="fade-up"
+              data-aos-delay="220"
             >
               {paragraphs
                 ? paragraphs.map((paragraph, index) => (
@@ -196,6 +210,59 @@ export default async function QuickAnswer({
                   ))
                 : content}
             </div>
+
+            {showContact && (
+              <div
+                className="mt-5 flex flex-wrap items-center gap-2.5 sm:mt-6 sm:gap-4"
+                data-aos="fade-up"
+                data-aos-delay="300"
+              >
+                <a
+                  href={`tel:${phone}`}
+                  aria-label={`Talk to a counsellor at ${phoneDisplay}`}
+                  className="
+                    group inline-flex min-h-11 max-w-full items-center gap-2.5
+                    rounded-xl bg-gradient-to-r from-primary to-secondary
+                    px-3.5 py-2 text-[clamp(0.75rem,0.9vw,0.875rem)] font-extrabold text-white sm:min-h-12 sm:gap-3 sm:px-5 sm:py-2.5
+                    shadow-[0_10px_24px_rgba(192,16,88,0.22)]
+                    transition-all duration-300 hover:-translate-y-0.5
+                    hover:shadow-[0_14px_30px_rgba(192,16,88,0.3)]
+                    focus-visible:outline-none focus-visible:ring-2
+                    focus-visible:ring-primary focus-visible:ring-offset-2
+                  "
+                >
+                  Talk to a counsellor
+                  <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-white text-[#c81058] sm:size-8">
+                    <ArrowRight size={17} aria-hidden="true" />
+                  </span>
+                </a>
+
+                {whatsapp && (
+                  <a
+                    href={whatsapp}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="
+                      inline-flex min-h-11 max-w-full items-center gap-2
+                      rounded-xl border border-slate-200 bg-blue-50
+                      px-4 py-2 text-[clamp(0.75rem,0.9vw,0.875rem)] font-bold text-[#10234b] sm:min-h-12 sm:gap-2.5 sm:px-5 sm:py-2.5
+                      shadow-[0_5px_18px_rgba(16,35,75,0.05)]
+                      transition-all duration-300 hover:-translate-y-0.5
+                      hover:border-green-200 hover:bg-green-50/70
+                      focus-visible:outline-none focus-visible:ring-2
+                      focus-visible:secondary focus-visible:ring-offset-2
+                    "
+                  >
+                    <MessageCircle
+                      size={17}
+                      className="text-[#25a85a]"
+                      aria-hidden="true"
+                    />
+                    WhatsApp
+                  </a>
+                )}
+              </div>
+            )}
           </div>
 
           {/* Right feature cards */}
@@ -204,40 +271,47 @@ export default async function QuickAnswer({
               <div
                 className="
                   grid grid-cols-2
-                  gap-3 sm:gap-4
+                  gap-2.5 min-[420px]:gap-3 sm:gap-4
                 "
               >
-                {features.map((feature) => {
+                {features.map((feature, index) => {
                   const Icon = feature.icon;
 
                   return (
                     <div
                       key={feature.label}
                       className={`
-                        group flex min-w-0
+                        group relative isolate flex min-h-[132px] min-w-0
                         flex-col items-center
                         justify-center
-                        rounded-[20px] sm:rounded-[24px]
-                        border border-slate-200/70
+                        overflow-hidden rounded-[20px] sm:rounded-[28px]
+                        border border-white/90
                         bg-gradient-to-br ${feature.gradient}
-                        px-2.5 py-4 sm:px-4 sm:py-5
+                        px-2 py-3 sm:px-4 sm:py-5
                         text-center
-                        shadow-[0_12px_30px_rgba(15,23,42,0.07)]
+                        shadow-[0_14px_34px_rgba(16,35,75,0.08)]
                         transition-all duration-300
-                        hover:-translate-y-1 hover:border-primary/20 hover:shadow-[0_18px_38px_rgba(15,23,42,0.13)]
-                        sm:min-h-[160px] sm:p-5
+                        hover:-translate-y-1 hover:shadow-[0_20px_42px_rgba(16,35,75,0.13)]
+                        min-[420px]:min-h-[148px] sm:min-h-[178px] sm:p-5
                       `}
+                      data-aos="zoom-in"
+                      data-aos-delay={120 + index * 100}
+                      data-aos-duration="700"
                     >
+                      <span
+                        aria-hidden="true"
+                        className={`absolute -bottom-12 -right-10 z-0 hidden size-32 rounded-full sm:block ${feature.cornerColor}`}
+                      />
                       <div
                         className={`
-                          mb-2.5 flex h-11 w-11 items-center justify-center
-                          rounded-2xl border border-white bg-white/90 shadow-[0_6px_18px_rgba(15,23,42,0.08)]
-                          sm:mb-3 sm:h-14 sm:w-14
+                          relative z-10 mb-2 flex h-10 w-10 items-center justify-center
+                          rounded-full border border-white bg-white shadow-[0_6px_18px_rgba(16,35,75,0.08)]
+                          sm:mb-3 sm:h-14 sm:w-14 lg:h-16 lg:w-16
                           ${feature.iconColor}
                         `}
                       >
                         <Icon
-                          size={25}
+                          className="h-6 w-6 sm:h-7 sm:w-7 lg:h-8 lg:w-8"
                           strokeWidth={1.8}
                           aria-hidden="true"
                         />
@@ -245,21 +319,25 @@ export default async function QuickAnswer({
 
                       <p
                         className="
-                          text-lg font-black leading-tight
-                          text-[#102c4e]
-                          sm:text-2xl
-                          lg:text-[28px]
+                          relative z-10 max-w-full break-words text-[clamp(1.125rem,2.5vw,2.65rem)] font-black leading-tight
+                          tracking-[-0.03em] text-[#10234b]
                         "
                       >
-                        {feature.value}
+                        {feature.count === undefined ? (
+                          feature.value
+                        ) : (
+                          <QuickAnswerCount
+                            value={feature.count}
+                            suffix={feature.suffix}
+                          />
+                        )}
                       </p>
 
                       <p
                         className="
-                          mt-1
-                          max-w-[14ch] text-[11px] font-semibold
-                          leading-5 text-slate-600
-                          sm:text-sm
+                          relative z-10 mt-1
+                          max-w-full text-[clamp(0.625rem,0.9vw,0.875rem)] font-semibold
+                          leading-[1.35] text-slate-600
                         "
                       >
                         {feature.label}
@@ -277,128 +355,46 @@ export default async function QuickAnswer({
         {(showContact || updatedText) && (
           <div
             className="
-              relative z-10
-              mx-4 mb-4
-              rounded-[24px]
-              bg-gradient-to-r
-              from-[#103e6b]
-              via-[#102e52]
-              to-[#0c2342]
-              px-4 py-5
-              text-white
-              shadow-[0_14px_35px_rgba(12,35,66,0.22)]
-              ring-1 ring-white/10
-              sm:mx-6 sm:mb-6
-              sm:px-6
-              lg:mx-10 lg:mb-8
-              lg:px-8
+              relative z-10 mx-3 mb-3 flex flex-col gap-4
+              overflow-hidden rounded-[26px]
+              bg-gradient-to-r from-[#10234b] via-[#142a55] to-[#10234b]
+              px-5 py-4 text-white
+              shadow-[0_14px_35px_rgba(12,35,66,0.2)]
+              sm:mx-6 sm:mb-6 sm:rounded-xl sm:px-7 sm:py-3
+              xl:mx-10 xl:mb-8 xl:flex-row xl:items-center xl:justify-between
+              xl:px-8
             "
+            data-aos="fade-up"
+            data-aos-delay="180"
           >
+            <span
+              aria-hidden="true"
+              className="absolute -left-5 top-0 h-full w-9 rounded-full bg-primary"
+            />
+
             <div
               className="
-                flex flex-col gap-5
-                lg:flex-row
-                lg:items-center
-                lg:justify-between
+                relative z-10 flex min-w-0 items-center gap-3
+                sm:gap-5
               "
             >
-              {showContact && (
-                <div
-                  className="
-                    flex min-w-0
-                    flex-col gap-3
-                    sm:flex-row
-                    sm:flex-wrap
-                    sm:items-center
-                    sm:gap-4
-                  "
-                >
-                  <span
-                    className="
-                      text-sm font-semibold
-                      sm:text-base
-                    "
-                  >
-                    Talk to a counsellor:
-                  </span>
+              <Users
+                className="h-7 w-7 shrink-0 text-white sm:h-8 sm:w-8"
+                strokeWidth={1.7}
+                aria-hidden="true"
+              />
+              <p className="text-[clamp(0.875rem,1vw,1.125rem)] font-bold leading-snug">
+                Let&apos;s plan your study abroad journey together
+              </p>
+            </div>
 
-                  <a
-                    href={`tel:${phone}`}
-                    className="
-                      inline-flex w-fit
-                      items-center gap-2
-                      rounded-full
-                      bg-white
-                      px-4 py-2.5
-                      text-sm font-bold
-                      text-[#d41462]
-                      transition-all duration-200
-                      hover:bg-pink-50
-                      hover:shadow-lg
-                      focus-visible:outline
-                      focus-visible:outline-2
-                      focus-visible:outline-offset-2
-                      focus-visible:outline-white
-                      sm:px-5
-                    "
-                  >
-                    <Phone
-                      size={17}
-                      aria-hidden="true"
-                    />
-                    {phoneDisplay}
-                  </a>
-
-                  {whatsapp && (
-                    <a
-                      href={whatsapp}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="
-                        inline-flex w-fit
-                        items-center gap-2
-                        rounded-full
-                        bg-white
-                        px-4 py-2.5
-                        text-sm font-bold
-                        text-[#128c4a]
-                        transition-all duration-200
-                        hover:bg-green-50
-                        hover:shadow-lg
-                        focus-visible:outline
-                        focus-visible:outline-2
-                        focus-visible:outline-offset-2
-                        focus-visible:outline-white
-                        sm:px-5
-                      "
-                    >
-                      <MessageCircle
-                        size={17}
-                        aria-hidden="true"
-                      />
-                      WhatsApp
-                      <ArrowUpRight
-                        size={14}
-                        aria-hidden="true"
-                      />
-                    </a>
-                  )}
-                </div>
-              )}
-
+            <div className="relative z-10 flex min-w-0 flex-col gap-4 sm:flex-row sm:items-center sm:justify-between xl:contents">
               {updatedText && (
                 <div
                   className="
-                    flex min-w-0
-                    items-start gap-2
-                    border-t border-white/20
-                    pt-4
-                    text-xs text-white/80
-                    sm:text-sm
-                    lg:border-l
-                    lg:border-t-0
-                    lg:pl-6
-                    lg:pt-0
+                    flex min-w-0 items-start gap-2 border-t border-white/20
+                    pt-3 text-[clamp(0.7rem,0.85vw,0.875rem)] text-white/80 sm:border-l sm:border-t-0
+                    sm:pl-5 sm:pt-0
                   "
                 >
                   <CalendarDays
@@ -408,13 +404,30 @@ export default async function QuickAnswer({
                   />
 
                   <p>
-                    Last updated{" "}
-                    <time dateTime={isoDate(updated)}>
-                      {updatedText}
-                    </time>{" "}
-                    by Medcity Overseas
+                    Last updated: {" "}
+                    <time dateTime={isoDate(updated)}>{updatedText}</time>
+                    {" "}by Medcity Overseas
                   </p>
                 </div>
+              )}
+
+              {showContact && (
+                <Link
+                  href="/contact-us"
+                  className="
+                    inline-flex min-h-11 shrink-0 items-center justify-center gap-2
+                    rounded-xl bg-white px-3 py-2.5 text-[clamp(0.75rem,0.9vw,0.875rem)] font-extrabold
+                    text-[#10234b] shadow-[0_6px_18px_rgba(0,0,0,0.12)]
+                    transition-all duration-300 hover:-translate-y-0.5
+                    hover:bg-[#fff8dc] focus-visible:outline-none
+                    focus-visible:ring-2 focus-visible:ring-white
+                    focus-visible:ring-offset-2 focus-visible:ring-offset-[#10234b]
+                    sm:px-5 sm:whitespace-nowrap
+                  "
+                >
+                  Get Free Counselling
+                  <ChevronRight size={18} aria-hidden="true" />
+                </Link>
               )}
             </div>
           </div>
