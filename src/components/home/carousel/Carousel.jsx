@@ -5,8 +5,6 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import {
     ArrowUpRight,
-    ChevronLeft,
-    ChevronRight,
     Sparkles,
 } from "lucide-react";
 
@@ -42,6 +40,11 @@ const heroSlides = [
 
 export default function Carousel() {
     const sectionRef = useRef(null);
+    const activeSlideRef = useRef(0);
+    const scrollGestureLockedRef = useRef(false);
+    const scrollUnlockTimerRef = useRef(null);
+    const touchStartYRef = useRef(null);
+    const touchHandledRef = useRef(false);
     const [activeSlide, setActiveSlide] = useState(0);
     const [prefersReducedMotion, setPrefersReducedMotion] =
         useState(false);
@@ -60,81 +63,123 @@ export default function Carousel() {
         return () => media.removeEventListener("change", update);
     }, []);
 
-    // Scroll-controlled slides
+    // Use one wheel gesture or swipe per slide. At the final slide, native
+    // downward scrolling continues into the next page section.
     useEffect(() => {
         const section = sectionRef.current;
         if (!section) return;
 
-        let ticking = false;
-
-        const updateSlide = () => {
-            const rect = section.getBoundingClientRect();
-            const distance =
-                section.offsetHeight - window.innerHeight;
-
-            if (distance > 0) {
-                const progress = Math.min(
-                    1,
-                    Math.max(0, -rect.top / distance)
-                );
-
-                const next = Math.min(
-                    heroSlides.length - 1,
-                    Math.floor(progress * heroSlides.length)
-                );
-
-                setActiveSlide((current) =>
-                    current === next ? current : next
-                );
-            }
-
-            ticking = false;
+        const unlockAfterGesture = () => {
+            window.clearTimeout(scrollUnlockTimerRef.current);
+            scrollUnlockTimerRef.current = window.setTimeout(() => {
+                scrollGestureLockedRef.current = false;
+                touchHandledRef.current = false;
+            }, 650);
         };
 
-        const onScroll = () => {
-            if (!ticking) {
-                window.requestAnimationFrame(updateSlide);
-                ticking = true;
+        const advanceSlide = (direction) => {
+            const nextSlide = activeSlideRef.current + direction;
+            if (nextSlide < 0 || nextSlide >= heroSlides.length) {
+                return false;
             }
+
+            activeSlideRef.current = nextSlide;
+            setActiveSlide(nextSlide);
+            return true;
         };
 
-        updateSlide();
+        const handleWheel = (event) => {
+            if (event.ctrlKey || event.deltaY === 0) return;
 
-        window.addEventListener("scroll", onScroll, {
+            if (scrollGestureLockedRef.current) {
+                event.preventDefault();
+                unlockAfterGesture();
+                return;
+            }
+
+            const direction = event.deltaY > 0 ? 1 : -1;
+            if (!advanceSlide(direction)) return;
+
+            event.preventDefault();
+            scrollGestureLockedRef.current = true;
+            unlockAfterGesture();
+        };
+
+        const handleTouchStart = (event) => {
+            touchStartYRef.current =
+                event.touches.length === 1
+                    ? event.touches[0].clientY
+                    : null;
+            touchHandledRef.current = false;
+        };
+
+        const handleTouchMove = (event) => {
+            if (event.touches.length !== 1 || touchStartYRef.current === null) {
+                return;
+            }
+
+            if (scrollGestureLockedRef.current) {
+                event.preventDefault();
+                unlockAfterGesture();
+                return;
+            }
+
+            const delta =
+                touchStartYRef.current - event.touches[0].clientY;
+            if (Math.abs(delta) < 8) return;
+
+            const direction = delta > 0 ? 1 : -1;
+            const nextSlide = activeSlideRef.current + direction;
+            if (nextSlide < 0 || nextSlide >= heroSlides.length) return;
+
+            // Stop page movement while this swipe is being interpreted.
+            event.preventDefault();
+
+            if (Math.abs(delta) < 42 || touchHandledRef.current) return;
+
+            touchHandledRef.current = true;
+            scrollGestureLockedRef.current = true;
+            activeSlideRef.current = nextSlide;
+            setActiveSlide(nextSlide);
+            unlockAfterGesture();
+        };
+
+        const handleTouchEnd = () => {
+            touchStartYRef.current = null;
+        };
+
+        section.addEventListener("wheel", handleWheel, { passive: false });
+        section.addEventListener("touchstart", handleTouchStart, {
             passive: true,
         });
-        window.addEventListener("resize", onScroll);
+        section.addEventListener("touchmove", handleTouchMove, {
+            passive: false,
+        });
+        section.addEventListener("touchend", handleTouchEnd, {
+            passive: true,
+        });
+        section.addEventListener("touchcancel", handleTouchEnd, {
+            passive: true,
+        });
 
         return () => {
-            window.removeEventListener("scroll", onScroll);
-            window.removeEventListener("resize", onScroll);
+            window.clearTimeout(scrollUnlockTimerRef.current);
+            section.removeEventListener("wheel", handleWheel);
+            section.removeEventListener("touchstart", handleTouchStart);
+            section.removeEventListener("touchmove", handleTouchMove);
+            section.removeEventListener("touchend", handleTouchEnd);
+            section.removeEventListener("touchcancel", handleTouchEnd);
         };
     }, []);
 
-    // Navigate using the slide controls
+    // Keep slide changes inside the one-viewport hero.
     const showSlide = (index) => {
-        const section = sectionRef.current;
-        if (!section) return;
-
         const safeIndex = Math.max(
             0,
             Math.min(heroSlides.length - 1, index)
         );
-
-        const sectionTop =
-            section.getBoundingClientRect().top + window.scrollY;
-
-        const distance =
-            section.offsetHeight - window.innerHeight;
-
-        const target =
-            sectionTop +
-            distance * (safeIndex / heroSlides.length);
-
-        window.scrollTo({
-            top: target,
-            behavior: prefersReducedMotion ? "instant" : "smooth",
-        });
+        activeSlideRef.current = safeIndex;
+        setActiveSlide(safeIndex);
     };
 
     const currentSlide = heroSlides[activeSlide];
@@ -145,12 +190,11 @@ export default function Carousel() {
             id="hero-section"
             aria-label="Study abroad hero carousel"
             aria-roledescription="carousel"
-            className="relative h-[300svh] bg-[#080b18]"
+            className="home-hero-viewport relative bg-[#080b18]"
         >
             <div
                 className="
-                    sticky top-0 isolate
-                    h-[100svh] min-h-[560px]
+                    relative isolate h-full min-h-0
                     w-full overflow-hidden
                     bg-[#080b18]
                 "
@@ -160,15 +204,15 @@ export default function Carousel() {
                     <HeroVideo />
                 </div>
 
-                {/* Lighter overlay to preserve video visibility */}
+                {/* Layered contrast keeps the video visible behind the copy. */}
                 <div
                     aria-hidden="true"
                     className="
                         pointer-events-none absolute inset-0 z-10
                         bg-gradient-to-r
-                        from-[#080b18]/75
-                        via-[#080b18]/40
-                        to-[#080b18]/10
+                        from-[#07111f]/85
+                        via-[#07111f]/50
+                        to-[#07111f]/10
                     "
                 />
 
@@ -177,9 +221,9 @@ export default function Carousel() {
                     className="
                         pointer-events-none absolute inset-0 z-10
                         bg-gradient-to-t
-                        from-[#080b18]/50
+                        from-[#07111f]/55
                         via-transparent
-                        to-[#080b18]/15
+                        to-[#07111f]/15
                     "
                 />
 
@@ -190,7 +234,7 @@ export default function Carousel() {
                         pointer-events-none absolute
                         -left-40 top-1/4 z-10
                         size-[380px] rounded-full
-                        bg-[#c01f53]/20 blur-[120px]
+                        bg-[#c01f53]/25 blur-[120px]
                     "
                 />
 
@@ -214,7 +258,7 @@ export default function Carousel() {
                 </div>
 
                 {/* Main content */}
-                <div className="relative z-20 flex h-full items-center">
+                <div className="home-hero-content relative z-20 flex h-full items-center">
                     <div
                         className="
                             mx-auto w-full max-w-[1440px]
@@ -238,7 +282,7 @@ export default function Carousel() {
                                 {/* Eyebrow */}
                                 <div
                                     className="
-                                        inline-flex max-w-full
+                                        home-hero-eyebrow inline-flex max-w-full
                                         items-center gap-2.5
                                         rounded-full
                                         border border-white/20
@@ -273,10 +317,10 @@ export default function Carousel() {
                                 {/* Main heading */}
                                 <h1
                                     className="
-                                        mt-6 max-w-3xl
+                                        home-hero-title mt-4 max-w-3xl
                                         font-nunito font-bold
-                                        text-[clamp(2.45rem,5.5vw,5.2rem)]
-                                        leading-[1.08]
+                                        text-[clamp(2rem,6.6vw,4.8rem)]
+                                        leading-[1.04]
                                         tracking-[-0.045em]
                                         text-white
                                     "
@@ -287,11 +331,11 @@ export default function Carousel() {
 
                                     <span
                                         className="
-                                            mt-1 block
+                                            home-hero-highlight mt-1 block
                                             bg-gradient-to-r
-                                            from-[#f0ea2c]
-                                            via-[#ffb7cf]
-                                            to-[#e74778]
+                                            from-[#fff4a3]
+                                            via-[#ff8eae]
+                                            to-[#f7c96b]
                                             bg-clip-text
                                             text-transparent
                                         "
@@ -303,10 +347,10 @@ export default function Carousel() {
                                 {/* Description */}
                                 <p
                                     className="
-                                        mt-5 max-w-lg
-                                        text-[13px] leading-6
+                                        home-hero-description mt-3 max-w-lg
+                                        text-sm leading-6
                                         text-white/90
-                                        sm:text-base sm:leading-7
+                                        sm:mt-5 sm:text-base sm:leading-7
                                         lg:text-[17px]
                                     "
                                 >
@@ -316,10 +360,10 @@ export default function Carousel() {
                                 {/* Accent */}
                                 <div
                                     className="
-                                        mt-5 flex items-center gap-3
+                                        home-hero-accent mt-3 flex items-center gap-3
                                         text-[11px] font-bold
                                         tracking-wide text-[#f0ea2c]
-                                        sm:text-sm
+                                        sm:mt-5 sm:text-sm
                                     "
                                 >
                                     <span className="h-[2px] w-7 rounded-full bg-[#c01f53]" />
@@ -329,22 +373,25 @@ export default function Carousel() {
                                 {/* CTA buttons */}
                                 <div
                                     className="
-                                        mt-7 flex flex-wrap
-                                        items-center gap-3
-                                        sm:mt-9 sm:gap-4
+                                        home-hero-actions mt-5 flex flex-col
+                                        items-stretch gap-2.5
+                                        min-[480px]:flex-row
+                                        min-[480px]:items-center
+                                        min-[480px]:gap-3
+                                        sm:mt-8 sm:gap-4
                                     "
                                 >
                                     <Link
                                         href="/contact-us"
                                         className="
                                             group inline-flex
-                                            min-h-12 items-center
+                                            w-full min-h-11 items-center
                                             justify-center gap-3
                                             rounded-xl
                                             bg-gradient-to-r
                                             from-[#c01f53]
                                             to-[#e74778]
-                                            px-5 py-3
+                                            px-4 py-2.5
                                             text-xs font-extrabold
                                             text-white
                                             shadow-[0_12px_30px_rgba(192,31,83,0.35)]
@@ -354,6 +401,7 @@ export default function Carousel() {
                                             focus-visible:outline-none
                                             focus-visible:ring-2
                                             focus-visible:ring-[#f0ea2c]
+                                            min-[480px]:w-auto
                                             sm:min-h-14 sm:px-7
                                             sm:text-sm
                                         "
@@ -374,18 +422,19 @@ export default function Carousel() {
                                     <a
                                         href="#study-abroad-steps"
                                         className="
-                                            inline-flex min-h-12
+                                            inline-flex w-full min-h-11
                                             items-center justify-center
                                             gap-2 rounded-xl
                                             border border-white/30
                                             bg-white/10
-                                            px-5 py-3
+                                            px-4 py-2.5
                                             text-xs font-bold
                                             text-white
                                             backdrop-blur-md
                                             transition-all duration-300
                                             hover:border-[#f0ea2c]
                                             hover:bg-white/20
+                                            min-[480px]:w-auto
                                             sm:min-h-14 sm:px-6
                                             sm:text-sm
                                         "
@@ -399,11 +448,11 @@ export default function Carousel() {
                             {/* Bottom navigation */}
                             <div
                                 className="
-                                    mt-8 flex max-w-3xl
+                                    home-hero-navigation mt-5 flex max-w-3xl
                                     flex-wrap items-center
-                                    justify-between gap-4
+                                    justify-start gap-4
                                     border-t border-white/20
-                                    pt-5 sm:mt-10 sm:pt-6
+                                    pt-4 sm:mt-8 sm:pt-5
                                 "
                             >
                                 {/* Slide indicators */}
@@ -446,61 +495,6 @@ export default function Carousel() {
                                     ))}
                                 </div>
 
-                                {/* Previous / next */}
-                                <div className="flex items-center gap-2">
-                                    <span className="mr-2 text-[11px] font-extrabold tracking-widest text-white/85 sm:text-xs">
-                                        {String(activeSlide + 1).padStart(2, "0")}
-                                        <span className="mx-1.5 text-white/40">/</span>
-                                        {String(heroSlides.length).padStart(2, "0")}
-                                    </span>
-
-                                    <button
-                                        type="button"
-                                        aria-label="Previous slide"
-                                        disabled={activeSlide === 0}
-                                        onClick={() =>
-                                            showSlide(activeSlide - 1)
-                                        }
-                                        className="
-                                            flex size-9 items-center
-                                            justify-center rounded-full
-                                            border border-white/25
-                                            bg-white/10 text-white
-                                            transition hover:bg-white/25
-                                            hover:border-[#f0ea2c]
-                                            disabled:cursor-not-allowed
-                                            disabled:opacity-30
-                                            sm:size-11
-                                        "
-                                    >
-                                        <ChevronLeft size={19} />
-                                    </button>
-
-                                    <button
-                                        type="button"
-                                        aria-label="Next slide"
-                                        disabled={
-                                            activeSlide ===
-                                            heroSlides.length - 1
-                                        }
-                                        onClick={() =>
-                                            showSlide(activeSlide + 1)
-                                        }
-                                        className="
-                                            flex size-9 items-center
-                                            justify-center rounded-full
-                                            border border-white/25
-                                            bg-white/10 text-white
-                                            transition hover:bg-white/25
-                                            hover:border-[#f0ea2c]
-                                            disabled:cursor-not-allowed
-                                            disabled:opacity-30
-                                            sm:size-11
-                                        "
-                                    >
-                                        <ChevronRight size={19} />
-                                    </button>
-                                </div>
                             </div>
                         </div>
                     </div>
@@ -510,7 +504,7 @@ export default function Carousel() {
                 <div
                     className="
                         pointer-events-none absolute
-                        bottom-5 left-1/2 z-30
+                        home-hero-scroll-indicator bottom-5 left-1/2 z-30
                         hidden -translate-x-1/2
                         flex-col items-center gap-2
                         sm:flex

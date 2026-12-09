@@ -2,7 +2,6 @@
 import "./globals.css";
 
 import { Nunito } from "next/font/google";
-import Script from "next/script";
 import StoreProvider from "@/lib/redux/StoreProvider";
 
 const nunito = Nunito({
@@ -53,12 +52,6 @@ export default function RootLayout({ children }) {
                     href="https://www.youtube.com"
                 />
             </head>
-
-            {/* Load YouTube API early */}
-            <Script
-                src="https://www.youtube.com/iframe_api"
-                strategy="beforeInteractive"
-            />
 
             <body
                 id="page-top"
