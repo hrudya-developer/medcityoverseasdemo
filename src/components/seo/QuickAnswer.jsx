@@ -171,7 +171,7 @@ export default async function QuickAnswer({
             <h2
               className="
                 mt-4 flex flex-col
-                text-[clamp(1.9rem,5vw,3.25rem)]
+                text-[clamp(1.9rem,5vw,3rem)]
                 font-black leading-[0.98]
                 tracking-[-0.045em]
               "
@@ -319,7 +319,7 @@ export default async function QuickAnswer({
 
                       <p
                         className="
-                          relative z-10 max-w-full break-words text-[clamp(1.125rem,2.5vw,2.65rem)] font-black leading-tight
+                          relative z-10 max-w-full break-words text-[clamp(1.125rem,2.5vw,2.15rem)] font-black leading-tight
                           tracking-[-0.03em] text-[#10234b]
                         "
                       >
