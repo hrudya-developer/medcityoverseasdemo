@@ -18,7 +18,7 @@ export default function SearchSection({
             <section
                 id="course-search"
                 aria-label="Search study abroad courses"
-                className="relative isolate w-full overflow-hidden bg-[#1e1a19] py-12 sm:py-14 lg:py-16" data-aos="fade-up"
+                className="relative isolate w-full overflow-hidden bg-[#161010] py-12 sm:py-14 lg:py-16" data-aos="fade-up"
             >
                 <SearchSectionBackground />
 
