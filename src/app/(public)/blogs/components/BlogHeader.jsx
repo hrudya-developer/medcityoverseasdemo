@@ -54,7 +54,7 @@ export default function BlogHeader() {
 
                 <h1
                     id="study-abroad-blog-heading"
-                    className="mt-8 text-4xl font-black leading-tight text-darkPrimary md:text-6xl"
+                    className="mt-8 text-3xl font-black leading-tight text-darkPrimary md:text-4xl lg:text-5xl xl:text-6xl"
                 >
                     Latest{" "}
                     <span className="bg-gradient-to-r from-primary via-pink-500 to-secondary bg-clip-text text-transparent">

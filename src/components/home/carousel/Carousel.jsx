@@ -343,7 +343,7 @@ export default function Carousel() {
                                             home-hero-highlight mt-1 block
                                             bg-gradient-to-r
                                             from-[#fff4a3]
-                                            via-[#ff8eae]
+                                            via-[#fc3d73]
                                             to-[#f7c96b]
                                             bg-clip-text
                                             text-transparent
