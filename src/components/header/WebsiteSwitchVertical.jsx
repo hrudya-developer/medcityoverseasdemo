@@ -206,6 +206,8 @@ const VerticalLinkContent = ({
 ===================================================== */
 
 const FamilyLink = ({ href, label }) => {
+    const isLms = label === "Medcity LMS";
+
     return (
         <a
             href={href}
@@ -218,13 +220,13 @@ const FamilyLink = ({ href, label }) => {
                 relative
                 flex
                 h-9
-                w-10
+                w-12
                 items-center
                 justify-center
-                rounded-full
+                rounded-xl
                 border
                 border-white/20
-                bg-white/10
+                bg-white
                 text-[10px]
                 font-extrabold
                 tracking-wide
@@ -241,7 +243,18 @@ const FamilyLink = ({ href, label }) => {
                 focus-visible:ring-logoYellow
             "
         >
-            {label === "Medcity LMS" ? "LMS" : "MA"}
+            <Image
+                src={
+                    isLms
+                        ? "/assets/Medcity-lms-logo.webp"
+                        : "/assets/Medcity-Academy-Logo.png"
+                }
+                alt={isLms ? "medcity lms logo" : "medcity academy logo"}
+                width={isLms ? 1200 : 350}
+                height={isLms ? 238 : 100}
+                sizes="40px"
+                className="h-auto max-h-6 w-10 object-contain"
+            />
 
             <Tooltip label={label} />
         </a>

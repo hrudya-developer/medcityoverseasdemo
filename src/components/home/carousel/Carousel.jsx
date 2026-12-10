@@ -11,6 +11,7 @@ import {
 import HeroVideo from "./HeroVideo";
 import HeroSocialLinks from "./HeroSocialLinks";
 import TrustedUsersBadge from "./TrustedUsersBadge";
+import WorldMapSection from "./WorldMapSection";
 
 const heroSlides = [
     {
@@ -238,6 +239,13 @@ export default function Carousel() {
                         bg-[#c01f53]/25 blur-[120px]
                     "
                 />
+
+                {/* Animated destination map on the open side of the hero. */}
+                <div className="absolute inset-y-0 right-0 z-[15] hidden w-[54%] items-center justify-center xl:flex">
+                    <div className="aspect-[2/1] w-full max-w-[960px] opacity-80">
+                        <WorldMapSection />
+                    </div>
+                </div>
 
                 {/* Progress line */}
                 <div className="absolute left-0 right-0 top-0 z-40 h-[3px] bg-white/15">
@@ -531,7 +539,6 @@ export default function Carousel() {
                         <span className="h-2 w-1 rounded-full bg-[#f0ea2c] animate-bounce" />
                     </div>
                 </div>
-
                 <HeroSocialLinks />
                 <TrustedUsersBadge />
             </div>

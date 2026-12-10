@@ -261,7 +261,7 @@ const Topbar = () => {
                 className="relative z-10 mx-auto flex h-full w-full max-w-[1600px] items-center justify-between gap-4 px-3 xl:px-6 2xl:px-8"
             >
                 <div
-                    className="min-w-0 shrink-0 overflow-hidden rounded-2xl"
+                    className="min-w-0 shrink-0 rounded-2xl"
                 >
                     <WebsiteSwitch />
                 </div>

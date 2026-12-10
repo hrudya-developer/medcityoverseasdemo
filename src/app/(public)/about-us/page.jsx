@@ -146,7 +146,10 @@ export default async function AboutUsPage() {
         <Counsellors />
 
         <CoreValues />
-        <CoursesAtMedcity showLearningJourney={false} />
+        <CoursesAtMedcity
+          showLearningJourney={false}
+          editorialLayout
+        />
 
         <AboutFAQ />
 

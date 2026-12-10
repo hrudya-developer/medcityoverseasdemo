@@ -224,8 +224,8 @@ export default function MobileMenu({
                     via-darkPrimary
                     to-[#14060c]
 
-                    px-4
-                    py-5
+                    px-3
+                    py-3
 
                     shadow-[-24px_0_70px_rgba(0,0,0,0.45)]
                 "
@@ -316,7 +316,7 @@ export default function MobileMenu({
                     MAIN MENU
                 ================================================= */}
 
-                <ul className="space-y-2">
+                <ul className="space-y-1.5">
                     {navItems.map(
                         (
                             item
@@ -346,14 +346,15 @@ export default function MobileMenu({
                                         }
                                         className={`
                                             flex
-                                            min-h-12
+                                            min-h-11
                                             items-center
                                             justify-between
                                             rounded-xl
                                             border
-                                            px-4
-                                            py-3
-                                            font-semibold
+                                            px-3
+                                            py-2
+                                            text-sm
+                                            font-medium
                                             transition-all
                                             duration-300
 
@@ -384,7 +385,7 @@ export default function MobileMenu({
 
                                         <ChevronRight
                                             size={
-                                                18
+                                                16
                                             }
                                             aria-hidden="true"
                                             className="
@@ -419,16 +420,17 @@ export default function MobileMenu({
                             aria-controls="mobile-explore-menu"
                             className={`
                                 flex
-                                min-h-12
+                                min-h-11
                                 w-full
                                 items-center
                                 justify-between
                                 rounded-xl
                                 border
-                                px-4
-                                py-3
+                                px-3
+                                py-2
                                 text-left
-                                font-semibold
+                                text-sm
+                                font-medium
                                 transition-all
                                 duration-300
 
@@ -457,7 +459,7 @@ export default function MobileMenu({
 
                             <ChevronDown
                                 size={
-                                    18
+                                    16
                                 }
                                 aria-hidden="true"
                                 className={`
@@ -539,15 +541,15 @@ export default function MobileMenu({
                                                     }
                                                     className={`
                                                         flex
-                                                        min-h-11
+                                                        min-h-10
                                                         items-center
                                                         justify-between
                                                         rounded-xl
                                                         border
                                                         px-3
-                                                        py-2.5
-                                                        text-sm
-                                                        font-semibold
+                                                        py-2
+                                                        text-[13px]
+                                                        font-medium
                                                         transition-all
                                                         duration-300
 
@@ -576,7 +578,7 @@ export default function MobileMenu({
 
                                                     <ChevronRight
                                                         size={
-                                                            16
+                                                            14
                                                         }
                                                         aria-hidden="true"
                                                         className="
@@ -601,12 +603,12 @@ export default function MobileMenu({
                 <div
                     className="
                         relative
-                        mt-4
+                        mt-3
                         rounded-2xl
                         border
                         border-white/10
                         bg-white/[0.055]
-                        p-2.5
+                        p-2
                         shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_30px_rgba(0,0,0,0.22)]
                         backdrop-blur-xl
                     "
@@ -626,7 +628,7 @@ export default function MobileMenu({
                         "
                     />
 
-                    <div className="mb-1 flex items-center justify-between px-1">
+                    <div className="mb-0.5 flex items-center justify-between px-1">
                         <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-white/65">
                             Quick links
                         </p>
@@ -648,11 +650,11 @@ export default function MobileMenu({
 
                 <div
                     className="
-                        mt-5
-                        space-y-3
+                        mt-3
+                        space-y-2
                         border-t
                         border-white/10
-                        pt-5
+                        pt-3
                     "
                 >
                     <button
@@ -664,7 +666,7 @@ export default function MobileMenu({
                         }}
                         className="
                             flex
-                            min-h-12
+                            min-h-11
                             w-full
                             items-center
                             justify-center
@@ -674,9 +676,10 @@ export default function MobileMenu({
 
                             bg-logoYellow
 
-                            px-4
+                            px-3
 
                             font-black
+                            text-sm
                             text-darkPrimary
 
                             shadow-[0_10px_26px_rgba(247,236,34,0.18)]
@@ -697,7 +700,7 @@ export default function MobileMenu({
                     >
                         <Headset
                             size={
-                                18
+                                16
                             }
                             aria-hidden="true"
                         />
@@ -713,7 +716,7 @@ export default function MobileMenu({
                         }
                         className="
                             flex
-                            min-h-12
+                            min-h-11
                             w-full
                             items-center
                             justify-center
@@ -726,9 +729,10 @@ export default function MobileMenu({
 
                             bg-white/[0.06]
 
-                            px-4
+                            px-3
 
                             font-bold
+                            text-sm
                             text-white
 
                             shadow-sm
@@ -751,7 +755,7 @@ export default function MobileMenu({
                     >
                         <UserRound
                             size={
-                                18
+                                16
                             }
                             aria-hidden="true"
                         />

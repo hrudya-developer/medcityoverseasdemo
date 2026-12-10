@@ -1,84 +1,70 @@
+import Image from "next/image";
+import { ExternalLink } from "lucide-react";
 
 const WebsiteSwitch = () => {
   return (
-    <div className="flex flex-wrap items-center justify-center gap-3 py-3">
+    <div className="flex items-center gap-1.5 rounded-2xl border border-slate-200/80 bg-white/75 p-1 shadow-[0_8px_24px_rgba(15,23,42,0.08)] backdrop-blur-md">
+      <span className="flex shrink-0 flex-col gap-1 px-1.5 leading-none">
+        <span className="text-[8px] font-bold uppercase tracking-[0.15em] text-slate-400">
+          More from
+        </span>
+        <span className="whitespace-nowrap text-[10px] font-extrabold tracking-tight text-slate-700">
+          Medcity Family
+        </span>
+      </span>
 
+      <span aria-hidden="true" className="h-7 w-px shrink-0 bg-slate-200" />
 
-
-      {/* MEDCITY LMS */}
       <a
         href="https://medcitylms.com/"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Visit Medcity LMS, opens in a new tab"
-        className="
-          group relative inline-flex items-center gap-3
-          overflow-hidden
-          bg-gradient-to-br from-[#fff5f8] to-white
-          px-3.5 py-2.5
-          shadow-sm shadow-[#c01f53]/5
-          transition-all duration-300
-          hover:-translate-y-1 hover:border-[#c01f53]/40
-          hover:shadow-lg hover:shadow-[#c01f53]/10
-        "
+        title="Visit Medcity LMS"
+        className="group relative inline-flex h-10 w-[148px] items-center justify-center gap-1.5 overflow-hidden rounded-xl border border-transparent bg-gradient-to-br from-rose-50/80 to-white px-2.5 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#c01f53]/20 hover:shadow-[0_7px_18px_rgba(192,31,83,0.12)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
       >
-        <span className="flex size-8 items-center justify-center rounded-lg bg-[#322046] text-white shadow-md shadow-[#c01f53]/20 transition-transform duration-300 group-hover:rotate-[-6deg] group-hover:scale-110">
-          <svg viewBox="0 0 24 24" fill="none" className="size-[17px]" stroke="currentColor" strokeWidth="1.8">
-            <path d="M3 5.5A2.5 2.5 0 0 1 5.5 3H20v16H5.5A2.5 2.5 0 0 1 3 16.5z" />
-            <path d="M3 16.5A2.5 2.5 0 0 1 5.5 14H20M8 7h8M8 10h6" />
-          </svg>
-        </span>
-
-        <span className="flex flex-col items-start">
-          <span className="text-[10px] font-medium text-[#322046]/65">
-            Learning platform
-          </span>
-          <span className="whitespace-nowrap text-xs font-semibold text-[#221630] sm:text-[13px]">
-            Medcity LMS
-          </span>
-        </span>
-
-        <span className="ml-1 text-sm text-[#322046]/50 transition-all duration-300 group-hover:translate-x-1 group-hover:text-[#322046]">
-          ↗
-        </span>
+        <Image
+          src="/assets/Medcity-lms-logo.webp"
+          alt=""
+          width={1200}
+          height={238}
+          sizes="104px"
+          className="h-auto w-[104px] object-contain"
+        />
+        <ExternalLink
+          aria-hidden="true"
+          size={13}
+          strokeWidth={2.2}
+          className="shrink-0 text-slate-400 transition-colors duration-200 group-hover:text-[#c01f53]"
+        />
+        <span aria-hidden="true" className="pointer-events-none absolute inset-x-3 bottom-0 h-0.5 origin-left scale-x-0 rounded-full bg-gradient-to-r from-[#ffbb69] to-[#c01f53] transition-transform duration-300 group-hover:scale-x-100" />
       </a>
 
-      {/* MEDCITY ACADEMY */}
+      <span aria-hidden="true" className="h-7 w-px shrink-0 bg-slate-200" />
+
       <a
         href="https://medcityacademy.com/"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Visit Medcity Academy, opens in a new tab"
-        className="
-          group relative inline-flex items-center gap-3
-          overflow-hidden
-          bg-gradient-to-br from-[#f1f8ff] to-white
-          px-3.5 py-2.5
-          shadow-sm shadow-[#0466af]/5
-          transition-all duration-300
-          hover:-translate-y-1 hover:border-[#0466af]/40
-          hover:shadow-lg hover:shadow-[#0466af]/10
-        "
+        title="Visit Medcity Academy"
+        className="group relative inline-flex h-10 w-[148px] items-center justify-center gap-1.5 overflow-hidden rounded-xl border border-transparent bg-gradient-to-br from-sky-50/80 to-white px-2.5 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#0466af]/20 hover:shadow-[0_7px_18px_rgba(4,102,175,0.12)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2"
       >
-        <span className="flex size-8 items-center justify-center rounded-lg bg-[#0466af] text-white shadow-md shadow-[#0466af]/20 transition-transform duration-300 group-hover:rotate-[6deg] group-hover:scale-110">
-          <svg viewBox="0 0 24 24" fill="none" className="size-[17px]" stroke="currentColor" strokeWidth="1.8">
-            <path d="M2 9l10-5 10 5-10 5z" />
-            <path d="M6 11v5c3.5 3 8.5 3 12 0v-5M22 9v7" />
-          </svg>
-        </span>
-
-        <span className="flex flex-col items-start">
-          <span className="text-[10px] font-medium text-[#0466af]/65">
-            Education & training
-          </span>
-          <span className="whitespace-nowrap text-xs font-semibold text-[#0B5294] sm:text-[13px]">
-            Medcity Academy
-          </span>
-        </span>
-
-        <span className="ml-1 text-sm text-[#0466af]/50 transition-all duration-300 group-hover:translate-x-1 group-hover:text-[#0466af]">
-          ↗
-        </span>
+        <Image
+          src="/assets/Medcity-Academy-Logo.png"
+          alt=""
+          width={350}
+          height={100}
+          sizes="104px"
+          className="h-auto w-[104px] object-contain"
+        />
+        <ExternalLink
+          aria-hidden="true"
+          size={13}
+          strokeWidth={2.2}
+          className="shrink-0 text-slate-400 transition-colors duration-200 group-hover:text-[#0466af]"
+        />
+        <span aria-hidden="true" className="pointer-events-none absolute inset-x-3 bottom-0 h-0.5 origin-left scale-x-0 rounded-full bg-gradient-to-r from-[#59bbf4] to-[#0466af] transition-transform duration-300 group-hover:scale-x-100" />
       </a>
     </div>
   );

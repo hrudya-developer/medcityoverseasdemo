@@ -23,10 +23,10 @@ const MOBILE_APP_URL =
 
 const WebsiteSwitchHorizontal = ({ onNavigate }) => {
     return (
-        <div className="w-full space-y-4 px-2 py-3">
+        <div className="w-full space-y-3 px-2 py-2">
 
             {/* MEDCITY FAMILY */}
-          <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 border-b border-white/10 pb-3 text-[11px] min-[380px]:text-xs">
+          <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-0.5 border-b border-white/10 pb-2 text-[10px] min-[380px]:text-[11px]">
 
     <span className="w-full text-center font-medium text-white/55">
         More from the Medcity Family:
@@ -37,9 +37,18 @@ const WebsiteSwitchHorizontal = ({ onNavigate }) => {
         target="_blank"
         rel="noopener noreferrer"
         onClick={() => onNavigate?.()}
-        className="font-bold text-logoYellow transition-colors duration-200 hover:text-white hover:underline"
+        aria-label="Visit Medcity LMS, opens in a new tab"
+        title="Medcity LMS"
+        className="inline-flex items-center font-bold text-logoYellow transition-colors duration-200 hover:text-white hover:underline"
     >
-        Medcity LMS
+        <Image
+            src="/assets/Medcity-lms-logo.webp"
+            alt="medcity lms logo"
+            width={1200}
+            height={238}
+            sizes="100px"
+            className="h-auto w-[100px] object-contain rounded-lg bg-white p-1"
+        />
     </a>
 
     <span className="text-white/25">|</span>
@@ -49,16 +58,25 @@ const WebsiteSwitchHorizontal = ({ onNavigate }) => {
         target="_blank"
         rel="noopener noreferrer"
         onClick={() => onNavigate?.()}
-        className="font-bold text-logoYellow transition-colors duration-200 hover:text-white hover:underline"
+        aria-label="Visit Medcity Academy, opens in a new tab"
+        title="Medcity Academy"
+        className="inline-flex items-center font-bold text-logoYellow transition-colors duration-200 hover:text-white hover:underline"
     >
-        Medcity Academy
+        <Image
+            src="/assets/Medcity-Academy-Logo.png"
+            alt="medcity academy logo"
+            width={350}
+            height={100}
+            sizes="100px"
+            className="h-auto w-[100px] object-contain rounded-lg bg-white p-1"
+        />
     </a>
 </div>
 
             {/* QUICK LINKS */}
             <nav
                 aria-label="Quick website links"
-                className="grid w-full grid-cols-3 items-stretch gap-2"
+                className="grid w-full grid-cols-3 items-stretch gap-1.5"
             >
                 <HorizontalInternalLink
                     href="/"
@@ -175,13 +193,13 @@ const HorizontalLinkContent = ({
     return (
         <>
             {image ? (
-                <span className="relative z-10 flex size-9 shrink-0 items-center justify-center overflow-hidden rounded-full ring-2 ring-white/10 transition-transform duration-300 group-hover:scale-110">
+                <span className="relative z-10 flex size-8 shrink-0 items-center justify-center overflow-hidden rounded-full ring-2 ring-white/10 transition-transform duration-300 group-hover:scale-110">
                     <Image
                         src={image}
                         alt={imageAlt}
-                        width={36}
-                        height={36}
-                        sizes="36px"
+                        width={32}
+                        height={32}
+                        sizes="32px"
                         className="h-full w-full object-cover"
                     />
                 </span>
@@ -189,7 +207,7 @@ const HorizontalLinkContent = ({
                 <span
                     aria-hidden="true"
                     className={`
-                        relative z-10 flex size-9 shrink-0 items-center
+                        relative z-10 flex size-8 shrink-0 items-center
                         justify-center rounded-full transition-all duration-300
                         group-hover:scale-110
                         ${iconStyle}
@@ -200,11 +218,11 @@ const HorizontalLinkContent = ({
                         }
                     `}
                 >
-                    {Icon && <Icon size={19} strokeWidth={2.1} />}
+                    {Icon && <Icon size={17} strokeWidth={2.1} />}
                 </span>
             )}
 
-            <span className="relative z-10 max-w-full whitespace-normal text-center text-[10px] font-semibold leading-tight text-white/85 min-[380px]:text-[11px]">
+            <span className="relative z-10 max-w-full whitespace-normal text-center text-[10px] font-semibold leading-tight text-white/85">
                 {label}
             </span>
 
@@ -220,9 +238,9 @@ const HorizontalLinkContent = ({
 
 /* COMMON LINK STYLES */
 const getLinkClasses = (active) => `
-    group relative flex min-h-[80px] w-full min-w-0
-    flex-col items-center justify-center gap-2
-    overflow-hidden rounded-xl border px-1.5 py-2 text-center
+    group relative flex min-h-[68px] w-full min-w-0
+    flex-col items-center justify-center gap-1.5
+    overflow-hidden rounded-xl border px-1 py-1.5 text-center
     transition-all duration-300
     focus-visible:outline-none
     focus-visible:ring-2 focus-visible:ring-logoYellow
