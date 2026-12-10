@@ -249,7 +249,7 @@ const Topbar = () => {
     return (
         <header
             id="website-topbar"
-            className="relative hidden h-14 w-full overflow-hidden border-b border-slate-200/80 bg-gradient-to-r from-slate-100 via-white to-rose-50/50 py-1 shadow-[0_4px_18px_rgba(15,23,42,0.06)] lg:block"
+            className="relative hidden h-16 w-full overflow-hidden border-b border-slate-200/80 bg-gradient-to-r from-slate-100 via-white to-rose-50/50 py-1.5 shadow-[0_4px_18px_rgba(15,23,42,0.06)] lg:block"
         >
             <div
                 aria-hidden="true"

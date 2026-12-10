@@ -212,8 +212,8 @@ export default function Carousel() {
                     className="
                         pointer-events-none absolute inset-0 z-10
                         bg-gradient-to-r
-                        from-[#07111f]/85
-                        via-[#07111f]/50
+                        from-[#000000]/71
+                        via-[#000000]/75
                         to-[#07111f]/10
                     "
                 />
@@ -241,7 +241,7 @@ export default function Carousel() {
                 />
 
                 {/* Animated destination map on the open side of the hero. */}
-                <div className="absolute inset-y-0 right-0 z-[15] hidden w-[54%] items-center justify-center xl:flex">
+                <div className="home-hero-map absolute inset-y-0 right-0 z-[15] hidden w-[54%] items-center justify-center xl:flex">
                     <div className="aspect-[2/1] w-full max-w-[960px] opacity-80">
                         <WorldMapSection />
                     </div>
