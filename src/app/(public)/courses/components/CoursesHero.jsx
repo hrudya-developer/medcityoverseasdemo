@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useRouter } from "next/navigation";
-import { Headphones } from "lucide-react";
+import { GraduationCap, Headphones, Plane, Sparkles } from "lucide-react";
 
 export default function CoursesHero() {
   const router = useRouter();
@@ -41,7 +41,7 @@ export default function CoursesHero() {
             Discover your future
           </p>
 
-          <h1 className="text-[2.25rem] font-black leading-[1.08] tracking-tight text-slate-950 min-[400px]:text-[2.5rem] sm:text-5xl md:text-[3.25rem] lg:text-[3.5rem] xl:text-6xl">
+          <h1 className="text-3xl font-black leading-[1.08] tracking-tight text-slate-950 min-[400px]:text-3xl sm:text-4xl md:text-4xl lg:text-5xl xl:text-6xl">
             Find the Right Study Abroad Course.{" "}
 
             <span className="mt-1.5 block text-primary sm:mt-2">
@@ -93,11 +93,7 @@ function HeroImage() {
         className="absolute inset-[8%] rounded-full bg-gradient-to-br from-pink-300/35 via-purple-300/25 to-blue-300/40 blur-2xl sm:blur-3xl"
       />
 
-      {/* Decorative outer rings */}
-      <div
-        aria-hidden="true"
-        className="absolute -inset-2 rounded-full border border-primary/10 sm:-inset-3"
-      />
+    
 
       <div
         aria-hidden="true"
@@ -105,16 +101,61 @@ function HeroImage() {
       />
 
       {/* Main image */}
-      <div className="relative h-full w-full overflow-hidden rounded-full border-[4px] border-white bg-white shadow-[0_24px_65px_rgba(75,85,150,0.2)] sm:border-[6px]">
+  
+
+
+<div className="absolute inset-0 flex items-center justify-center">
+
+    {/* Main circular image */}
+    <div className="relative h-[84%] w-[84%] overflow-hidden rounded-full border-[5px] border-white bg-white shadow-[0_24px_65px_rgba(75,85,150,0.2)] sm:border-[6px]">
         <Image
-          src="/assets/student-study-abroad.webp"
-          alt="Student exploring international study opportunities"
-          fill
-          priority
-          sizes="(max-width: 440px) 82vw,(max-width: 640px) 70vw,(max-width: 1024px) 62vw,45vw"
-          className="object-cover object-center"
+            src="/assets/student-study-abroad.webp"
+            alt="Student exploring international study opportunities"
+            fill
+            priority
+            sizes="(max-width: 440px) 68vw, (max-width: 640px) 60vw, (max-width: 1024px) 52vw, 38vw"
+            className="object-cover object-center"
         />
-      </div>
+    </div>
+
+    {/* Floating card - Top left */}
+    <div className="courses-float-card absolute left-0 top-[22%] z-20 flex items-center gap-3 rounded-2xl border border-white/80 bg-white/95 p-3 shadow-[0_12px_35px_rgba(15,23,42,0.13)] backdrop-blur-md sm:left-[1%] sm:p-4">
+        <div className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-[#c01f53]/10 text-[#c01f53]">
+            <GraduationCap size={21} />
+        </div>
+        <div>
+            <p className="text-[10px] font-semibold text-slate-500">
+                Explore opportunities
+            </p>
+            <p className="mt-1 text-xs font-extrabold text-slate-900 sm:text-sm">
+                Global Education
+            </p>
+        </div>
+    </div>
+
+    {/* Floating card - Bottom right */}
+    <div className="courses-float-card courses-float-delay absolute bottom-[19%] right-0 z-20 flex items-center gap-3 rounded-2xl border border-white/80 bg-white/95 p-3 shadow-[0_12px_35px_rgba(15,23,42,0.13)] backdrop-blur-md sm:right-[1%] sm:p-4">
+        <div className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-[#0466af]/10 text-[#0466af]">
+            <Plane size={20} />
+        </div>
+        <div>
+            <p className="text-[10px] font-semibold text-slate-500">
+                Your next chapter
+            </p>
+            <p className="mt-1 text-xs font-extrabold text-slate-900 sm:text-sm">
+                Starts Here
+            </p>
+        </div>
+    </div>
+
+    {/* Small decorative sparkle */}
+    <div className="courses-sparkle absolute right-[10%] top-[12%] z-20 flex size-9 items-center justify-center rounded-full bg-[#fff3c4] text-[#b88619] shadow-md sm:size-10">
+        <Sparkles size={18} />
+    </div>
+
+</div>
+
+
     </div>
   );
 }
