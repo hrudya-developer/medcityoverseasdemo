@@ -1,5 +1,5 @@
-@import "tailwindcss";
-
+@import 'tailwindcss';
+@plugin 'lightswind/plugin';
 @plugin "daisyui";
 
 :root {
@@ -867,3 +867,4 @@ body.swal2-shown {
         animation: none !important;
     }
 }
+
