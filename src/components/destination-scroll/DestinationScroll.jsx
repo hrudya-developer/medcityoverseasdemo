@@ -66,14 +66,14 @@ const DestinationScroll = () => {
                   className="flex shrink-0 items-center gap-3 rounded-xl border border-[#57d7fa]/20 bg-[#edfbff]/90 px-2.5 shadow-xs py-2 transition duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-[0_14px_30px_rgba(192,31,83,0.14)] sm:gap-3 sm:px-3 sm:py-2.5 lg:gap-3.5 lg:px-4 lg:py-3"
                 >
                   <div className="relative h-10 w-14 shrink-0 overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm sm:h-12 sm:w-[4.5rem] md:h-14 md:w-20 lg:h-[3.75rem] lg:w-[5.5rem]">
-                    <Image
-                      src={`https://flagcdn.com/w320/${country.code}.png`}
-                      alt=""
-                      fill
-                      sizes="(min-width: 1024px) 96px, (min-width: 768px) 80px, (min-width: 640px) 72px, 56px"
-                      quality={95}
-                      className="object-contain"
-                    />
+                 <Image
+    src={`https://flagcdn.com/${country.code}.svg`}
+    alt={`${country.name} flag`}
+    fill
+    sizes="(min-width: 1024px) 96px, (min-width: 768px) 80px, 56px"
+    unoptimized
+    className="object-contain"
+/>
                   </div>
                   <span className="whitespace-nowrap text-xs font-semibold text-slate-800 sm:text-sm sm:font-semibold lg:text-base lg:font-bold">
                     {country.name}
