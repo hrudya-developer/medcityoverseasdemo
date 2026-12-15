@@ -95,7 +95,7 @@ export default function AcademyCentersHeader({
               className="
                 mt-6
                 text-3xl
-                font-bold
+                font-black
                 leading-[1.04]
                 tracking-[-0.045em]
                 text-[#10172a]
@@ -515,7 +515,7 @@ export default function AcademyCentersHeader({
                 "
               >
                 <Image
-                  src="/assets/medcity-branches-kerala.png"
+                  src="/assets/kerala-map.webp"
                   alt="Medcity Overseas study abroad branch locations across Kerala"
                   width={408}
                   height={612}
