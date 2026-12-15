@@ -2,12 +2,22 @@ import CoursesAtMedcity from "@/components/home/courses-at-medcity/CoursesAtMedc
 import GuideLinks, { GUIDES } from "@/components/landing/GuideLinks";
 import OfficialSources from "@/components/seo/OfficialSources";
 import QuestionAnswer from "@/components/seo/QuestionAnswer";
+import {
+  ArrowRight,
+  ArrowUpRight,
+  GraduationCap,
+  Languages,
+  MonitorPlay,
+  Sparkles,
+  Stethoscope,
+} from "lucide-react";
 import { applySeoOverrides, withPageSeoFaqs } from "@/lib/pageSeo";
 import { faqPageNode, jsonLdString } from "@/lib/seoSchema";
 import CoursesAtMedcityFAQ, {
   COURSE_FAQS,
 } from "./CoursesAtMedcityFAQ";
 import CoursesAtMedcityPartners from "./CoursesAtMedcityPartners";
+import styles from "./page.module.css";
 
 const PAGE_PATH = "/courses-at-medcity";
 
@@ -95,8 +105,151 @@ export default async function CoursesAtMedcityPage() {
           __html: jsonLdString(faqStructuredData),
         }}
       />
+      <section
+        aria-labelledby="academy-hero-title"
+        className={styles.heroSection}
+      >
+        <div className={styles.heroShell}>
+          <div className={styles.heroGrid}>
+            <div className={styles.heroCopy}>
+              <span className={styles.heroEyebrow}>
+                <GraduationCap aria-hidden="true" size={16} />
+                Medcity International Academy
+              </span>
 
-      <CoursesAtMedcity />
+              <p className={styles.heroKicker}>
+                Learn <span>·</span> Prepare <span>·</span> Excel
+              </p>
+
+              <h1 id="academy-hero-title" className={styles.heroTitle}>
+                Build skills.
+                <span>Open doors.</span>
+              </h1>
+
+              <p className={styles.heroDescription}>
+                Get focused preparation for German, IELTS, OET, PTE, NCLEX-RN,
+                and Gulf nursing exams, with a clear next step for your goals.
+              </p>
+
+              <div className={styles.heroActions}>
+                <a href="#courses-at-medcity" className={styles.primaryAction}>
+                  Explore courses
+                  <ArrowRight aria-hidden="true" size={17} />
+                </a>
+                <a
+                  href="https://medcityacademy.com/courses/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.secondaryAction}
+                >
+                  Visit the academy
+                  <ArrowUpRight aria-hidden="true" size={16} />
+                </a>
+              </div>
+
+              <div
+                aria-label="Academy program highlights"
+                className={styles.heroStats}
+              >
+                <div className={styles.heroStat}>
+                  <strong>06</strong>
+                  <span>focused programs</span>
+                </div>
+                <div className={styles.heroStat}>
+                  <strong>A1–C2</strong>
+                  <span>German levels</span>
+                </div>
+                <div className={styles.heroStat}>
+                  <strong>03</strong>
+                  <span>steps to progress</span>
+                </div>
+              </div>
+            </div>
+
+            <div className={styles.heroVisual}>
+              <div className={styles.visualHeader}>
+                <div>
+                  <p>Your learning map</p>
+                  <h3 className="font-bold text-logoYellow">Choose your next step.</h3>
+                </div>
+                <span className={styles.visualSparkle} aria-hidden="true">
+                  <Sparkles size={20} />
+                </span>
+              </div>
+
+              <div className={styles.programGrid}>
+                <article className={styles.languageCard}>
+                  <div className={styles.programMeta}>
+                    <span className={styles.programIcon}>
+                      <Languages aria-hidden="true" size={18} />
+                    </span>
+                    <span>01 / LANGUAGE</span>
+                  </div>
+
+                  <div className={styles.languageContent}>
+                    <div className={styles.languageCopy}>
+                      <p>Build your foundation</p>
+                      <h4 className="font-black">German A1–C2</h4>
+                      <span>Move up a level with a plan that fits you.</span>
+                    </div>
+                    <div
+                      className={styles.levelTrack}
+                      aria-label="German levels from A1 to C2"
+                    >
+                      <span>A1</span>
+                      <i aria-hidden="true" />
+                      <span>A2</span>
+                      <i aria-hidden="true" />
+                      <span>B1</span>
+                      <i aria-hidden="true" />
+                      <span>C2</span>
+                    </div>
+                  </div>
+                  <span className={styles.languageWatermark} aria-hidden="true">
+                    A1 → C2
+                  </span>
+                </article>
+
+                <article className={`${styles.programTile} ${styles.examTile}`}>
+                  <span className={styles.tileIcon}>
+                    <MonitorPlay aria-hidden="true" size={19} />
+                  </span>
+                  <span className={styles.tileNumber}>02 / EXAM READY</span>
+                  <h3>Language tests</h3>
+                  <p>IELTS <span>·</span> OET <span>·</span> PTE</p>
+                  <ArrowUpRight
+                    aria-hidden="true"
+                    className={styles.tileArrow}
+                    size={18}
+                  />
+                </article>
+
+                <article className={`${styles.programTile} ${styles.nursingTile}`}>
+                  <span className={styles.tileIcon}>
+                    <Stethoscope aria-hidden="true" size={19} />
+                  </span>
+                  <span className={styles.tileNumber}>03 / HEALTHCARE</span>
+                  <h3>Nursing exams</h3>
+                  <p>NCLEX-RN <span>·</span> Gulf nursing</p>
+                  <ArrowUpRight
+                    aria-hidden="true"
+                    className={styles.tileArrow}
+                    size={18}
+                  />
+                </article>
+              </div>
+
+              <div className={styles.visualFooter}>
+                <span className={styles.footerDot} aria-hidden="true" />
+                One focused next step at a time
+                <GraduationCap aria-hidden="true" size={17} />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <CoursesAtMedcity editorialLayout />
       <CoursesAtMedcityPartners />
 
       <QuestionAnswer
