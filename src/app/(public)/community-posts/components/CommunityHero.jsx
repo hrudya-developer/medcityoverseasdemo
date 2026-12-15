@@ -32,7 +32,7 @@ export default function CommunityHero() {
     return (
         <section
             aria-labelledby="community-posts-heading"
-            className="relative mx-auto max-w-[1600px] overflow-hidden bg-gradient-to-r from-pink-50 via-rose-50 to-pink-200 px-4 py-12 sm:px-6 md:px-10 lg:px-14 lg:py-16"
+            className="relative mx-auto w-full overflow-hidden bg-gradient-to-r from-pink-50 via-rose-50 to-pink-200 px-4 py-12 sm:px-6 md:px-10 lg:px-14 lg:py-16"
         >
             <div
                 aria-hidden="true"
