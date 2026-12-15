@@ -26,8 +26,8 @@ export default function CountryFacts({ countryName, countrySlug, facts, faqs }) 
     const topCity = facts.cities[0];
 
     return (
-        <section className="bg-slate-50 py-14 sm:py-16" aria-labelledby="country-facts-heading">
-            <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <section className="bg-transparent" aria-labelledby="country-facts-heading">
+            <div className="mx-10 sm:mx-12 md:mx-auto max-w-6xl border border-dashed border-blue-200 rounded-2xl p-14 shadow-xs">
                 <h2 id="country-facts-heading" className="text-3xl font-black text-darkPrimary sm:text-4xl">
                     Studying in {countryName}: key facts
                 </h2>
