@@ -32,6 +32,7 @@ import { STUDY_ABROAD_SOURCES } from "@/lib/officialSources";
 import CoursesAtMedcity from "@/components/home/courses-at-medcity/CoursesAtMedcity";
 import GermanLanguageMarquee from "@/components/landing/GermanLanguageMarquee";
 import DestinationScroll from "@/components/destination-scroll/DestinationScroll";
+import NursesStories from "@/components/home/nurses-stories-germany/NursesStories";
 
 // Update when the home page content is reviewed.
 const HOME_UPDATED = "2026-10-23";
@@ -568,7 +569,7 @@ export default async function Home() {
           GUIDES.visa,
         ]}
       />
-
+<NursesStories />
       <section
         aria-labelledby="parent-information-centre-title"
         className="mx-auto my-8 max-w-7xl px-4 sm:px-6 lg:px-8"
