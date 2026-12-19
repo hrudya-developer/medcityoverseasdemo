@@ -291,7 +291,7 @@ export default function AwardsAchievementsPage() {
 
             <Link
               href="/contact-us"
-              className="mt-7 inline-flex min-h-12 items-center gap-3 rounded-full bg-white px-6 py-3 text-xs font-extrabold text-[#a3174b] shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-[#fff0f5] sm:mt-8 sm:px-7 sm:text-sm"
+              className="mt-7 inline-flex min-h-12 items-center gap-3 rounded-2xl bg-white px-6 py-3 text-xs font-extrabold text-[#a3174b] shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-[#fff0f5] sm:mt-8 sm:px-7 sm:text-sm"
             >
               Get Free Counselling
               <span>↗</span>
