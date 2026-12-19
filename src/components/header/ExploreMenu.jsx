@@ -17,6 +17,7 @@ import {
     HandHelping,
     Search,
     StickyNote,
+    Trophy,
 } from "lucide-react";
 
 const exploreItems = [
@@ -62,6 +63,17 @@ const exploreItems = [
             Compass,
         external:
             true,
+    },
+     {
+        title:
+            "Our Awards & Achievements",
+        description:
+            "See our awards and achievements",
+        href:
+            "/awards-achievements",
+        icon:
+            Trophy,
+        
     },
     
 ];

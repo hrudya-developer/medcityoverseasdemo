@@ -15,6 +15,7 @@ import {
     ChevronDown,
     ChevronRight,
     Headset,
+    Trophy,
     UserRound,
 } from "lucide-react";
 
@@ -40,10 +41,14 @@ const exploreItems = [
         path: "https://medcityacademy.com/online-courses/#mia-course-catalog",
         external: true,
     },
-    // {
-    //     name: "Branches",
-    //     path: "/branches",
-    // },
+     {
+        name:
+            "Our Awards & Achievements",
+        path:
+            "/awards-achievements",
+        
+        
+    },
 ];
 
 export default function MobileMenu({
