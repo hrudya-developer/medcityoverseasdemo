@@ -66,14 +66,14 @@ export default function AwardsAchievementsPage() {
 
 
               {/* Heading */}
-              <h1 className="mt-6 text-3xl font-black leading-[1.12] tracking-[-0.045em] text-black min-[400px]:text-3xl sm:mt-7 sm:text-4xl md:text-4xl lg:text-5xl">
+              <h1 className="mt-6 text-3xl font-black leading-[1.12] tracking-[-0.045em] text-slate-900 min-[400px]:text-3xl sm:mt-7 sm:text-4xl md:text-4xl lg:text-5xl">
 
                 Recognition
                 <span className="block">
                   That Reflects
                 </span>
 
-                <span className="mt-1 block text-[#c01f53]">
+                <span className="mt-1 block bg-gradient-to-r from-darkPrimary to via-primary to-secondary bg-clip-text text-transparent">
                   Our Excellence.
                 </span>
 
@@ -94,7 +94,7 @@ export default function AwardsAchievementsPage() {
 
                 <Link
                   href="#awards-gallery"
-                  className="group inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#c01f53] px-5 py-3 text-xs font-bold text-white shadow-[0_8px_22px_rgba(192,31,83,0.18)] transition-all duration-300 hover:-translate-y-1 hover:bg-[#a71946] sm:px-6 sm:text-sm"
+                  className="group inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-darkPrimary px-5 py-3 text-xs font-bold text-white shadow-[0_8px_22px_rgba(192,31,83,0.18)] transition-all duration-300 hover:-translate-y-1 hover:bg-[#a71946] sm:px-6 sm:text-sm"
                 >
                   Explore Achievements
 
@@ -156,7 +156,7 @@ export default function AwardsAchievementsPage() {
                       fill
                       priority
                       sizes="(max-width: 640px) 75vw, (max-width: 1024px) 55vw, 500px"
-                      className="object-contain"
+                      className="object-contain rounded-2xl transition-transform duration-700 hover:scale-[1.025] sm:rounded-3xl"
                     />
 
                   </div>
