@@ -54,6 +54,18 @@ export default function Footer() {
                 Medcity Study Abroad footer
             </h2>
 
+         {/* Subtle light dots pattern */}
+<div
+    aria-hidden="true"
+    className="pointer-events-none absolute inset-0 z-0"
+    style={{
+        backgroundImage:
+            "radial-gradient(circle, rgba(255,255,255,0.22) 1px, transparent 1px)",
+        backgroundSize: "24px 24px",
+        opacity: 0.35,
+    }}
+/>
+
             {/* Top accent */}
             <div
                 aria-hidden="true"
@@ -86,7 +98,8 @@ export default function Footer() {
                     bg-[#263e78]/10 blur-[120px]
                 "
             />
-              {/* Explore section */}
+
+            {/* Explore section */}
             <div className="relative z-10">
                 <FooterExploreLinks />
             </div>
@@ -107,15 +120,12 @@ export default function Footer() {
                     className="
                         grid grid-cols-1
                         gap-y-8
-
                         md:grid-cols-2
                         md:gap-x-8
                         md:gap-y-10
-
                         xl:grid-cols-2
                         xl:gap-x-10
                         xl:gap-y-10
-
                         2xl:grid-cols-[1.05fr_0.95fr_1.15fr]
                         2xl:gap-x-0
                         2xl:gap-y-0
@@ -126,18 +136,13 @@ export default function Footer() {
                     {footerColumns.map((column) => (
                         <div
                             key={column.id}
-                            className={`
-                                min-w-0 w-full
-                                ${column.className}
-                            `}
+                            className={`min-w-0 w-full ${column.className}`}
                         >
                             {column.component}
                         </div>
                     ))}
                 </div>
             </div>
-
-          
 
             {/* Bottom section */}
             <div
