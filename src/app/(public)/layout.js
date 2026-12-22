@@ -1,7 +1,6 @@
 import Topbar from "@/components/header/Topbar";
 import Navbar from "@/components/header/Navbar";
 import Footer from "@/components/footer/Footer";
-import BottomBar from "@/components/footer/BottomBar";
 import AOSProvider from "@/app/AOSProvider";
 import PageSeoExtras from "@/components/seo/PageSeoExtras";
 import EventPopup from "@/components/events/EventPopup";
@@ -254,7 +253,6 @@ export default async function PublicLayout({
             </main>
 
             <Footer />
-            <BottomBar />
 
             {popupEvent && <EventPopup event={popupEvent} />}
         </>

@@ -12,6 +12,7 @@ export default function FooterBottom() {
                 z-10
                 border-t
                 border-white/10
+                bg-[#080a12]
             "
         >
             <div
@@ -24,7 +25,7 @@ export default function FooterBottom() {
                     justify-between
                     gap-3
                     px-6
-                    py-5
+                    py-3
                     text-center
                     text-xs
                     text-white/60
@@ -67,23 +68,22 @@ export default function FooterBottom() {
                             justify-center
                             rounded-full
                             border
-                            border-logoYellow/60
-                            bg-logoYellow
-                            text-darkPrimary
-                            shadow-md
+                            border-white/10
+                            bg-white/[0.04]
+                            text-white/75
                             transition-all
                             duration-300
 
                             hover:-translate-y-1
-                            hover:border-primary
+                            hover:border-primary/50
                             hover:bg-primary
                             hover:text-white
 
                             focus-visible:outline-none
                             focus-visible:ring-2
-                            focus-visible:ring-logoYellow
+                            focus-visible:ring-primary
                             focus-visible:ring-offset-2
-                            focus-visible:ring-offset-[#070707]
+                            focus-visible:ring-offset-[#080a12]
                         "
                     >
                         <ArrowUp

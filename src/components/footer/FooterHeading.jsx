@@ -4,15 +4,14 @@ export default function FooterHeading({
     return (
         <div
             className="
-                text-center
-
-                lg:text-left
+                text-left
             "
         >
             <h3
                 className="
-                    text-xl
-                    font-black
+                    text-lg
+                    font-extrabold
+                    tracking-tight
                     text-white
                 "
             >
@@ -22,32 +21,22 @@ export default function FooterHeading({
             <div
                 aria-hidden="true"
                 className="
-                    mx-auto
-                    mt-3
+                    mx-0
+                    mt-2.5
                     flex
                     items-center
-                    justify-center
-                    gap-1.5
-
-                    lg:mx-0
-                    lg:justify-start
+                    md:justify-start
                 "
             >
                 <span
                     className="
-                        h-1
-                        w-8
+                        h-0.5
+                        w-12
                         rounded-full
-                        bg-primary
-                    "
-                />
-
-                <span
-                    className="
-                        h-1
-                        w-3
-                        rounded-full
-                        bg-logoYellow
+                        bg-gradient-to-r
+                        from-primary
+                        via-logoYellow
+                        to-transparent
                     "
                 />
             </div>

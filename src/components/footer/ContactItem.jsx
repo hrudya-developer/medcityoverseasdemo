@@ -9,30 +9,26 @@ export default function ContactItem({
                 flex
                 w-full
                 max-w-sm
-                flex-col
-                items-center
-                gap-3
-                text-center
-
-                lg:flex-row
-                lg:items-start
-                lg:text-left
+                items-start
+                gap-2
+                text-left
             "
         >
             <div
                 aria-hidden="true"
                 className="
                     flex
-                    h-10
-                    w-10
+                    size-8
                     shrink-0
                     items-center
                     justify-center
-                    rounded-full
+                    rounded-lg
                     border
-                    border-primary/20
-                    bg-primary/10
-                    text-primary
+                    border-white/10
+                    bg-gradient-to-br
+                    from-primary/20
+                    to-secondary/10
+                    text-logoYellow
                 "
             >
                 <Icon className="size-5" />
@@ -46,7 +42,7 @@ export default function ContactItem({
                 <div
                     className="
                         text-sm
-                        leading-7
+                        leading-5
                         text-white/75
                     "
                 >
