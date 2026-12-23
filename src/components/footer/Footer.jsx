@@ -27,11 +27,7 @@ export default function Footer() {
         }}
       />
 
-      {/* Top accent line */}
-      <div
-        aria-hidden="true"
-        className="absolute inset-x-0 top-0 z-20 h-px bg-[#c01f53]/70"
-      />
+    
 
       {/* Explore links section */}
       <div className="relative z-10">
