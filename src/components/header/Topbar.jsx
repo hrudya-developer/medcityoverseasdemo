@@ -283,7 +283,7 @@ const Topbar = () => {
               hover:border-cyan-200
               hover:bg-cyan-50/50
             "
-                        title="Our Branches"
+                        title="Branches"
                     />
 
                     <ActionCard

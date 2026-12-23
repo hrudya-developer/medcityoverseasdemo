@@ -43,17 +43,17 @@ export default function FooterServiceIcons() {
                                 gap-2
                                 rounded-full
                                 border
-                                border-white/15
-                                bg-white/[0.025]
+                                border-white/30 shadow-xs
+                                bg-primary
                                 px-3
                                 text-xs
                                 font-semibold
-                                text-white/75
+                                text-white
                             "
                         >
                             <Icon
                                 aria-hidden="true"
-                                className="size-3.5 text-primary"
+                                className="size-3.5 text-white"
                             />
                             {service.label}
                         </span>

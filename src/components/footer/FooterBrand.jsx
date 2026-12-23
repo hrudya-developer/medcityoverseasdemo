@@ -1,105 +1,64 @@
-
 import Image from "next/image";
 import Link from "next/link";
-import { GraduationCap, ArrowUpRight } from "lucide-react";
+import { GraduationCap, MoveRight } from "lucide-react";
 
 import logo from "@/assets/logo.png";
 import FooterServiceIcons from "./FooterServiceIcons";
 
 export default function FooterBrand() {
     return (
-        <div
-            className="
-                flex w-full flex-col
-                items-center text-center
-                2xl:items-start 2xl:text-left
-                2xl:pr-7
-            "
-        >
-            {/* Logo */}
-            <Link
-                href="/"
-                aria-label="Medcity Study Abroad home"
-                className="
-                    inline-flex rounded-md
-                    focus-visible:outline-none
-                    focus-visible:ring-2
-                    focus-visible:ring-primary
-                    focus-visible:ring-offset-4
-                    focus-visible:ring-offset-[#050b1b]
-                "
-            >
-                <Image
-                    src={logo}
-                    alt="Medcity International Overseas Corporation"
-                    className="
-                        h-auto w-40
-                        sm:w-44
-                        2xl:w-48
-                    "
-                    sizes="
-                        (max-width: 640px) 160px,
-                        (max-width: 1280px) 176px,
-                        192px
-                    "
-                />
-            </Link>
+        <div className="flex w-full flex-col items-center justify-between gap-8 text-center md:flex-row md:items-center md:text-left lg:max-w-md lg:flex-col lg:items-start lg:gap-0">
+            {/* Left block: Logo + Description */}
+            <div className="flex flex-col items-center md:items-start">
+                <Link
+                    href="/"
+                    aria-label="Medcity Study Abroad home"
+                    className="inline-flex rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c01f53]"
+                >
+                    <Image
+                        src={logo}
+                        alt="Medcity International Overseas Corporation"
+                        className="h-auto w-32 sm:w-36"
+                        sizes="144px"
+                        priority
+                    />
+                </Link>
 
-           
+                {/* Accent */}
+                <div className="mt-4 flex items-center gap-2">
+                    <span className="h-[2px] w-8 rounded-full bg-[#c01f53]" />
+                    <span className="text-[10px] font-bold uppercase tracking-[0.24em] text-white/40">
+                        Your Global Journey
+                    </span>
+                </div>
 
-            {/* Description */}
-            <p
-                className="
-                    mt-4 w-full max-w-sm
-                    text-sm leading-6
-                    text-white/65
-                "
-            >
-                Supporting students and professionals with overseas
-                education, career and migration opportunities.
-            </p>
-
-            {/* Service icons */}
-            <div className="mt-5">
-                <FooterServiceIcons />
+                {/* Description */}
+                <p className="mt-3 max-w-[340px] text-[13px] leading-7 text-white/55">
+                    Supporting students and professionals with overseas
+                    education, career and migration opportunities. Your journey
+                    to a brighter future starts here.
+                </p>
             </div>
-             {/* Student Login */}
-            <Link
-                href="/login"
-                className="
-                    group mt-10
-                    inline-flex min-h-11
-                    items-center justify-center
-                    gap-2 rounded-xl
-                    bg-white
-                    px-5 py-2.5
-                    text-sm font-semibold
-                    text-darkPrimary
-                    shadow-lg shadow-[#e60067]/20
-                    transition-all duration-300
-                    hover:-translate-y-0.5
-                    hover:shadow-xl
-                    hover:shadow-[#e60067]/30
-                    focus-visible:outline-none
-                    focus-visible:ring-2
-                    focus-visible:ring-[#e60067]
-                    focus-visible:ring-offset-2
-                    focus-visible:ring-offset-[#070D20]
-                "
-            >
-                <GraduationCap className="size-4" />
 
-                <span>Student Login</span>
+            {/* Right block (on tablet): Service icons + Login button */}
+            <div className="flex flex-col items-center md:items-end lg:mt-6 lg:items-start">
+                <div>
+                    <FooterServiceIcons />
+                </div>
 
-                <ArrowUpRight
-                    className="
-                        size-4 opacity-70
-                        transition-transform
-                        group-hover:-translate-y-0.5
-                        group-hover:translate-x-0.5
-                    "
-                />
-            </Link>
+                <Link
+                    href="/login"
+                    className="group mt-6 inline-flex min-h-12 items-center gap-3 rounded-xl border border-white/10 bg-white/[0.06] px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-black/10 transition-all duration-300 hover:-translate-y-1 hover:border-[#c01f53]/50 hover:bg-[#c01f53] hover:shadow-xl hover:shadow-[#c01f53]/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c01f53] lg:mt-7"
+                >
+                    <span className="flex size-8 items-center justify-center rounded-lg bg-[#c01f53]/15 transition-colors group-hover:bg-white/15">
+                        <GraduationCap className="size-4 text-[#ed7196] group-hover:text-white" />
+                    </span>
+
+                    Student Login
+
+                    <MoveRight className="size-4 text-white/50 transition-transform duration-300 group-hover:translate-x-1 group-hover:text-white" />
+                </Link>
+            </div>
         </div>
     );
 }

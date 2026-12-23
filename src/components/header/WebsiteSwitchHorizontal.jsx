@@ -89,7 +89,7 @@ const WebsiteSwitchHorizontal = ({ onNavigate }) => {
 
                 <HorizontalInternalLink
                     href="/branches"
-                    label="Our Branches"
+                    label="Branches"
                     icon={MapPin}
                     iconStyle="bg-[#0466af]/20 text-[#75c5ff]"
                     onNavigate={onNavigate}
