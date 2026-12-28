@@ -7,9 +7,9 @@ import FooterServiceIcons from "./FooterServiceIcons";
 
 export default function FooterBrand() {
     return (
-        <div className="flex w-full flex-col items-center justify-between gap-8 text-center md:flex-row md:items-center md:text-left lg:max-w-md lg:flex-col lg:items-start lg:gap-0">
+        <div className="flex w-full flex-col items-center gap-8 text-center sm:items-start sm:text-left lg:max-w-md">
             {/* Left block: Logo + Description */}
-            <div className="flex flex-col items-center md:items-start">
+            <div className="flex w-full flex-col items-center sm:items-start">
                 <Link
                     href="/"
                     aria-label="Medcity Study Abroad home"
@@ -38,17 +38,12 @@ export default function FooterBrand() {
                     education, career and migration opportunities. Your journey
                     to a brighter future starts here.
                 </p>
-            </div>
 
-            {/* Right block (on tablet): Service icons + Login button */}
-            <div className="flex flex-col items-center md:items-end lg:mt-6 lg:items-start">
-                <div>
-                    <FooterServiceIcons />
-                </div>
+                <FooterServiceIcons />
 
                 <Link
                     href="/login"
-                    className="group mt-6 inline-flex min-h-12 items-center gap-3 rounded-xl border border-white/10 bg-white/[0.06] px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-black/10 transition-all duration-300 hover:-translate-y-1 hover:border-[#c01f53]/50 hover:bg-[#c01f53] hover:shadow-xl hover:shadow-[#c01f53]/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c01f53] lg:mt-7"
+                    className="group mt-6 inline-flex min-h-10 items-center gap-3 rounded-xl border border-white/10 bg-white/[0.06] px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-black/10 transition-all duration-300 hover:-translate-y-1 hover:border-[#c01f53]/50 hover:bg-[#c01f53] hover:shadow-xl hover:shadow-[#c01f53]/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c01f53] lg:mt-7"
                 >
                     <span className="flex size-8 items-center justify-center rounded-lg bg-[#c01f53]/15 transition-colors group-hover:bg-white/15">
                         <GraduationCap className="size-4 text-[#ed7196] group-hover:text-white" />
@@ -58,6 +53,14 @@ export default function FooterBrand() {
 
                     <MoveRight className="size-4 text-white/50 transition-transform duration-300 group-hover:translate-x-1 group-hover:text-white" />
                 </Link>
+
+                <Image
+                    src="/assets/worldmap.png"
+                    alt=""
+                    width={320}
+                    height={120}
+                    className="mt-4 h-auto w-full max-w-[320px] object-contain opacity-70"
+                />
             </div>
         </div>
     );

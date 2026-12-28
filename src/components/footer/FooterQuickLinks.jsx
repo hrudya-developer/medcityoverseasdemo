@@ -16,7 +16,7 @@ export default function FooterQuickLinks() {
     return (
         <nav aria-label="Footer navigation" className="w-full">
             {/* Heading */}
-        <div className="flex w-full flex-col items-center justify-center gap-3 text-center">
+        <div className="flex w-full flex-col items-center justify-center gap-3 text-center sm:items-start sm:text-left">
     <div className="
         flex size-11 shrink-0 items-center justify-center
         rounded-xl border border-[#c01f53]/20
@@ -25,17 +25,17 @@ export default function FooterQuickLinks() {
         <Compass className="size-5 text-[#e45a84]" />
     </div>
 
-    <div className="flex w-full flex-col items-center text-center">
+    <div className="flex w-full flex-col items-center sm:items-start text-center sm:text-left">
         <FooterHeading>Quick Links</FooterHeading>
 
-        <p className="mt-1 text-center text-[11px] text-white/35">
+        <p className="mt-1 text-center text-[11px] text-white/35 sm:text-left">
             Everything you need to explore
         </p>
     </div>
 </div>
 
             {/* Links */}
-            <ul className="mx-auto mt-6 grid w-full max-w-[420px] grid-cols-1 gap-x-6 sm:grid-cols-2 md:mx-0 md:max-w-none md:grid-cols-1">
+            <ul className="mx-auto mt-6 grid w-full max-w-[420px] grid-cols-1 gap-x-6 sm:mx-0 sm:grid-cols-2 md:max-w-none md:grid-cols-1">
                 {quickLinks.map((item) => (
                     <li
                         key={item.href}
@@ -43,9 +43,9 @@ export default function FooterQuickLinks() {
                     >
                         <Link
                             href={item.href}
-                            className="group flex min-h-[45px] w-full items-center justify-between gap-3 py-2 text-[12px] font-medium text-white/55 transition-all duration-300 hover:pl-2 hover:text-white focus-visible:text-[#ed7196] focus-visible:outline-none"
+                            className="group flex min-h-[45px] w-full items-center justify-center gap-2 py-2 text-[12px] font-medium text-white/55 transition-all duration-300 hover:text-white focus-visible:text-[#ed7196] focus-visible:outline-none sm:justify-start sm:hover:pl-2"
                         >
-                            <span className="truncate transition-colors group-hover:text-white">
+                            <span className="text-center transition-colors group-hover:text-white sm:text-left">
                                 {item.label}
                             </span>
 
