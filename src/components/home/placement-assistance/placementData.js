@@ -1,13 +1,13 @@
 
 export const placementContent = {
-  eyebrow: "PLACEMENT ASSISTANCE",
+  badge: "PLACEMENT ASSISTANCE PROGRAMME",
+  eyebrow: "MSc Nursing Pathway · United Kingdom",
 
-  titleLine1: "Your Global",
-  titleLine2: "Nursing Career",
-  highlightedTitle: "Starts Here",
+  title: "Work as a Nurse",
+  highlightedTitle: "in the UK",
 
   description:
-    "Take your nursing career beyond borders. Explore international placement assistance programmes for nurses across the USA, UK, Ireland, Germany, Australia and New Zealand. Let us help you take the next step towards your global career.",
+    "Fast-track your nursing career through an MSc in Mental Health Nursing & Leadership, a streamlined pathway to UK nursing registration and practice.",
 
   images: {
     destination: "/assets/placement-assistance-uk.webp",

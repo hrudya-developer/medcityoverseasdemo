@@ -300,7 +300,7 @@ const HeroVisual = () => {
                     aria-hidden="true"
                     className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-logoYellow to-[#f5ad12] text-xs font-black text-darkPrimary shadow-[0_7px_16px_rgba(247,196,34,0.3)]"
                 >
-                    4.3
+                    4.8
                 </span>
 
                 <div>

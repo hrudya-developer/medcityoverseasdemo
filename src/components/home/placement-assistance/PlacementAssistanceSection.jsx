@@ -3,7 +3,7 @@ import PlacementGrid from "./PlacementGrid";
 
 export default function PlacementAssistanceSection({
   eligibilityHref = "/contact-us",
-  brochureHref = "/contact-us",
+  brochureHref = "/assets/Medcity-UK-Nursing-MSc-Brochure_9.pdf",
 }) {
   return (
     <section
@@ -30,6 +30,7 @@ export default function PlacementAssistanceSection({
           <div className="relative z-10 min-w-0">
             <PlacementIntro
               eligibilityHref={eligibilityHref}
+              brochureHref={brochureHref}
             />
           </div>
 
