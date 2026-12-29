@@ -377,7 +377,7 @@ export default async function DestinationsPage() {
       />
 
       <div className="relative overflow-hidden rounded-[34px] border border-white/80 bg-white/85 p-4 shadow-[0_30px_80px_rgba(15,23,42,0.13)] backdrop-blur-xl sm:p-5">
-        <div className="relative overflow-hidden rounded-[26px] bg-gradient-to-br from-darkPrimary via-[#7d2046] to-secondary p-6 sm:p-8">
+        <div className="relative overflow-hidden rounded-[26px] bg-gradient-to-br from-darkPrimary via-[#1c3351] to-secondary p-6 sm:p-8">
           {/* decorative world effect */}
           <div
             aria-hidden="true"

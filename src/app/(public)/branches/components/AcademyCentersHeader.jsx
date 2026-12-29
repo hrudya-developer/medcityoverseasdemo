@@ -273,12 +273,12 @@ export default function AcademyCentersHeader({
               "
             >
               <Stat
-                value={`${totalBranches}+`}
+                value={`${totalBranches}`}
                 label="Branches"
               />
 
               <Stat
-                value="18+"
+                value="16"
                 label="Cities"
               />
 
@@ -571,7 +571,7 @@ export default function AcademyCentersHeader({
 
                 <div>
                   <p className="text-lg font-black leading-none text-darkPrimary">
-                    {totalBranches}+
+                    {totalBranches}
                   </p>
 
                   <p

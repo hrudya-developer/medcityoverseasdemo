@@ -271,7 +271,7 @@ export default function CourseCard({
           Study Program
         </span>
 
-        <span
+        {/* <span
           aria-hidden="true"
           className="
             grid
@@ -289,7 +289,7 @@ export default function CourseCard({
           "
         >
           {displayPosition}
-        </span>
+        </span> */}
       </div>
 
       {/* COURSE TITLE */}
