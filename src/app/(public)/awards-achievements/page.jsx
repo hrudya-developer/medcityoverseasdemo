@@ -18,182 +18,262 @@ export default function AwardsAchievementsPage() {
 
       {/* ================= HERO SECTION ================= */}
 
-      <section className="relative isolate overflow-hidden bg-[#f7f6f4] px-4 py-10 sm:px-6 sm:py-14 lg:px-8 lg:py-16">
+     
 
-        {/* Background decorations */}
-        <div className="pointer-events-none absolute -right-40 -top-40 h-[450px] w-[450px] rounded-full bg-[#c01f53]/[0.06] blur-[100px] sm:h-[550px] sm:w-[550px]" />
+<section className="relative isolate overflow-hidden bg-[#fffafa] px-4 py-8 sm:px-6 sm:py-12 lg:px-8 lg:py-14 xl:py-16">
 
-        <div className="pointer-events-none absolute -bottom-40 -left-40 h-[350px] w-[350px] rounded-full bg-[#e9a6bd]/10 blur-[100px]" />
+  {/* =========================================
+      PREMIUM BACKGROUND DESIGN
+  ========================================= */}
 
-        <div className="relative mx-auto max-w-7xl">
+  <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
 
-          {/* Breadcrumb */}
-          <nav
-            aria-label="Breadcrumb"
-            className="mb-10 flex items-center justify-center gap-2 text-xs font-medium text-slate-500 sm:mb-14 lg:justify-start"
+    {/* Soft ivory and pink base lighting */}
+    <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_75%_25%,rgba(248,205,222,0.42),transparent_42%),radial-gradient(ellipse_at_10%_90%,rgba(250,225,235,0.55),transparent_40%)]" />
+
+    {/* Large soft pink glow - right */}
+    <div className="absolute -right-40 top-0 h-[480px] w-[480px] rounded-full bg-[#f6c8da]/40 blur-[110px] sm:h-[600px] sm:w-[600px]" />
+
+    {/* Bottom-left soft glow */}
+    <div className="absolute -bottom-52 -left-40 h-[450px] w-[450px] rounded-full bg-[#f8dce7]/60 blur-[100px]" />
+
+    {/* Top-left dotted pattern */}
+    <div
+      className="absolute -left-2 -top-2 h-[190px] w-[220px] opacity-40"
+      style={{
+        backgroundImage: "radial-gradient(#d95b8a 1.5px, transparent 1.5px)",
+        backgroundSize: "19px 19px",
+        maskImage: "linear-gradient(135deg, black, transparent 85%)",
+      }}
+    />
+
+    {/* Bottom-right dotted pattern */}
+    <div
+      className="absolute -bottom-2 -right-2 h-[200px] w-[230px] opacity-35"
+      style={{
+        backgroundImage: "radial-gradient(#c01f53 1.5px, transparent 1.5px)",
+        backgroundSize: "19px 19px",
+        maskImage: "linear-gradient(315deg, black, transparent 85%)",
+      }}
+    />
+
+    {/* Large decorative trophy watermark */}
+    <div className="absolute right-[5%] top-[4%] hidden opacity-[0.2] lg:block">
+      <svg
+        viewBox="0 0 200 220"
+        fill="none"
+        className="h-[100px] w-[60px]"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M55 20H145V75C145 110 125 130 100 130C75 130 55 110 55 75V20Z"
+          stroke="#c01f53"
+          strokeWidth="8"
+        />
+        <path
+          d="M55 38H25V60C25 95 42 108 65 110M145 38H175V60C175 95 158 108 135 110"
+          stroke="#c01f53"
+          strokeWidth="8"
+          strokeLinecap="round"
+        />
+        <path
+          d="M100 130V165M72 165H128L138 195H62L72 165Z"
+          stroke="#c01f53"
+          strokeWidth="8"
+          strokeLinejoin="round"
+        />
+      </svg>
+    </div>
+
+  
+  </div>
+
+  {/* =========================================
+      MAIN CONTENT
+  ========================================= */}
+
+  <div className="relative z-10 mx-auto max-w-7xl">
+
+    {/* BREADCRUMB */}
+    <nav
+      aria-label="Breadcrumb"
+      className="mb-9 flex items-center justify-center gap-2 text-xs font-medium text-slate-500 sm:mb-12 lg:justify-start"
+    >
+      <Link
+        href="/"
+        className="transition-colors hover:text-[#c01f53]"
+      >
+        Home
+      </Link>
+
+      <span className="text-slate-300">/</span>
+
+      <span className="font-bold text-[#631a33] underline underline-offset-4">
+        Awards & Achievements
+      </span>
+    </nav>
+
+    {/* HERO GRID */}
+    <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-[0.92fr_1.08fr] lg:gap-10 xl:gap-16">
+
+      {/* =====================================
+          LEFT CONTENT
+      ===================================== */}
+
+      <div className="relative z-10 mx-auto flex w-full max-w-xl flex-col items-center text-center lg:mx-0 lg:items-start lg:text-left">
+
+        {/* EYEBROW */}
+        <div className="flex items-center justify-center gap-3 lg:justify-start">
+
+          <span className="h-[2px] w-8 rounded-full bg-[#c01f53]" />
+
+          <span className="text-[10px] font-extrabold tracking-[0.17em] text-[#c01f53] sm:text-xs">
+            A JOURNEY WORTH CELEBRATING
+          </span>
+
+          <span className="h-[2px] w-8 rounded-full bg-[#c01f53] lg:hidden" />
+
+        </div>
+
+        {/* HEADING */}
+        <h1 className="mt-6 text-[clamp(2rem,4.5vw,3.5rem)] font-black leading-[1.12] tracking-[-0.045em] text-[#151923]">
+
+          Recognition
+
+          <span className="block">
+            That Reflects
+          </span>
+
+          <span className="mt-1 block bg-gradient-to-r from-[#631a33] via-[#c01f53] to-[#0466af] bg-clip-text text-transparent">
+            Our Excellence.
+          </span>
+
+        </h1>
+
+        {/* DESCRIPTION */}
+        <p className="mx-auto mt-5 max-w-md text-sm leading-7 text-[#716b70] sm:mt-6 sm:text-base sm:leading-8 lg:mx-0">
+          Every achievement tells a story of dedication,
+          meaningful partnerships and a commitment to making
+          international education dreams possible. Explore
+          the milestones that make us proud.
+        </p>
+
+        {/* ACTION BUTTONS */}
+        <div className="mt-7 flex w-full flex-wrap items-center justify-center gap-3 sm:mt-8 lg:justify-start">
+
+          <Link
+            href="#awards-gallery"
+            className="group inline-flex min-h-12 items-center justify-center gap-3 rounded-xl bg-[#631a33] px-5 py-3 text-xs font-bold text-white shadow-[0_8px_24px_rgba(99,26,51,0.20)] transition-all duration-300 hover:-translate-y-1 hover:bg-[#a71946] hover:shadow-[0_12px_28px_rgba(99,26,51,0.25)] sm:px-6 sm:text-sm"
           >
-            <Link
-              href="/"
-              className="underline decoration-transparent underline-offset-4 transition-colors hover:text-[#c01f53] hover:decoration-[#c01f53]"
-            >
-              Home
-            </Link>
+            Explore Achievements
 
-            <span className="text-slate-300">/</span>
-
-            <span className="font-bold text-[#631a33] underline underline-offset-4">
-              Awards & Achievements
+            <span className="transition-transform duration-300 group-hover:translate-x-1">
+              ↗
             </span>
-          </nav>
+          </Link>
 
+          <Link
+            href="/contact-us"
+            className="inline-flex min-h-12 items-center justify-center rounded-xl border border-[#e7d9df] bg-white/85 px-5 py-3 text-xs font-bold text-[#393139] shadow-sm backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#c01f53] hover:text-[#c01f53] sm:px-6 sm:text-sm"
+          >
+            Get in Touch
+          </Link>
 
-          {/* HERO GRID */}
-          <div className="grid grid-cols-1 items-center gap-10 sm:gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12 xl:gap-16">
+        </div>
 
-            {/* LEFT CONTENT */}
-            <div className="relative z-10 mx-auto flex w-full max-w-xl flex-col items-center text-center lg:mx-0 lg:items-start lg:text-left">
+        {/* BRAND STATEMENT */}
+        <div className="mt-9 flex w-full items-center justify-center gap-3 border-t border-[#e7dce1] pt-6 sm:mt-11 lg:justify-start">
 
-              {/* Eyebrow */}
-              <div className="flex items-center justify-center gap-3 lg:justify-start">
-                <span className="h-[2px] w-8 bg-[#c01f53]" />
+          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#f0d5e0] bg-[#f8e8ef]">
+            <span className="text-xl text-[#c01f53]">
+              ✦
+            </span>
+          </div>
 
-                <span className="text-[9px] font-extrabold tracking-[0.18em] text-[#c01f53] sm:text-xs">
-                  A JOURNEY WORTH CELEBRATING
-                </span>
+          <div className="text-left">
 
-                <span className="h-[2px] w-8 bg-[#c01f53] lg:hidden" />
-              </div>
+            <p className="text-xs font-extrabold text-[#302a31] sm:text-sm">
+              Proud moments. Lasting impact.
+            </p>
 
+            <p className="mt-1 text-[10px] leading-5 text-[#827b82] sm:text-xs">
+              Built through trust, dedication and excellence.
+            </p>
 
-              {/* Heading */}
-              <h1 className="mt-6 text-3xl font-black leading-[1.12] tracking-[-0.045em] text-slate-900 min-[400px]:text-3xl sm:mt-7 sm:text-4xl md:text-4xl lg:text-5xl">
+          </div>
 
-                Recognition
-                <span className="block">
-                  That Reflects
-                </span>
+        </div>
 
-                <span className="mt-1 block bg-gradient-to-r from-darkPrimary to via-primary to-secondary bg-clip-text text-transparent">
-                  Our Excellence.
-                </span>
+      </div>
 
-              </h1>
+      {/* =====================================
+          RIGHT IMAGE COMPOSITION
+      ===================================== */}
 
+      <div className="relative mx-auto w-full min-w-0 max-w-[650px]">
 
-              {/* Description */}
-              <p className="mx-auto mt-5 max-w-md text-sm leading-7 text-[#716b70] sm:mt-6 sm:text-base sm:leading-8 lg:mx-0">
-                Every achievement tells a story of dedication,
-                meaningful partnerships and a commitment to making
-                international education dreams possible. Explore
-                the milestones that make us proud.
-              </p>
+        {/* Soft image backdrop */}
+        <div className="pointer-events-none absolute -inset-3 rounded-[25px] bg-gradient-to-br from-[#f5dce6]/80 via-white/80 to-[#f7e4ec]/80 sm:-inset-5 sm:rounded-[32px]" />
 
+        {/* Decorative outline */}
+        <div className="pointer-events-none absolute -inset-5 rounded-[30px] border border-white/80 sm:-inset-7 sm:rounded-[38px]" />
 
-              {/* Buttons */}
-              <div className="mt-7 flex w-full flex-wrap items-center justify-center gap-3 sm:mt-8 lg:justify-start">
+        {/* IMAGE GRID */}
+        <div className="relative grid grid-cols-[minmax(0,1fr)_64px] items-stretch gap-2 min-[400px]:grid-cols-[minmax(0,1fr)_78px] sm:grid-cols-[minmax(0,1fr)_100px] sm:gap-3 md:grid-cols-[minmax(0,1fr)_115px] md:gap-4">
 
-                <Link
-                  href="#awards-gallery"
-                  className="group inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-darkPrimary px-5 py-3 text-xs font-bold text-white shadow-[0_8px_22px_rgba(192,31,83,0.18)] transition-all duration-300 hover:-translate-y-1 hover:bg-[#a71946] sm:px-6 sm:text-sm"
-                >
-                  Explore Achievements
+          {/* FEATURED AWARD IMAGE */}
+          <div className="relative min-w-0 overflow-hidden rounded-xl border-[3px] border-white bg-white shadow-[0_15px_40px_rgba(80,35,55,0.12)] sm:rounded-2xl sm:border-4">
 
-                  <span className="transition-transform duration-300 group-hover:translate-x-1">
-                    ↗
-                  </span>
-                </Link>
+            <div className="relative aspect-[4/3] w-full">
 
-                <Link
-                  href="/contact-us"
-                  className="inline-flex min-h-12 items-center justify-center rounded-xl border border-[#e2dadd] bg-white px-5 py-3 text-xs font-bold text-[#393139] transition-all duration-300 hover:border-[#c01f53] hover:text-[#c01f53] sm:px-6 sm:text-sm"
-                >
-                  Get in Touch
-                </Link>
-
-              </div>
-
-
-              {/* Brand statement */}
-              <div className="mt-9 flex w-full items-center justify-center gap-3 border-t border-[#e5dfe2] pt-6 sm:mt-12 lg:justify-start">
-
-                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#f2e2e9]">
-                  <span className="text-xl text-[#c01f53]">
-                    ✦
-                  </span>
-                </div>
-
-                <div className="text-left">
-                  <p className="text-xs font-extrabold text-[#302a31] sm:text-sm">
-                    Proud moments. Lasting impact.
-                  </p>
-
-                  <p className="mt-1 text-[10px] leading-5 text-[#827b82] sm:text-xs">
-                    Built through trust, dedication and excellence.
-                  </p>
-                </div>
-
-              </div>
-
-            </div>
-
-
-            {/* RIGHT IMAGE COMPOSITION */}
-            <div className="relative mx-auto w-full min-w-0 max-w-[650px]">
-
-              {/* Composition background */}
-              <div className="pointer-events-none absolute -inset-2 rounded-[25px] bg-gradient-to-br from-[#f2e3e9] via-white to-[#f8eaf0] sm:-inset-4 sm:rounded-[30px]" />
-
-              <div className="relative grid grid-cols-[minmax(0,1fr)_68px] items-stretch gap-2 min-[400px]:grid-cols-[minmax(0,1fr)_82px] sm:grid-cols-[minmax(0,1fr)_105px] sm:gap-3 md:grid-cols-[minmax(0,1fr)_120px] md:gap-4">
-
-                {/* FEATURED IMAGE */}
-                <div className="relative min-w-0 overflow-hidden rounded-xl border-2 border-white bg-white shadow-[0_12px_35px_rgba(55,25,38,0.10)] sm:rounded-2xl sm:border-4">
-
-                  <div className="relative aspect-[4/3] w-full">
-
-                    <Image
-                      src={awards[6].image}
-                      alt="Medcity Overseas award and recognition"
-                      fill
-                      priority
-                      sizes="(max-width: 640px) 75vw, (max-width: 1024px) 55vw, 500px"
-                      className="object-contain rounded-2xl transition-transform duration-700 hover:scale-[1.025] sm:rounded-3xl"
-                    />
-
-                  </div>
-
-                </div>
-
-
-                {/* SMALL AWARD PREVIEWS */}
-                <div className="grid min-h-0 grid-rows-3 gap-2 sm:gap-3">
-
-                  {awards.slice(1, 4).map((award) => (
-                    <div
-                      key={award.id}
-                      className="group relative min-h-0 overflow-hidden rounded-lg border border-[#eee5e9] bg-white p-1 shadow-[0_5px_18px_rgba(55,25,38,0.06)] transition-all duration-300 hover:-translate-y-1 hover:border-[#c01f53]/40 hover:shadow-lg sm:rounded-xl sm:p-2"
-                    >
-
-                      <Image
-                        src={award.image}
-                        alt="Medcity award recognition"
-                        fill
-                        sizes="(max-width: 640px) 82px, 120px"
-                        className="object-contain p-0.5 transition-transform duration-500 group-hover:scale-105"
-                      />
-
-                    </div>
-                  ))}
-
-                </div>
-
-              </div>
+              <Image
+                src={awards[6].image}
+                alt="Medcity Overseas award and recognition"
+                fill
+                priority
+                sizes="(max-width: 640px) 75vw, (max-width: 1024px) 55vw, 500px"
+                className="rounded-lg object-contain transition-transform duration-700 hover:scale-[1.025] sm:rounded-xl"
+              />
 
             </div>
 
           </div>
 
+          {/* SMALL AWARD PREVIEWS */}
+          <div className="grid min-h-0 grid-rows-3 gap-2 sm:gap-3">
+
+            {awards.slice(1, 4).map((award) => (
+
+              <div
+                key={award.id}
+                className="group relative min-h-0 overflow-hidden rounded-lg border border-[#eadfe4] bg-white p-1 shadow-[0_5px_18px_rgba(55,25,38,0.07)] transition-all duration-300 hover:-translate-y-1 hover:border-[#c01f53]/40 hover:shadow-lg sm:rounded-xl sm:p-2"
+              >
+
+                <Image
+                  src={award.image}
+                  alt="Medcity award recognition"
+                  fill
+                  sizes="(max-width: 640px) 78px, 115px"
+                  className="object-contain p-0.5 transition-transform duration-500 group-hover:scale-105"
+                />
+
+              </div>
+
+            ))}
+
+          </div>
+
         </div>
-      </section>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
 
 
       {/* ================= AWARDS GALLERY ================= */}

@@ -59,7 +59,7 @@ export const heroStats = [
 export const statistics = [
     {
         icon: GraduationCap,
-        value: "12+",
+        value: "14+",
         label: "Years of Excellence",
         gradient:
             "from-[#2149c6] to-[#3f71ec]",

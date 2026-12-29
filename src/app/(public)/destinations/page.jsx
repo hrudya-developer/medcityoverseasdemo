@@ -360,7 +360,7 @@ export default async function DestinationsPage() {
 
         <div className="rounded-2xl border border-white bg-white/80 p-4 shadow-[0_10px_30px_rgba(15,23,42,0.06)] backdrop-blur">
           <p className="text-xl font-black text-primary">
-            12+{" "}
+            14+{" "}
           </p>
           <p className="mt-1 text-[11px] font-semibold text-slate-500">
             Years of Guidance

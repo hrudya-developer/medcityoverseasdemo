@@ -1,6 +1,6 @@
 export const studyAbroadStats = [
     {
-        value: "12+",
+        value: "14+",
         label: "Years of Excellence",
     },
     {
