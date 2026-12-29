@@ -345,13 +345,13 @@ export default async function PlacementAssistanceNursingPage() {
       <PlacementContactDetails />
        <PlacementRegistrationSection />
 
-      <FaqList
+      {/* <FaqList
         className="py-14"
         path={PAGE_PATH}
         faqs={FAQS}
         schema={false}
         title="UK nursing route: frequently asked questions"
-      />
+      /> */}
 
       <OfficialSources
         className="pb-12"

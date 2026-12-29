@@ -508,7 +508,7 @@ export default async function DestinationsPage() {
 
         <DestinationsTable className="py-12 sm:py-14" />
 
-        <DestinationsFAQ />
+        {/* <DestinationsFAQ /> */}
 
         <GuideLinks
           className="pt-12"
