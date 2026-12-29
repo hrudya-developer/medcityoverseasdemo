@@ -221,7 +221,7 @@ function CounsellingCard({ compact = false }) {
         Planning to study abroad? Talk to a Medcity counsellor.
       </p>
       <p className="mt-2 text-sm text-white/80">
-        Course, university, visa and funding guidance from our 18 branches across Kerala.
+        Course, university, visa and funding guidance from our 18 branches across Kerala and Mangalore.
       </p>
       <div className="mt-5 space-y-2.5">
         <a

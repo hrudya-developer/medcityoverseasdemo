@@ -73,7 +73,7 @@ export default async function QuickAnswer({
       icon: Trophy,
       value: "18",
       count: 18,
-      label: "Branches in South India",
+      label: "Branches Across Kerala and Mangalore",
       gradient: "from-[#fff7eb] to-[#fffdf8]",
       iconColor: "text-[#f5b83d]",
       cornerColor: "bg-amber-200/60",

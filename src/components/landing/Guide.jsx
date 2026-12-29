@@ -27,7 +27,7 @@ export function LoadError() {
     );
 }
 
-export function GuideHero({ eyebrow, title, intro, breadcrumbs = [], children }) {
+export function GuideHero({ eyebrow, title, className, intro, breadcrumbs = [], children }) {
     return (
         <section className="relative isolate overflow-hidden bg-darkPrimary text-white">
             <div className="absolute inset-0 -z-10 bg-gradient-to-br from-darkPrimary via-[#151d42] to-secondary" />
@@ -148,7 +148,7 @@ export function SourceLink({ href, children }) {
     );
 }
 
-export function TextLink({ href, children }) {
+export function TextLink({ href, children}) {
     return (
         <Link href={href} className="font-bold text-primary hover:underline">
             {children}
@@ -206,7 +206,7 @@ export function ContactBand({ title = "Talk to a Medcity Overseas counsellor", t
                 <h2 className="text-2xl font-black sm:text-3xl">{title}</h2>
                 <p className="mt-3 max-w-3xl leading-7 text-white/85">
                     {text ??
-                        "Call or WhatsApp us to book a counselling session, or visit one of our branches across Kerala, and we will look at your marks, test plans and budget with you."}
+                        "Call or WhatsApp us to book a counselling session, or visit one of our branches across Kerala and Mangalore, and we will look at your marks, test plans and budget with you."}
                 </p>
                 <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                     <a href={`tel:${CONTACT_PHONE}`} className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-secondary">

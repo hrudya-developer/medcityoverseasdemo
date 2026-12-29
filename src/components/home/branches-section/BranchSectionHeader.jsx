@@ -28,7 +28,7 @@ const BranchSectionHeader = () => {
                 <span
                     className="text-xs font-semibold uppercase tracking-[0.14em] text-primary"
                 >
-                    18 Branches Across South India
+                    18 Branches Across Kerala and Mangalore
                 </span>
             </div>
 

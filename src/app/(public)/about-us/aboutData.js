@@ -91,7 +91,7 @@ export const statistics = [
         icon: MapPin,
         value: "18+",
         label:
-            "Branches Across Kerala",
+            "Branches Across Kerala and Mangalore",
         gradient:
             "from-primary to-[#eb356a]",
     },

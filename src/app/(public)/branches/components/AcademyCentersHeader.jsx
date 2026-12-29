@@ -121,7 +121,7 @@ export default function AcademyCentersHeader({
                   text-transparent
                 "
               >
-                Across Kerala
+                Across Kerala & Mangalore
               </span>
             </h1>
 
