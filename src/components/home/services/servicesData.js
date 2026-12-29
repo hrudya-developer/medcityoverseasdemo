@@ -10,6 +10,7 @@ export const services = [
         id: "find-universities",
         number: "01",
         title: "Find Universities",
+        actionLabel: "Universities",
         description:
             "Discover top-ranked universities and leading educational institutions across the world's most popular study abroad destinations.",
         icon: Search,
@@ -30,6 +31,7 @@ export const services = [
         id: "study-abroad-scholarships",
         number: "02",
         title: "Scholarships",
+        actionLabel: "Scholarships",
         description:
             "Explore scholarships, grants, and financial aid opportunities available for students planning to study abroad.",
         icon: GraduationCap,
@@ -50,6 +52,7 @@ export const services = [
         id: "student-visa-guidance",
         number: "03",
         title: "Visa Guidance",
+        actionLabel: "Visa Guidance",
         description:
             "Get expert student visa guidance and documentation support to complete your overseas education application with confidence.",
         icon: FileText,
@@ -70,6 +73,7 @@ export const services = [
         id: "pre-departure-support",
         number: "04",
         title: "Pre-Departure",
+        actionLabel: "Talk to Experts",
         description:
             "Prepare for your study abroad journey with expert support for accommodation, travel arrangements, and student life abroad.",
         icon: Plane,

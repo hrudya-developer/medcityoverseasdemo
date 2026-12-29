@@ -13,6 +13,7 @@ export default function ServiceCard({
     const {
         id,
         title,
+        actionLabel,
         description,
         icon: Icon,
         theme,
@@ -501,7 +502,7 @@ export default function ServiceCard({
             >
                 <Link
                     href={href}
-                    aria-label={`Learn more about ${title}`}
+                    aria-label={actionLabel}
                     className="
                         relative
 
@@ -598,9 +599,7 @@ export default function ServiceCard({
                                 group-hover:tracking-[0.01em]
                             `)}
                         >
-                            {isUniversityService
-                                ? "Find Universities"
-                                : "Learn More"}
+                            {actionLabel}
                         </span>
                     </div>
 
