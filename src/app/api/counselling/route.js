@@ -5,17 +5,11 @@ import {
 } from "@/lib/overseasApi";
 import { isPlausiblePhone } from "@/lib/phone";
 
+// Only what a counsellor needs to call back; the rest of the form is optional.
 const REQUIRED_FIELDS = [
     "firstname",
-    "lastname",
-    "email",
     "mobile",
     "destination",
-    "nearestidp",
-    "studylevel",
-    "modeofcounselling",
-    "starttime",
-    "fund",
 ];
 
 const safeText = (value) => {
@@ -123,7 +117,7 @@ export async function POST(request) {
             );
         }
 
-        if (!isValidEmail(payload.email)) {
+        if (payload.email && !isValidEmail(payload.email)) {
             return NextResponse.json(
                 {
                     success: false,

@@ -657,7 +657,7 @@ export default function CountryUniversitiesHero({
                     </p>
 
                     <p className="mt-1.5 text-[10px] font-semibold text-white/45">
-                      Universities
+                      Universities & colleges
                     </p>
                   </div>
                 </div>

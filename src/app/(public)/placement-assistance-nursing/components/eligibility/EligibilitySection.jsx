@@ -9,6 +9,14 @@ import {
 import EligibilityCard from "./EligibilityCard";
 import { eligibilityData } from "./eligibilityData";
 
+// Desktop (xl) spots: first and third cards on the left, second and fourth on the right.
+const CARD_PLACEMENT = [
+  "xl:col-start-1 xl:row-start-1",
+  "xl:col-start-3 xl:row-start-1",
+  "xl:col-start-1 xl:row-start-2",
+  "xl:col-start-3 xl:row-start-2",
+];
+
 function NurseVisual() {
   return (
     <div
@@ -116,48 +124,21 @@ export default function EligibilitySection() {
           </p>
         </div>
 
-        {/* Desktop layout */}
-        <div
-          className="
-            hidden items-center
-            gap-5
-            xl:grid
-            xl:grid-cols-[minmax(0,1fr)_minmax(280px,0.9fr)_minmax(0,1fr)]
-            xl:gap-6
-          "
-        >
-          {/* Left cards */}
-          <div className="flex min-w-0 flex-col gap-6">
-            <EligibilityCard item={eligibilityData[0]} />
-            <EligibilityCard item={eligibilityData[2]} />
-          </div>
-
-          {/* Center nurse */}
-          <div className="relative min-w-0 px-2">
+        {/*
+          One set of cards for every screen size: nurse picture first and
+          cards below on phones and tablets; from xl the picture sits in the
+          middle with two cards on each side.
+        */}
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-[minmax(0,1fr)_minmax(280px,0.9fr)_minmax(0,1fr)] xl:items-center xl:gap-6">
+          <div className="relative mx-auto mb-7 w-full min-w-0 max-w-[300px] sm:col-span-2 sm:max-w-[350px] xl:col-span-1 xl:col-start-2 xl:row-span-2 xl:row-start-1 xl:mb-0 xl:max-w-none xl:px-2">
             <NurseVisual />
           </div>
 
-          {/* Right cards */}
-          <div className="flex min-w-0 flex-col gap-6">
-            <EligibilityCard item={eligibilityData[1]} />
-            <EligibilityCard item={eligibilityData[3]} />
-          </div>
-        </div>
-
-        {/* Tablet and mobile layout */}
-        <div className="xl:hidden">
-          <div className="mx-auto mb-12 max-w-[300px] sm:max-w-[350px]">
-            <NurseVisual />
-          </div>
-
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
-            {eligibilityData.map((item) => (
-              <EligibilityCard
-                key={item.id}
-                item={item}
-              />
-            ))}
-          </div>
+          {eligibilityData.map((item, index) => (
+            <div key={item.id} className={`min-w-0 ${CARD_PLACEMENT[index] ?? ""}`}>
+              <EligibilityCard item={item} />
+            </div>
+          ))}
         </div>
       </div>
     </section>

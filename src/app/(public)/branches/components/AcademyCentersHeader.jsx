@@ -502,7 +502,7 @@ export default function AcademyCentersHeader({
                   />
                 </span>
 
-                Our Presence Across Kerala
+                Our Presence Across Kerala and Mangalore
               </div>
 
               {/* Map */}

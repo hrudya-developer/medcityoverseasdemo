@@ -536,6 +536,7 @@ export default function CourseFinder() {
           loading={loading}
           error={error}
           keyword={urlKeyword}
+          idle={!hasSearch}
         />
       </div>
     </section>

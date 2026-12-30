@@ -13,7 +13,7 @@ export const universityPartners = [
   },
    {
     id: 3,
-    name: "Lancaster University",
+    name: "Lancaster University Leipzig",
     country: "Germany",
     logo: "/assets/university-partners/lancaster-university-germany.webp",
   },
@@ -31,7 +31,7 @@ export const universityPartners = [
   },
   {
     id: 6,
-    name: "University of Adelaide",
+    name: "Adelaide University",
     country: "Australia",
     logo: "/assets/university-partners/adelaide-university-australia.webp",
   },

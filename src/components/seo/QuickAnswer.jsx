@@ -61,8 +61,8 @@ export default async function QuickAnswer({
     },
     {
       icon: MapPin,
-      value: "25+",
-      count: 25,
+      value: "35+",
+      count: 35,
       suffix: "+",
       label: "Study Destinations",
       gradient: "from-[#edf5ff] to-[#fafdff]",

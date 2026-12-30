@@ -73,7 +73,7 @@ export const services = [
         id: "pre-departure-support",
         number: "04",
         title: "Pre-Departure",
-        actionLabel: "Talk to Experts",
+        actionLabel: "Ask a counsellor",
         description:
             "Prepare for your study abroad journey with expert support for accommodation, travel arrangements, and student life abroad.",
         icon: Plane,

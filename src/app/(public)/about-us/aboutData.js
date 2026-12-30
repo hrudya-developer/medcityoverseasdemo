@@ -66,7 +66,7 @@ export const statistics = [
     },
     {
         icon: Globe2,
-        value: "25+",
+        value: "35+",
         label: "Countries Served",
         gradient:
             "from-primary to-[#e43c70]",

@@ -70,7 +70,7 @@ const FAQS = [
     {
         question: "Does Medcity Overseas find nursing jobs in Germany?",
         answer:
-            "No. Medcity Overseas guides study applications and does not offer jobs, placements or migration advice. For nurses, we guide applications to study and training routes such as the UK pre-registration MSc and nursing Ausbildung in Germany. For the recognition route, use the official recognition portal and the free advice of the Service Center for Professional Recognition.",
+            "No. Medcity Overseas guides study applications and does not offer jobs, placements or migration advice. For nurses, we guide applications to study and training routes such as the UK MSc nursing route and nursing Ausbildung in Germany. For the recognition route, use the official recognition portal and the free advice of the Service Center for Professional Recognition.",
     },
 ];
 
@@ -209,7 +209,7 @@ export default function NursingInGermanyPage() {
                     </Prose>
                     <PointList
                         items={[
-                            "Guiding applications to study routes for nurses, such as the UK pre-registration MSc on our UK nursing pathway.",
+                            "Guiding applications to study routes for nurses, such as the MSc on our UK nursing pathway.",
                             "Guiding applications to nursing Ausbildung in Germany for students who are not yet qualified.",
                             "Pointing you to the official recognition portal and advice service for the recognition route.",
                         ]}

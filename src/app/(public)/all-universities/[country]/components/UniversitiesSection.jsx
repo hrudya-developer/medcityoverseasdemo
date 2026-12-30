@@ -385,8 +385,8 @@ export default function UniversitiesSection({
                             >
                                 {filteredUniversities.length ===
                                 1
-                                    ? "University"
-                                    : "Universities"}
+                                    ? "University or college"
+                                    : "Universities & colleges"}
                             </p>
                         </div>
                     </div>

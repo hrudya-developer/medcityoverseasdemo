@@ -8,7 +8,7 @@ export const studyAbroadStats = [
         label: "Students Guided",
     },
     {
-        value: "25+",
+        value: "35+",
         label: "Study Destinations",
     },
 ];

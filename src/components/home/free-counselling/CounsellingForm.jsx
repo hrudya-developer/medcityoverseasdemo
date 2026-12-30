@@ -326,17 +326,11 @@ const CounsellingForm = ({ onSuccess, }) => {
                 "First name is required.";
         }
 
-        if (!formData.lastname.trim()) {
-            nextErrors.lastname =
-                "Last name is required.";
-        }
-
-        if (!formData.email.trim()) {
-            nextErrors.email =
-                "Email address is required.";
-        } else if (
+        // Email is optional, but must be valid when given.
+        if (
+            formData.email.trim() &&
             !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(
-                formData.email
+                formData.email.trim()
             )
         ) {
             nextErrors.email =
@@ -363,33 +357,6 @@ const CounsellingForm = ({ onSuccess, }) => {
         if (!formData.destination) {
             nextErrors.destination =
                 "Preferred destination is required.";
-        }
-
-        if (!formData.starttime) {
-            nextErrors.starttime =
-                "Start time is required.";
-        }
-
-        if (!formData.nearestidp) {
-            nextErrors.nearestidp =
-                "Nearest office is required.";
-        }
-
-        if (
-            !formData.modeofcounselling
-        ) {
-            nextErrors.modeofcounselling =
-                "Counselling mode is required.";
-        }
-
-        if (!formData.studylevel) {
-            nextErrors.studylevel =
-                "Study level is required.";
-        }
-
-        if (!formData.fund) {
-            nextErrors.fund =
-                "Funding option is required.";
         }
 
         setErrors(nextErrors);
@@ -577,7 +544,7 @@ const CounsellingForm = ({ onSuccess, }) => {
 
                     <InputField
                         name="lastname"
-                        label="Last name *"
+                        label="Last name (optional)"
                         value={
                             formData.lastname
                         }
@@ -598,7 +565,7 @@ const CounsellingForm = ({ onSuccess, }) => {
                 <InputField
                     name="email"
                     type="email"
-                    label="Email address *"
+                    label="Email address (optional)"
                     value={formData.email}
                     onChange={
                         handleInputChange
@@ -735,7 +702,7 @@ const CounsellingForm = ({ onSuccess, }) => {
 
                     <SelectField
                         name="starttime"
-                        label="When would you like to start? *"
+                        label="When would you like to start? (optional)"
                         value={
                             formData.starttime
                         }
@@ -757,7 +724,7 @@ const CounsellingForm = ({ onSuccess, }) => {
                 <div className="grid gap-5 sm:grid-cols-2">
                     <SelectField
                         name="nearestidp"
-                        label="Nearest Medcity office *"
+                        label="Nearest Medcity office (optional)"
                         value={
                             formData.nearestidp
                         }
@@ -777,7 +744,7 @@ const CounsellingForm = ({ onSuccess, }) => {
 
                     <SelectField
                         name="modeofcounselling"
-                        label="Counselling mode *"
+                        label="Counselling mode (optional)"
                         value={
                             formData.modeofcounselling
                         }
@@ -799,7 +766,7 @@ const CounsellingForm = ({ onSuccess, }) => {
                 <div className="grid gap-5 sm:grid-cols-2">
                     <SelectField
                         name="studylevel"
-                        label="Preferred study level *"
+                        label="Preferred study level (optional)"
                         value={
                             formData.studylevel
                         }
@@ -819,7 +786,7 @@ const CounsellingForm = ({ onSuccess, }) => {
 
                     <SelectField
                         name="fund"
-                        label="Funding option *"
+                        label="Funding option (optional)"
                         value={
                             formData.fund
                         }

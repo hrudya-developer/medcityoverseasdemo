@@ -44,7 +44,7 @@ export const paymentInstallments = [
     label: "Final Payment",
     amount: "£5,550",
     description:
-      "Four convenient instalments, completing by January 2027.",
+      "Four convenient instalments across the programme.",
     icon: CalendarDays,
     theme: "yellow",
   },

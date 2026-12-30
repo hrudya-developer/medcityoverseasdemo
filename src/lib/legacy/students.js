@@ -353,8 +353,10 @@ export async function postEnquiries(input) {
     };
 
     const exists = await queryOne(
-        "SELECT id FROM tb_enquiry WHERE email = ? AND destination = ? AND ip = ? LIMIT 1",
-        [values.email, values.destination, values.ip]
+        // Mobile is part of the check: email is optional, so two people on
+        // one network (a college, an office) can share an empty email.
+        "SELECT id FROM tb_enquiry WHERE email = ? AND mobile = ? AND destination = ? AND ip = ? LIMIT 1",
+        [values.email, values.mobile, values.destination, values.ip]
     );
 
     if (exists) {

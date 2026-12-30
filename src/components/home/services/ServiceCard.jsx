@@ -40,10 +40,20 @@ export default function ServiceCard({
             "universit"
         );
 
+    // Each service opens its own guide page; pre-departure has none yet,
+    // so it goes to the counselling form under a label that says so.
+    const SERVICE_LINKS = {
+        "study-abroad-scholarships": "/scholarships-for-indian-students",
+        "student-visa-guidance": "/student-visa-guidance",
+    };
+
     const href =
         isUniversityService
             ? "/universities"
-            : "/contact-us";
+            : SERVICE_LINKS[normalizedId] ?? "/contact-us";
+
+    const actionEyebrow =
+        href === "/contact-us" ? "Get help" : "Explore";
 
     /* =========================================================
        BRAND THEME
@@ -580,7 +590,7 @@ export default function ServiceCard({
                                 opacity-70
                             `)}
                         >
-                            Explore
+                            {actionEyebrow}
                         </span>
 
                         <span

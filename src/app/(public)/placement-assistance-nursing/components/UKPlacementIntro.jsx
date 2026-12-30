@@ -158,7 +158,6 @@ export default function UKPlacementIntro() {
 
 <a
   href={brochureHref}
-  download="Medcity-UK-Nursing-MSc-Brochure.pdf"
   className="
     relative z-50
     inline-flex min-h-[54px]

@@ -19,7 +19,7 @@ const HERO_STATS = [
         label: "Courses",
     },
     {
-        value: "25+",
+        value: "35+",
         label: "Destinations",
     },
     {

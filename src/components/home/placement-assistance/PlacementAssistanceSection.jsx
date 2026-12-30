@@ -3,7 +3,7 @@ import PlacementGrid from "./PlacementGrid";
 
 export default function PlacementAssistanceSection({
   eligibilityHref = "/contact-us",
-  brochureHref = "/assets/Medcity-UK-Nursing-MSc-Brochure_9.pdf",
+  brochureHref = "/placement-assistance-nursing#registration-form",
 }) {
   return (
     <section

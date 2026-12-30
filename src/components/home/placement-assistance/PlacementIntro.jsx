@@ -14,7 +14,7 @@ const highlights = [
   {
     icon: CalendarDays,
     title: "1 Year",
-    subtitle: "Pre-registration MSc",
+    subtitle: "MSc with clinical placement",
   },
   {
     icon: GraduationCap,
@@ -30,7 +30,7 @@ const highlights = [
 
 export default function PlacementIntro({
   eligibilityHref = "/contact-us",
-  brochureHref = "/assets/Medcity-UK-Nursing-MSc-Brochure_9.pdf",
+  brochureHref = "/placement-assistance-nursing#registration-form",
 }) {
   return (
     <div className="relative isolate flex h-full min-w-0 flex-col justify-center overflow-hidden px-5 py-12 sm:px-10 sm:py-16 lg:py-16 lg:pl-12 lg:pr-8 xl:pl-16 2xl:pl-24">
@@ -79,7 +79,6 @@ export default function PlacementIntro({
 
           <a
             href={brochureHref}
-            download="Medcity-UK-Nursing-MSc-Brochure.pdf"
             className="inline-flex items-center justify-center gap-3 rounded-2xl border-2 border-[#d62972] bg-white/70 px-6 py-3 text-sm font-bold text-[#c51e5b] transition-all duration-300 hover:-translate-y-0.5 hover:bg-white sm:px-8 sm:text-base px-4 py-3"
           >
             <Download aria-hidden="true" className="size-[18px]" />

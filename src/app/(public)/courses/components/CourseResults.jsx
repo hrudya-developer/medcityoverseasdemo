@@ -44,6 +44,7 @@ export default function CourseResults({
   loading = false,
   error = "",
   keyword = "",
+  idle = false,
 }) {
   // The page belongs to one list of results: new courses or a new
   // keyword start again at page 1, and the page never passes the end.
@@ -412,14 +413,13 @@ export default function CourseResults({
           </div>
 
           <h3 className="mt-5 text-lg font-black text-slate-900">
-            No courses found
+            {idle ? "Search for a course" : "No courses found"}
           </h3>
 
           <p className="mx-auto mt-2 max-w-sm text-sm leading-6 text-slate-500">
-            Try changing your
-            filters or search
-            keyword to discover
-            more courses.
+            {idle
+              ? "Type a course name or pick a country, level or intake to see matching courses."
+              : "Try changing your filters or search keyword to discover more courses."}
           </p>
         </div>
       )}

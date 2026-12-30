@@ -60,7 +60,7 @@ const FAQS = [
   {
     question: "How long is the MSc and what does it include?",
     answer:
-      "It is a 1-year pre-registration MSc. The first 6 months cover the theory of mental health nursing and leadership, and the next 6 months are supervised clinical placements in healthcare settings.",
+      "It is a 1-year MSc. The first 6 months cover the theory of mental health nursing and leadership, and the next 6 months are supervised clinical placements in healthcare settings.",
   },
   {
     question: "What are the steps on the UK MSc nursing route?",
@@ -98,7 +98,7 @@ const highlights = [
   {
     icon: GraduationCap,
     title: "1 Year",
-    subtitle: "Pre-registration MSc",
+    subtitle: "MSc with clinical placement",
   },
   {
     icon: Coins,
@@ -174,9 +174,7 @@ function HeroSection() {
 
             <p className="mx-auto mt-7 max-w-[620px] text-sm leading-7 text-[#5b6b86] sm:text-base sm:leading-8 lg:mx-0 lg:text-lg">
               Study the MSc in Mental Health Nursing
-              &amp; Leadership in the UK, a route Kerala
-              nurses take towards UK nursing registration,
-              with guidance on university admissions,
+              &amp; Leadership in the UK, with guidance on university admissions,
               eligibility and the NMC steps.
             </p>
 
@@ -194,8 +192,7 @@ function HeroSection() {
 
              
 <a
-  href="/assets/Medcity-UK-Nursing-MSc-Brochure_9.pdf"
-  download="Medcity-UK-Nursing-MSc-Brochure.pdf"
+  href="#registration-form"
   className="
     inline-flex min-h-[54px]
     items-center justify-center
@@ -304,7 +301,7 @@ export default async function PlacementAssistanceNursingPage() {
         image="/assets/placement-assistance-nurse.webp"
         about={{
           "@type": "EducationalOccupationalProgram",
-          name: "MSc Mental Health Nursing and Leadership (UK pre-registration route)",
+          name: "MSc Mental Health Nursing and Leadership",
           timeToComplete: "P1Y",
           educationalCredentialAwarded: "MSc",
           provider: { "@id": "https://medcityoverseas.com/#organization" },
@@ -319,7 +316,7 @@ export default async function PlacementAssistanceNursingPage() {
       <HeroSection />
 
       <QuickAnswer updated={TEMPLATE_UPDATED} className="pt-12">
-        Medcity Overseas guides Kerala nurses applying to a UK pre-registration MSc in Mental Health Nursing and Leadership, a 1-year course that leads towards UK nursing registration. BSc, Post Basic BSc and MSc Nursing graduates with at least 55% marks can apply, freshers included, and Medcity guides you through admission, the English test, the NMC registration steps and the student visa.
+        Medcity Overseas guides Kerala nurses applying to a 1-year MSc in Mental Health Nursing and Leadership in the UK, with 6 months of theory and 6 months of supervised clinical placement. BSc, Post Basic BSc and MSc Nursing graduates with at least 55% marks can apply, freshers included, and Medcity guides you through admission, the English test, the NMC registration steps and the student visa.
       </QuickAnswer>
 
       <MastersRouteSection />

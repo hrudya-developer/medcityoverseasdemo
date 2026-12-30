@@ -14,7 +14,7 @@ export const mscRouteContent = {
   highlightedTitle: "Nursing & Leadership",
 
   description:
-    "A 1-year pre-registration MSc combining academic theory, clinical placements and leadership training for UK nursing registration.",
+    "A 1-year MSc combining academic theory, supervised clinical placements and leadership training.",
 };
 
 export const mscTimeline = [

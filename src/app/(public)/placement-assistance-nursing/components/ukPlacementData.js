@@ -7,20 +7,20 @@ export const ukPlacementContent = {
   highlightedTitle: "for Kerala Nurses",
 
   description:
-    "Study an MSc in Mental Health Nursing & Leadership in the UK, a pre-registration route towards UK nursing registration.",
+    "Study an MSc in Mental Health Nursing & Leadership in the UK: 6 months of theory and 6 months of supervised clinical placement.",
 
   image:
     "/assets/nurse-placement.png",
 
   eligibilityHref: "/contact-us",
-  brochureHref: "/assets/Medcity-UK-Nursing-MSc-Brochure_9.pdf",
+  brochureHref: "/placement-assistance-nursing#registration-form",
 };
 
 export const ukPlacementHighlights = [
   {
     icon: "graduation",
     title: "1 Year",
-    subtitle: "Pre-registration MSc",
+    subtitle: "MSc with clinical placement",
   },
   {
     icon: "scholarship",

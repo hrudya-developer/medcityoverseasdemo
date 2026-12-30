@@ -199,28 +199,10 @@ export default function BlogFAQ() {
           </p>
         </header>
 
-        {/* Mobile */}
-        <div className="space-y-3 md:hidden">
-          {faqs.map(
-            (faq, index) => (
-              <FAQItem
-                key={faq.question}
-                faq={faq}
-                index={index}
-                isOpen={
-                  openIndex === index
-                }
-                onToggle={() =>
-                  handleToggle(index)
-                }
-              />
-            )
-          )}
-        </div>
+        {/* One list: a single column on phones, 3 left + 3 right from md up */}
 
-        {/* Desktop / Tablet */}
-        <div className="hidden md:grid md:grid-cols-2 md:items-start md:gap-5 lg:gap-7">
-          <div className="space-y-4">
+        <div className="space-y-3 md:grid md:grid-cols-2 md:items-start md:gap-5 md:space-y-0 lg:gap-7">
+          <div className="space-y-3 md:space-y-4">
             {leftFaqs.map(
               (faq, index) => (
                 <FAQItem
@@ -238,7 +220,7 @@ export default function BlogFAQ() {
             )}
           </div>
 
-          <div className="space-y-4">
+          <div className="space-y-3 md:space-y-4">
             {rightFaqs.map(
               (faq, index) => {
                 const actualIndex =
