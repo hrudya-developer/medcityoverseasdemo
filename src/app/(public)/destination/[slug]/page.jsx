@@ -135,7 +135,7 @@ async function pageGenerateMetadata({
     return {
       /*
        * If your root layout has:
-       * title.template = "%s | Medcity Overseas"
+       * title.template = "%s | Medcity Study Abroad"
        * keep seo.title.
        */
       title:
@@ -167,7 +167,7 @@ async function pageGenerateMetadata({
           seo.pageUrl,
 
         siteName:
-          "Medcity Overseas",
+          "Medcity Study Abroad",
 
         title:
           seo.fullTitle,

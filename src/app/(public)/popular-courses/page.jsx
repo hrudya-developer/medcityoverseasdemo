@@ -23,7 +23,7 @@ const OG_IMAGE_URL = `${SITE_URL}${OG_IMAGE_PATH}`;
 const PAGE_TITLE = "Popular Study Abroad Courses and Programs";
 
 const PAGE_DESCRIPTION =
-    "Explore popular study abroad courses at international universities. Compare programs, destinations, durations and careers with guidance from Medcity Overseas.";
+    "Explore popular study abroad courses at international universities. Compare programs, destinations, durations and careers with guidance from Medcity Study Abroad.";
 
 // Update when the content of this page is reviewed.
 const PAGE_UPDATED = "2026-10-23";
@@ -58,7 +58,7 @@ function listText(items) {
 const pageMetadata = {
     /*
      * Your root layout adds:
-     * | Medcity Overseas
+     * | Medcity Study Abroad
      */
     title: PAGE_TITLE,
 
@@ -72,9 +72,9 @@ const pageMetadata = {
         type: "website",
         locale: "en_IN",
         url: PAGE_PATH,
-        siteName: "Medcity Overseas",
+        siteName: "Medcity Study Abroad",
 
-        title: `${PAGE_TITLE} | Medcity Overseas`,
+        title: `${PAGE_TITLE} | Medcity Study Abroad`,
 
         description:
             "Browse popular international study programs across leading universities and study destinations.",
@@ -93,7 +93,7 @@ const pageMetadata = {
     twitter: {
         card: "summary_large_image",
 
-        title: `${PAGE_TITLE} | Medcity Overseas`,
+        title: `${PAGE_TITLE} | Medcity Study Abroad`,
 
         description:
             "Discover popular international university courses, study programs and career pathways.",
@@ -290,8 +290,8 @@ export default async function PopularCoursesPage() {
 
                     <QuickAnswer updated={PAGE_UPDATED} className="mb-10">
                         {areaNames.length
-                            ? `Popular study abroad courses on Medcity Overseas include ${listText(areaNames)}. Compare courses at international universities by country, level, duration and intake, and talk to a Medcity Overseas counsellor before you apply.`
-                            : "Popular study abroad courses include nursing, engineering, business, computer science and health sciences. Compare courses at international universities by country, level, duration and intake, and talk to a Medcity Overseas counsellor before you apply."}
+                            ? `Popular study abroad courses on Medcity Study Abroad include ${listText(areaNames)}. Compare courses at international universities by country, level, duration and intake, and talk to a Medcity Study Abroad counsellor before you apply.`
+                            : "Popular study abroad courses include nursing, engineering, business, computer science and health sciences. Compare courses at international universities by country, level, duration and intake, and talk to a Medcity Study Abroad counsellor before you apply."}
                     </QuickAnswer>
 
                     <StudyTabContent />
@@ -301,7 +301,7 @@ export default async function PopularCoursesPage() {
                     <QuestionAnswer
                         eyebrow="Choosing a course"
                         question="How do you choose a popular study abroad course?"
-                        answer="Choose a study abroad course by matching it to your academic background, career plans and budget. Check the entry requirements, English or other language scores, course duration, intakes and tuition on each course page, then compare universities and countries. A Medcity Overseas counsellor can shortlist courses that fit your profile."
+                        answer="Choose a study abroad course by matching it to your academic background, career plans and budget. Check the entry requirements, English or other language scores, course duration, intakes and tuition on each course page, then compare universities and countries. A Medcity Study Abroad counsellor can shortlist courses that fit your profile."
                         points={[
                             { title: "Background", text: "pick a subject that builds on what you have studied." },
                             { title: "Requirements", text: "check marks, test scores and documents on the course page." },

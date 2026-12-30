@@ -68,9 +68,9 @@ const FAQS = [
             "Advice from the Service Center for Professional Recognition is free, according to Make it in Germany. The recognition procedure itself has a fee that depends on the time and effort needed, as the Bremen office explains, and translations, certified copies and a knowledge test or adaptation course can cost extra.",
     },
     {
-        question: "Does Medcity Overseas find nursing jobs in Germany?",
+        question: "Does Medcity Study Abroad find nursing jobs in Germany?",
         answer:
-            "No. Medcity Overseas guides study applications and does not offer jobs, placements or migration advice. For nurses, we guide applications to study and training routes such as the UK MSc nursing route and nursing Ausbildung in Germany. For the recognition route, use the official recognition portal and the free advice of the Service Center for Professional Recognition.",
+            "No. Medcity Study Abroad guides study applications and does not offer jobs, placements or migration advice. For nurses, we guide applications to study and training routes such as the UK MSc nursing route and nursing Ausbildung in Germany. For the recognition route, use the official recognition portal and the free advice of the Service Center for Professional Recognition.",
     },
 ];
 
@@ -88,7 +88,7 @@ export async function generateMetadata() {
         title: TITLE,
         description: DESCRIPTION,
         image: OG_IMAGE,
-        imageAlt: "Nursing in Germany for Indian nurses with Medcity Overseas",
+        imageAlt: "Nursing in Germany for Indian nurses with Medcity Study Abroad",
     });
 }
 
@@ -99,7 +99,7 @@ export default function NursingInGermanyPage() {
                 path={PATH}
                 type="Article"
                 headline={TITLE}
-                name={`${TITLE} | Medcity Overseas`}
+                name={`${TITLE} | Medcity Study Abroad`}
                 description={DESCRIPTION}
                 dateModified={UPDATED}
                 image={OG_IMAGE}
@@ -131,7 +131,7 @@ export default function NursingInGermanyPage() {
 
             <div className="relative isolate space-y-6 bg-gradient-to-b from-slate-50 via-white to-rose-50/30 py-10 sm:space-y-8 sm:py-14 lg:py-16">
                 <QuickAnswer updated={UPDATED}>
-                    Nurses qualified in India can work in Germany once their qualification is recognised and they hold permission to use the nursing title. Recognition normally needs German at B2. If your training differs from the German one, you close the gap with a knowledge test or an adaptation course of up to three years. Medcity Overseas does not give migration advice or offer jobs; it guides study and training routes, and German classes are available at Medcity International Academy.
+                    Nurses qualified in India can work in Germany once their qualification is recognised and they hold permission to use the nursing title. Recognition normally needs German at B2. If your training differs from the German one, you close the gap with a knowledge test or an adaptation course of up to three years. Medcity Study Abroad does not give migration advice or offer jobs; it guides study and training routes, and German classes are available at Medcity International Academy.
                 </QuickAnswer>
 
                 <QuestionAnswer
@@ -201,10 +201,10 @@ export default function NursingInGermanyPage() {
                     </TableWrap>
                 </GuideSection>
 
-                <GuideSection title="How Medcity Overseas can help, and what we do not do" className={GUIDE_SECTION_SURFACE}>
+                <GuideSection title="How Medcity Study Abroad can help, and what we do not do" className={GUIDE_SECTION_SURFACE}>
                     <Prose>
                         <p>
-                            Visas for work or recognition are outside what Medcity Overseas does. For those, use the official recognition portal, the Make it in Germany nursing page and the German Missions in India, or the free advice of the Service Center for Professional Recognition.
+                            Visas for work or recognition are outside what Medcity Study Abroad does. For those, use the official recognition portal, the Make it in Germany nursing page and the German Missions in India, or the free advice of the Service Center for Professional Recognition.
                         </p>
                     </Prose>
                     <PointList

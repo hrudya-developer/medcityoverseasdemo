@@ -228,7 +228,7 @@ export default function AwardsAchievementsPage() {
 
               <Image
                 src={awards[6].image}
-                alt="Medcity Overseas award and recognition"
+                alt="Medcity Study Abroad award and recognition"
                 fill
                 priority
                 sizes="(max-width: 640px) 75vw, (max-width: 1024px) 55vw, 500px"
@@ -326,7 +326,7 @@ export default function AwardsAchievementsPage() {
 
                   <Image
                     src={award.image}
-                    alt="Medcity Overseas award and achievement"
+                    alt="Medcity Study Abroad award and achievement"
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="object-contain p-1.5 transition-transform duration-700 group-hover:scale-[1.025] sm:p-2"

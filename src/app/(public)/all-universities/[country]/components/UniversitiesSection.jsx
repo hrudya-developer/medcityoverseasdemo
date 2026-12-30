@@ -11,7 +11,6 @@ import {
     ChevronDown,
     ChevronUp,
     Search,
-    Sparkles,
     X,
 } from "lucide-react";
 
@@ -277,10 +276,6 @@ export default function UniversitiesSection({
                                 text-secondary
                             "
                         >
-                            <Sparkles
-                                size={14}
-                                aria-hidden="true"
-                            />
 
                             <span
                                 className="

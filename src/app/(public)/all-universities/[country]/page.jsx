@@ -318,11 +318,11 @@ async function pageGenerateMetadata({
         return {
             title: {
                 absolute:
-                    "Universities Abroad | Medcity Overseas",
+                    "Universities Abroad | Medcity Study Abroad",
             },
 
             description:
-                "Explore international universities and study abroad opportunities with Medcity Overseas.",
+                "Explore international universities and study abroad opportunities with Medcity Study Abroad.",
 
             robots: {
                 index:
@@ -360,10 +360,10 @@ async function pageGenerateMetadata({
     ===================================================== */
 
     const title =
-        `Universities in ${countryName} for Indian Students | Medcity Overseas`;
+        `Universities in ${countryName} for Indian Students | Medcity Study Abroad`;
 
     const description =
-        `Explore universities in ${countryName} for Indian students. Compare institutions, courses, admissions and study opportunities with guidance from Medcity Overseas.`;
+        `Explore universities in ${countryName} for Indian students. Compare institutions, courses, admissions and study opportunities with guidance from Medcity Study Abroad.`;
 
     return {
         title: {
@@ -390,7 +390,7 @@ async function pageGenerateMetadata({
             `${countryName} university courses`,
             `${countryName} university admissions`,
             `study abroad in ${countryName}`,
-            `Medcity Overseas ${countryName}`,
+            `Medcity Study Abroad ${countryName}`,
         ],
 
         alternates: {
@@ -408,7 +408,7 @@ async function pageGenerateMetadata({
                 canonical,
 
             siteName:
-                "Medcity Overseas",
+                "Medcity Study Abroad",
 
             title,
 
@@ -638,12 +638,12 @@ export default async function UniversitiesByCountryPage({
 
     const inShort =
         facts && facts.universities > 0
-            ? `Medcity Overseas lists ${facts.universities} ${facts.universities === 1 ? "university" : "universities"} in ${countryName}${
+            ? `Medcity Study Abroad lists ${facts.universities} ${facts.universities === 1 ? "university" : "universities"} in ${countryName}${
                   facts.courses > 0 ? ` with ${facts.courses.toLocaleString("en-IN")} courses between them` : ""
               }${
                   facts.cities.length ? `, in cities such as ${joinList(facts.cities.slice(0, 3).map((city) => city.name))}` : ""
               }. Compare universities in ${countryName} by location and courses, then book a counselling session to shortlist and apply.`
-            : `Explore universities in ${countryName} for Indian students, compare their courses and book a counselling session with Medcity Overseas to shortlist and apply.`;
+            : `Explore universities in ${countryName} for Indian students, compare their courses and book a counselling session with Medcity Study Abroad to shortlist and apply.`;
 
     /* =====================================================
        COLLECTION PAGE SCHEMA
@@ -669,7 +669,7 @@ export default async function UniversitiesByCountryPage({
             `Universities in ${countryName} for Indian Students`,
 
         description:
-            `Explore universities in ${countryName}, compare institutions and discover international study opportunities with Medcity Overseas.`,
+            `Explore universities in ${countryName}, compare institutions and discover international study opportunities with Medcity Study Abroad.`,
 
         inLanguage:
             "en-IN",

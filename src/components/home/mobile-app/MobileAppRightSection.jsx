@@ -5,7 +5,6 @@ import {
     LockKeyhole,
     MessageCircleMore,
     ShieldCheck,
-    Sparkles,
     Zap,
 } from "lucide-react";
 
@@ -53,11 +52,6 @@ export default function MobileAppRightSection({
             <div
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-primary/15 bg-white/90 px-4 py-2 text-xs font-extrabold text-primary shadow-[0_10px_30px_rgba(192,31,83,0.08)] backdrop-blur-xl sm:px-5 sm:text-sm"
             >
-                <Sparkles
-                    aria-hidden="true"
-                    className="h-4 w-4"
-                    strokeWidth={2.3}
-                />
 
                 <span>
                     Your Study Abroad Companion

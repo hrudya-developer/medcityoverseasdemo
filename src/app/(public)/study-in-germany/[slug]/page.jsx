@@ -64,7 +64,7 @@ async function pageGenerateMetadata({
       return {
           title: {
               absolute:
-                  "German Programs | Medcity Overseas",
+                  "German Programs | Medcity Study Abroad",
           },
           robots: {
               index: false,
@@ -87,7 +87,7 @@ async function pageGenerateMetadata({
       return {
           title: {
               absolute:
-                  "German Programs | Medcity Overseas",
+                  "German Programs | Medcity Study Abroad",
           },
           robots: {
               index: false,
@@ -108,7 +108,7 @@ async function pageGenerateMetadata({
       germanProgramGuide(programName, course?.why);
 
   const title =
-      `${guide.title} | Medcity Overseas`;
+      `${guide.title} | Medcity Study Abroad`;
 
   const description =
       guide.description;
@@ -143,7 +143,7 @@ async function pageGenerateMetadata({
           type: "website",
           locale: "en_IN",
           url: canonical,
-          siteName: "Medcity Overseas",
+          siteName: "Medcity Study Abroad",
           title,
           description,
           images: [
@@ -151,7 +151,7 @@ async function pageGenerateMetadata({
                   url: OG_IMAGE,
                   width: 1200,
                   height: 630,
-                  alt: `${guide.name} in Germany with Medcity Overseas`,
+                  alt: `${guide.name} in Germany with Medcity Study Abroad`,
               },
           ],
       },
@@ -1025,7 +1025,7 @@ export default async function GermanProgramPage({
 
       <PageSchema
         path={pagePath}
-        name={`${guide.title} | Medcity Overseas`}
+        name={`${guide.title} | Medcity Study Abroad`}
         description={guide.description}
         dateModified={GUIDE_UPDATED}
         image={OG_IMAGE}
@@ -1088,7 +1088,7 @@ export default async function GermanProgramPage({
             " or "
           )}
           <Link href="/contact-us" className="font-bold text-primary hover:underline">
-            contact a Medcity Overseas counsellor
+            contact a Medcity Study Abroad counsellor
           </Link>
           . German classes are available at{" "}
           <a href="https://medcityacademy.com/" target="_blank" rel="noopener" className="font-bold text-primary hover:underline">

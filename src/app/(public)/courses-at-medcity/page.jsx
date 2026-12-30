@@ -8,7 +8,6 @@ import {
   GraduationCap,
   Languages,
   MonitorPlay,
-  Sparkles,
   Stethoscope,
 } from "lucide-react";
 import { applySeoOverrides, withPageSeoFaqs } from "@/lib/pageSeo";
@@ -172,9 +171,6 @@ export default async function CoursesAtMedcityPage() {
                   <p>Your learning map</p>
                   <h3 className="font-bold text-logoYellow">Choose your next step.</h3>
                 </div>
-                <span className={styles.visualSparkle} aria-hidden="true">
-                  <Sparkles size={20} />
-                </span>
               </div>
 
               <div className={styles.programGrid}>

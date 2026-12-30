@@ -6,9 +6,9 @@
 export const faqs = [
   {
     question:
-      "Which countries can I study in through Medcity Overseas?",
+      "Which countries can I study in through Medcity Study Abroad?",
     answer:
-      "Medcity Overseas helps students explore study opportunities in popular destinations such as Germany, the UK, Canada, Australia, Ireland, New Zealand and other international study destinations.",
+      "Medcity Study Abroad helps students explore study opportunities in popular destinations such as Germany, the UK, Canada, Australia, Ireland, New Zealand and other international study destinations.",
   },
   {
     question:
@@ -24,7 +24,7 @@ export const faqs = [
   },
   {
     question:
-      "Can Medcity Overseas help me compare different countries?",
+      "Can Medcity Study Abroad help me compare different countries?",
     answer:
       "Yes. We can help you compare study destinations based on universities, available courses, tuition fees, living costs, admission requirements and other important factors before you make a decision.",
   },
@@ -48,9 +48,9 @@ export const faqs = [
   },
   {
     question:
-      "How can Medcity Overseas help me study in my preferred country?",
+      "How can Medcity Study Abroad help me study in my preferred country?",
     answer:
-      "Medcity Overseas can help you understand available study options, shortlist suitable universities and courses, review general eligibility, prepare applications, understand documentation requirements and receive guidance for the student visa and pre-departure process.",
+      "Medcity Study Abroad can help you understand available study options, shortlist suitable universities and courses, review general eligibility, prepare applications, understand documentation requirements and receive guidance for the student visa and pre-departure process.",
   },
 ];
 

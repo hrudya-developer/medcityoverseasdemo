@@ -37,7 +37,7 @@ export default async function DestinationsTable({
 
                 <p className="mt-4 max-w-3xl text-sm leading-7 text-slate-600 sm:text-base sm:leading-8">
                     {intro ??
-                        "The universities and courses counted here are the ones currently listed on Medcity Overseas, so the numbers grow as we add more."}
+                        "The universities and courses counted here are the ones currently listed on Medcity Study Abroad, so the numbers grow as we add more."}
                 </p>
             </div>
 

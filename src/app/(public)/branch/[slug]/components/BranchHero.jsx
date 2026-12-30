@@ -22,7 +22,7 @@ export default function BranchHero({
 
   const baseDescription =
     center?.seoDescription ||
-    `Visit Medcity Overseas ${location} for expert study abroad counselling, university admissions, course selection and student visa guidance.`;
+    `Visit Medcity Study Abroad ${location} for expert study abroad counselling, university admissions, course selection and student visa guidance.`;
 
   // The intro under the H1 names the same topic as the H1.
   const description =

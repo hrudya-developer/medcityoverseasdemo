@@ -81,7 +81,7 @@ export const CHECKS = [
     // GEO / Entity and trust
     { id: "structured-data", aspect: "entity", name: "Structured data", hint: "Valid JSON-LD with no errors." },
     { id: "entity-schema", aspect: "entity", name: "Main entity described", hint: "Mark up what the page is about: Organization, Course, CollegeOrUniversity, Article, Place or similar." },
-    { id: "author-or-org", aspect: "entity", name: "Author or organisation named", hint: "Name the author or Medcity Overseas as publisher in the markup or byline." },
+    { id: "author-or-org", aspect: "entity", name: "Author or organisation named", hint: "Name the author or Medcity Study Abroad as publisher in the markup or byline." },
     { id: "updated-date", aspect: "entity", name: "Last updated date", hint: "Show a last updated date or add dateModified to the markup." },
     { id: "ai-crawlers", aspect: "entity", name: "AI crawlers allowed", hint: "Do not block AI crawlers with noai or nosnippet." },
 

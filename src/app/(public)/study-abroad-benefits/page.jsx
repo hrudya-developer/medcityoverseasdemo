@@ -11,7 +11,6 @@ import {
   FlaskConical,
   ArrowUpRight,
   GraduationCap,
-  Sparkles,
 } from "lucide-react";
 
 const benefits = [
@@ -97,7 +96,6 @@ const StudyAbroadBenefits = () => {
         <div className="mx-auto mb-12 max-w-3xl text-center sm:mb-16">
 
           <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#c01f53]/15 bg-white px-4 py-2 shadow-sm">
-            <Sparkles size={15} className="text-[#c01f53]" />
             <span className="text-xs font-bold uppercase tracking-[1.5px] text-[#c01f53]">
               Beyond Borders, Beyond Limits
             </span>

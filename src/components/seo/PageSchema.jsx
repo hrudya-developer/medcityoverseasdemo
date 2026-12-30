@@ -9,7 +9,7 @@ import {
 import { faqsWithPageSeo } from "@/lib/pageSeo";
 
 /*
- * One JSON-LD graph per page: the Medcity Overseas organisation, the
+ * One JSON-LD graph per page: the Medcity Study Abroad organisation, the
  * website, this page (publisher, author and dateModified) and its
  * breadcrumb, plus whatever the template describes (a course, a
  * university, a country) in `entities` and its FAQs in `faqs`. When

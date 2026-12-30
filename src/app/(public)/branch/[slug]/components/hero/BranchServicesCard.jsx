@@ -4,7 +4,6 @@ import {
     Languages,
     PlaneTakeoff,
     ShieldCheck,
-    Sparkles,
     Users,
   } from "lucide-react";
   
@@ -177,24 +176,6 @@ import {
             shadow-[0_10px_28px_rgba(192,31,83,0.18)]
           "
         >
-          <span
-            className="
-              flex
-              h-9
-              w-9
-              shrink-0
-              items-center
-              justify-center
-              rounded-xl
-              bg-white/15
-              backdrop-blur
-            "
-          >
-            <Sparkles
-              className="h-4 w-4"
-              aria-hidden="true"
-            />
-          </span>
   
           <div>
             <p

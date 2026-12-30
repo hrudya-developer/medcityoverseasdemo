@@ -38,10 +38,10 @@ export const faqItems = [
     iconClass: "bg-primary text-white",
 
     question:
-      "Why should I choose Medcity Overseas for studying abroad?",
+      "Why should I choose Medcity Study Abroad for studying abroad?",
 
     answer:
-      "Medcity Overseas supports students throughout their study abroad journey with counselling, course and university selection, application assistance, documentation guidance, scholarship support, visa assistance and pre-departure guidance.",
+      "Medcity Study Abroad supports students throughout their study abroad journey with counselling, course and university selection, application assistance, documentation guidance, scholarship support, visa assistance and pre-departure guidance.",
   },
 
   {
@@ -51,10 +51,10 @@ export const faqItems = [
     iconClass: "bg-blue-600 text-white",
 
     question:
-      "Which countries can I study in through Medcity Overseas?",
+      "Which countries can I study in through Medcity Study Abroad?",
 
     answer:
-      "Medcity Overseas helps students explore study opportunities in popular destinations including Germany, the UK, Canada, Australia, Ireland, New Zealand and other international study destinations.",
+      "Medcity Study Abroad helps students explore study opportunities in popular destinations including Germany, the UK, Canada, Australia, Ireland, New Zealand and other international study destinations.",
   },
 
   {
@@ -77,7 +77,7 @@ export const faqItems = [
     iconClass: "bg-violet-600 text-white",
 
     question:
-      "Can Medcity Overseas help me choose the right university?",
+      "Can Medcity Study Abroad help me choose the right university?",
 
     answer:
       "Yes. We help students shortlist suitable international universities based on their academic profile, preferred course, destination, budget and future goals.",
@@ -90,7 +90,7 @@ export const faqItems = [
     iconClass: "bg-primary text-white",
 
     question:
-      "Does Medcity Overseas help with university applications?",
+      "Does Medcity Study Abroad help with university applications?",
 
     answer:
       "Yes. We guide students through the university application process, including application preparation, document requirements and submission support.",
@@ -103,7 +103,7 @@ export const faqItems = [
     iconClass: "bg-blue-600 text-white",
 
     question:
-      "Does Medcity Overseas provide student visa assistance?",
+      "Does Medcity Study Abroad provide student visa assistance?",
 
     answer:
       "Yes. We provide guidance and support throughout the student visa application process. Final visa approval is determined by the relevant embassy, consulate or immigration authority.",
@@ -119,7 +119,7 @@ export const faqItems = [
       "Can I get scholarship guidance for studying abroad?",
 
     answer:
-      "Yes. Medcity Overseas helps students explore available scholarship opportunities. Eligibility depends on factors such as the university, course, destination and individual student profile.",
+      "Yes. Medcity Study Abroad helps students explore available scholarship opportunities. Eligibility depends on factors such as the university, course, destination and individual student profile.",
   },
 
   {
@@ -129,7 +129,7 @@ export const faqItems = [
     iconClass: "bg-emerald-600 text-white",
 
     question:
-      "Can Medcity Overseas help with education loans?",
+      "Can Medcity Study Abroad help with education loans?",
 
     answer:
       "Yes. We provide education loan assistance information and help students understand the required documents and application process for financing their studies abroad.",
@@ -142,7 +142,7 @@ export const faqItems = [
     iconClass: "bg-sky-600 text-white",
 
     question:
-      "Does Medcity Overseas provide pre-departure support?",
+      "Does Medcity Study Abroad provide pre-departure support?",
 
     answer:
       "Yes. Our support continues after admission and visa processing with pre-departure guidance to help students prepare for their journey and studies abroad.",
@@ -155,10 +155,10 @@ export const faqItems = [
     iconClass: "bg-primary text-white",
 
     question:
-      "How can I start my study abroad journey with Medcity Overseas?",
+      "How can I start my study abroad journey with Medcity Study Abroad?",
 
     answer:
-      "Start by contacting Medcity Overseas and sharing your academic background, preferred country, course interests, budget and study goals. Our counselling team can then guide you through the suitable next steps.",
+      "Start by contacting Medcity Study Abroad and sharing your academic background, preferred country, course interests, budget and study goals. Our counselling team can then guide you through the suitable next steps.",
   },
 ];
 

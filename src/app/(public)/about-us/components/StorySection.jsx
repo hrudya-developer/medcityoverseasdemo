@@ -7,7 +7,6 @@ import {
   Check,
   Globe2,
   Plane,
-  Sparkles,
   Target,
 } from "lucide-react";
 
@@ -67,10 +66,6 @@ const StoryCard = () => {
       <div className="relative z-10 grid items-center gap-10 lg:grid-cols-[1fr_0.8fr]">
         <div>
           <div className="inline-flex items-center gap-2 rounded-full border border-primary/15 bg-primary/5 px-4 py-2 text-[11px] font-extrabold uppercase tracking-[0.16em] text-primary">
-            <Sparkles
-              aria-hidden="true"
-              className="h-4 w-4"
-            />
 
             Our Story
           </div>
@@ -86,7 +81,7 @@ const StoryCard = () => {
           </h2>
 
           <p className="mt-6 max-w-4xl text-sm leading-7 text-slate-600 sm:text-sm sm:leading-8">
-            Medcity Overseas provides personalised overseas education
+            Medcity Study Abroad provides personalised overseas education
             guidance for students planning to study at universities around
             the world. Our experienced study abroad counsellors help
             students explore{" "}
@@ -358,7 +353,7 @@ const QuickLinks = () => {
 
   return (
     <nav
-      aria-label="About Medcity Overseas quick links"
+      aria-label="About Medcity Study Abroad quick links"
       className="mt-6 flex flex-col gap-3 rounded-[24px] border border-slate-200/80 bg-white p-4 shadow-[0_12px_35px_rgba(15,23,42,0.06)] sm:flex-row sm:flex-wrap"
     >
       {links.map((link) => (

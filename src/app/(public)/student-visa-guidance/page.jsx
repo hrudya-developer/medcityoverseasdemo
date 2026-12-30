@@ -73,7 +73,7 @@ const FAQS = [
     {
         question: "Do you guarantee a student visa?",
         answer:
-            "No. Only the government of the country decides on a visa, and no consultant can guarantee one. Medcity Overseas helps you understand the official checklist, prepare complete and consistent documents and book your appointment. We do not publish approval rates.",
+            "No. Only the government of the country decides on a visa, and no consultant can guarantee one. Medcity Study Abroad helps you understand the official checklist, prepare complete and consistent documents and book your appointment. We do not publish approval rates.",
     },
     {
         question: "How early should I start my student visa?",
@@ -97,7 +97,7 @@ export async function generateMetadata() {
         path: PATH,
         title: TITLE,
         description: DESCRIPTION,
-        imageAlt: "Student visa guidance from Kerala with Medcity Overseas",
+        imageAlt: "Student visa guidance from Kerala with Medcity Study Abroad",
     });
 }
 
@@ -120,7 +120,7 @@ export default async function StudentVisaGuidancePage() {
                 path={PATH}
                 type="Article"
                 headline={TITLE}
-                name={`${TITLE} | Medcity Overseas`}
+                name={`${TITLE} | Medcity Study Abroad`}
                 description={DESCRIPTION}
                 dateModified={UPDATED}
                 image="/og-images/default.webp"
@@ -146,13 +146,13 @@ export default async function StudentVisaGuidancePage() {
                     eyebrow="Visas"
                     title={TITLE}
                     breadcrumbs={BREADCRUMBS}
-                    intro="Student visa guidance from Kerala, country by country. For each destination we list the visa's name, the authority that decides it, the money and documents it asks for, and how Medcity Overseas helps you prepare. Every rule links to the official page it comes from."
+                    intro="Student visa guidance from Kerala, country by country. For each destination we list the visa's name, the authority that decides it, the money and documents it asks for, and how Medcity Study Abroad helps you prepare. Every rule links to the official page it comes from."
                 />
             </div>
 
             <div className="relative isolate space-y-8 bg-gradient-to-b from-slate-50 via-white to-rose-50/30 py-10 sm:space-y-10 sm:py-14 lg:py-16">
                 <QuickAnswer updated={UPDATED}>
-                    A student visa needs an offer from a recognised institution, proof that you can pay your living costs, proof of English (or German) and a complete document set. The UK asks for living cost funds held for 28 days, Ireland at least 10,000 euros for the first year, and Germany a blocked account. Only the government decides; Medcity Overseas helps you prepare.
+                    A student visa needs an offer from a recognised institution, proof that you can pay your living costs, proof of English (or German) and a complete document set. The UK asks for living cost funds held for 28 days, Ireland at least 10,000 euros for the first year, and Germany a blocked account. Only the government decides; Medcity Study Abroad helps you prepare.
                 </QuickAnswer>
 
                 <QuestionAnswer
@@ -1119,7 +1119,7 @@ export default async function StudentVisaGuidancePage() {
                                     Guidance at every step
                                 </p>
                                 <h2 className="mt-1 text-xl font-black leading-tight text-slate-900 sm:text-2xl">
-                                    How Medcity Overseas helps with your student visa
+                                    How Medcity Study Abroad helps with your student visa
                                 </h2>
                             </div>
                         </div>

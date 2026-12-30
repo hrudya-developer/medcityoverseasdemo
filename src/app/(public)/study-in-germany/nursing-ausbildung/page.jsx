@@ -99,7 +99,7 @@ export async function generateMetadata() {
         title: TITLE,
         description: DESCRIPTION,
         image: OG_IMAGE,
-        imageAlt: "Nursing Ausbildung in Germany with Medcity Overseas",
+        imageAlt: "Nursing Ausbildung in Germany with Medcity Study Abroad",
     });
 }
 
@@ -110,7 +110,7 @@ export default function NursingAusbildungPage() {
                 path={PATH}
                 type="Article"
                 headline={TITLE}
-                name={`${TITLE} | Medcity Overseas`}
+                name={`${TITLE} | Medcity Study Abroad`}
                 description={DESCRIPTION}
                 dateModified={UPDATED}
                 image={OG_IMAGE}
@@ -138,7 +138,7 @@ export default function NursingAusbildungPage() {
 
             <div className="relative isolate space-y-6 overflow-hidden bg-gradient-to-b from-slate-50 via-white to-rose-50/30 py-10 sm:space-y-8 sm:py-14 lg:py-16">
                 <QuickAnswer updated={UPDATED}>
-                    Nursing Ausbildung in Germany takes three years full time (up to five part time) under the Nursing Professions Act. You need at least ten years of schooling, a training contract with a German employer and, for the visa, usually German at B1. The employer must pay a reasonable training allowance. Medcity Overseas guides Kerala students through documents, applications and the visa file, and German classes are available at Medcity International Academy.
+                    Nursing Ausbildung in Germany takes three years full time (up to five part time) under the Nursing Professions Act. You need at least ten years of schooling, a training contract with a German employer and, for the visa, usually German at B1. The employer must pay a reasonable training allowance. Medcity Study Abroad guides Kerala students through documents, applications and the visa file, and German classes are available at Medcity International Academy.
                 </QuickAnswer>
 
                 <QuestionAnswer
@@ -846,7 +846,7 @@ export default function NursingAusbildungPage() {
                 </GuideSection>
 
              
-<GuideSection title="How Medcity Overseas helps" className={GUIDE_SECTION_SURFACE}>
+<GuideSection title="How Medcity Study Abroad helps" className={GUIDE_SECTION_SURFACE}>
 
     <div className="relative mt-4 overflow-hidden rounded-3xl border border-slate-200/80 bg-white shadow-[0_12px_45px_rgba(15,23,42,0.045)]">
 
@@ -890,7 +890,7 @@ export default function NursingAusbildungPage() {
                     <div className="mt-5 max-w-lg text-sm leading-7 text-slate-600 sm:text-base sm:leading-8">
                         <Prose>
                             <p>
-                                Medcity Overseas guides your applications. We do not promise a training place or a visa: employers choose their trainees and the German Mission decides on the visa.
+                                Medcity Study Abroad guides your applications. We do not promise a training place or a visa: employers choose their trainees and the German Mission decides on the visa.
                             </p>
                         </Prose>
                     </div>

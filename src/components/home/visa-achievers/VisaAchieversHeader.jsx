@@ -5,7 +5,6 @@ import {
     Globe2,
     MessageCircle,
     PlaneTakeoff,
-    Sparkles,
     Trophy,
 } from "lucide-react";
 
@@ -582,22 +581,6 @@ export default function VisaAchieversHeader() {
                             gap-2
                         "
                     >
-                        <span
-                            className="
-                                flex
-                                h-7
-                                w-7
-                                items-center
-                                justify-center
-                                rounded-full
-                                bg-primary/10
-                            "
-                        >
-                            <Sparkles
-                                size={13}
-                                className="text-primary"
-                            />
-                        </span>
 
                         <span
                             className="

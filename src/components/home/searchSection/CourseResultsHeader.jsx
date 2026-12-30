@@ -3,7 +3,6 @@ import Link from "next/link";
 import {
     ArrowLeft,
     BookOpen,
-    Sparkles,
 } from "lucide-react";
 
 export default function CourseResultsHeader({
@@ -42,7 +41,6 @@ export default function CourseResultsHeader({
                         <div
                             className="inline-flex items-center gap-2 rounded-full border border-primary/15 bg-primary/5 px-4 py-2 text-xs font-extrabold uppercase tracking-[0.14em] text-primary"
                         >
-                            <Sparkles size={15} />
                             Explore your options
                         </div>
 

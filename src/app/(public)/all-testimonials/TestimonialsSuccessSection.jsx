@@ -161,7 +161,7 @@ export default function TestimonialsSuccessSection() {
                         <span className="text-logoYellow">
                             Success Stories
                         </span>{" "}
-                        With Medcity Overseas
+                        With Medcity Study Abroad
                     </h2>
 
                     <p
@@ -349,7 +349,7 @@ export default function TestimonialsSuccessSection() {
                             <strong className="font-extrabold text-darkPrimary">
                                 study abroad guidance
                             </strong>{" "}
-                            from Medcity Overseas.
+                            from Medcity Study Abroad.
                         </p>
 
                         <p

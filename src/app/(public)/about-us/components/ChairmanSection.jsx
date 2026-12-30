@@ -65,12 +65,8 @@ const ChairmanVisual = () => {
       </div>
 
       <div className="absolute right-4 top-5 z-30 hidden items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1.5 text-[10px] font-bold text-white/90 shadow-[0_10px_25px_rgba(0,0,0,0.14)] backdrop-blur-xl sm:flex">
-        <Sparkles
-          aria-hidden="true"
-          className="h-3.5 w-3.5 text-logoYellow"
-        />
 
-        Leadership at Medcity Overseas
+        Leadership at Medcity Study Abroad
       </div>
 
       <div className="relative z-20 flex h-full w-full items-center justify-center">
@@ -150,7 +146,7 @@ const ChairmanMessage = () => {
       </div>
 
       <blockquote className="relative mt-5 max-w-3xl border-l-2 border-logoYellow/70 pl-4 text-sm leading-6 text-white/85 sm:leading-7">
-        At Medcity Overseas, our focus is to help students make informed
+        At Medcity Study Abroad, our focus is to help students make informed
         decisions about international education through quality guidance,
         personal mentorship and practical preparation for opportunities abroad.
       </blockquote>
@@ -190,7 +186,7 @@ const ChairmanMessage = () => {
 
         <Link
           href="/contact-us"
-          aria-label="Contact Medcity Overseas for study abroad counselling"
+          aria-label="Contact Medcity Study Abroad for study abroad counselling"
           className="group inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white px-4 py-2.5 text-sm font-extrabold text-darkPrimary shadow-[0_12px_25px_rgba(0,0,0,0.15)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-logoYellow focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-white/20"
         >
           Start Your Study Abroad Journey

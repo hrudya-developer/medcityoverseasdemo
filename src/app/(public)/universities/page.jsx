@@ -26,7 +26,7 @@ const PAGE_URL = `${SITE_URL}/universities`;
 const PAGE_PATH = "/universities";
 
 const PAGE_TITLE =
-  "Universities Abroad for Indian Students | Medcity Overseas";
+  "Universities Abroad for Indian Students | Medcity Study Abroad";
 
 const PAGE_DESCRIPTION =
   "Explore universities abroad for Indian students across Germany, UK, Australia, Ireland, New Zealand, USA and other leading study destinations.";
@@ -43,7 +43,7 @@ export const dynamic = "force-dynamic";
 const pageMetadata = {
   title: {
     absolute:
-      "Universities Abroad for Indian Students | Medcity Overseas",
+      "Universities Abroad for Indian Students | Medcity Study Abroad",
   },
 
   description:
@@ -57,9 +57,9 @@ const pageMetadata = {
     type: "website",
     locale: "en_IN",
     url: PAGE_URL,
-    siteName: "Medcity Overseas",
+    siteName: "Medcity Study Abroad",
     title:
-      "Universities Abroad for Indian Students | Medcity Overseas",
+      "Universities Abroad for Indian Students | Medcity Study Abroad",
     description:
       "Discover international universities, courses and study destinations for Indian students.",
     images: [
@@ -75,7 +75,7 @@ const pageMetadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Universities Abroad for Indian Students | Medcity Overseas",
+      "Universities Abroad for Indian Students | Medcity Study Abroad",
     description:
       "Explore international universities and study destinations.",
     images: [OG_IMAGE],
@@ -208,10 +208,10 @@ export default async function UniversitiesPage() {
   const courseTotal = listed.reduce((sum, row) => sum + row.courses, 0);
 
   const inShort = universityTotal > 0
-    ? `Medcity Overseas lists ${universityTotal.toLocaleString("en-IN")} universities abroad for Indian students in ${listed.length} ${listed.length === 1 ? "country" : "countries"} (${joinList(listed.map((row) => row.country))})${
+    ? `Medcity Study Abroad lists ${universityTotal.toLocaleString("en-IN")} universities abroad for Indian students in ${listed.length} ${listed.length === 1 ? "country" : "countries"} (${joinList(listed.map((row) => row.country))})${
         courseTotal > 0 ? `, with ${courseTotal.toLocaleString("en-IN")} courses between them` : ""
       }. Pick a destination to compare its universities and courses, then book a counselling session to shortlist and apply.`
-    : "Explore universities abroad for Indian students by destination, compare their courses and book a counselling session with Medcity Overseas to shortlist and apply.";
+    : "Explore universities abroad for Indian students by destination, compare their courses and book a counselling session with Medcity Study Abroad to shortlist and apply.";
 
   return (
     <div className="min-h-screen overflow-x-clip bg-[#f8fafc]">
@@ -281,7 +281,7 @@ export default async function UniversitiesPage() {
       <DestinationsTable
         className="pb-14"
         title="Universities by country"
-        intro="The universities and courses counted here are the ones currently listed on Medcity Overseas, so the numbers grow as we add more. Open a country to see its universities."
+        intro="The universities and courses counted here are the ones currently listed on Medcity Study Abroad, so the numbers grow as we add more. Open a country to see its universities."
       />
 
       <UniversitiesBenefits />
@@ -312,7 +312,7 @@ export default async function UniversitiesPage() {
         </Link>{" "}
         or{" "}
         <Link href="/contact-us" className="font-bold text-primary hover:underline">
-          contact Medcity Overseas
+          contact Medcity Study Abroad
         </Link>{" "}
         to book a counselling session.
       </p>

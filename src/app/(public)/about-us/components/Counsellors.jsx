@@ -9,7 +9,6 @@ import {
   HeartHandshake,
   Plane,
   Play,
-  Sparkles,
   Stamp,
 } from "lucide-react";
 
@@ -79,7 +78,6 @@ const Counsellors = () => {
             <header>
               <div className="flex items-center gap-3">
                 <span className="inline-flex shrink-0 items-center gap-2 rounded-full border border-primary/10 bg-primary/[0.07] px-3.5 py-2 text-[10px] font-extrabold uppercase tracking-[0.13em] text-primary sm:text-[11px]">
-                  <Sparkles aria-hidden="true" className="h-3.5 w-3.5" />
                   Your Journey, Our Expertise
                 </span>
                 <span

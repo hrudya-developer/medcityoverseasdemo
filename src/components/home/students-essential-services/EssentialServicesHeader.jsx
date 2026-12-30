@@ -1,4 +1,3 @@
-import { Sparkles } from "lucide-react";
 
 const EssentialServicesHeader = () => {
     return (
@@ -6,10 +5,6 @@ const EssentialServicesHeader = () => {
             <div
                 className="mx-auto mb-5 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.18em] text-logoYellow backdrop-blur-md"
             >
-                <Sparkles
-                    aria-hidden="true"
-                    className="h-4 w-4"
-                />
 
                 Student Essential Services
             </div>

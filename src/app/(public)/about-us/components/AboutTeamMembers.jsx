@@ -92,7 +92,7 @@ const AboutTeamMembers = () => {
           >
             Meet the Leadership Team at{" "}
             <span className="bg-gradient-to-r from-primary via-[#e23069] to-darkPrimary bg-clip-text text-transparent">
-              Medcity Overseas
+              Medcity Study Abroad
             </span>
           </h2>
 
@@ -111,7 +111,7 @@ const AboutTeamMembers = () => {
             id="leadership-team-description"
             className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base lg:text-[17px]"
           >
-            Meet the experienced leadership team guiding Medcity Overseas
+            Meet the experienced leadership team guiding Medcity Study Abroad
             with a shared commitment to international education, student
             success and personalised study abroad guidance.
           </p>
@@ -122,7 +122,7 @@ const AboutTeamMembers = () => {
         ===================================================== */}
         <div
           role="list"
-          aria-label="Medcity Overseas leadership team"
+          aria-label="Medcity Study Abroad leadership team"
           className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5 xl:gap-7"
         >
           {teamMembers.map((member, index) => (

@@ -8,7 +8,6 @@ import {
   Globe2,
   GraduationCap,
   MapPin,
-  Sparkles,
 } from "lucide-react";
 
 export default function CountryUniversitiesHero({
@@ -263,9 +262,6 @@ export default function CountryUniversitiesHero({
               backdrop-blur-md
             "
           >
-            <span className="grid size-6 place-items-center rounded-full bg-logoYellow text-darkPrimary">
-              <Sparkles size={12} />
-            </span>
 
             <span className="text-[11px] font-black uppercase tracking-[0.17em] text-logoYellow">
               International Universities

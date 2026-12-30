@@ -543,7 +543,7 @@ const FAQ = ({
 
           <Link
             href="/contact-us"
-            aria-label="Contact Medcity Overseas study abroad counsellors"
+            aria-label="Contact Medcity Study Abroad counsellors"
             className="
               group
               inline-flex

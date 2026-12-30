@@ -52,13 +52,13 @@ const PAGE_URL =
     `${SITE_URL}${PAGE_PATH}`;
 
 const SITE_NAME =
-    "Medcity Overseas";
+    "Medcity Study Abroad";
 
 const PAGE_TITLE =
-    "Study in Germany from Kerala: Ausbildung | Medcity Overseas";
+    "Study in Germany from Kerala: Ausbildung | Medcity Study Abroad";
 
 const PAGE_DESCRIPTION =
-    "Study in Germany from Kerala with Medcity Overseas: university courses, Ausbildung, nursing pathways, eligibility, admissions and student visa guidance.";
+    "Study in Germany from Kerala with Medcity Study Abroad: university courses, Ausbildung, nursing pathways, eligibility, admissions and student visa guidance.";
 
 const OG_IMAGE =
     `${SITE_URL}/og-images/study-in-germany.webp`;
@@ -89,7 +89,7 @@ const pageMetadata = {
         "Germany university admissions",
         "Germany student visa",
         "Germany courses for Indian students",
-        "Medcity Overseas Germany",
+        "Medcity Study Abroad Germany",
     ],
 
     alternates: {
@@ -122,7 +122,7 @@ const pageMetadata = {
                 height: 630,
 
                 alt:
-                    "Study in Germany from Kerala with Medcity Overseas",
+                    "Study in Germany from Kerala with Medcity Study Abroad",
             },
         ],
     },
@@ -420,7 +420,7 @@ export default async function GermanProgramsPage() {
             "Study and Career Programs in Germany",
 
         description:
-            "Germany study, Ausbildung and career pathways available through Medcity Overseas.",
+            "Germany study, Ausbildung and career pathways available through Medcity Study Abroad.",
 
         numberOfItems:
             validPrograms.length,
@@ -542,7 +542,7 @@ export default async function GermanProgramsPage() {
                 <div className="space-y-0 bg-white py-12">
                     <QuickAnswer updated={dateModified}>
                         {`Germany offers university degrees, paid vocational training (Ausbildung) and voluntary services for students from India${
-                            programLinks.length ? `. Medcity Overseas guides students through ${joinList(programLinks.slice(0, 5).map((program) => program.name))}` : ""
+                            programLinks.length ? `. Medcity Study Abroad guides students through ${joinList(programLinks.slice(0, 5).map((program) => program.name))}` : ""
                         }${
                             facts?.universities > 0
                                 ? `, and lists ${facts.universities} ${facts.universities === 1 ? "university" : "universities"} in Germany${facts.courses > 0 ? ` with ${facts.courses.toLocaleString("en-IN")} courses` : ""}`

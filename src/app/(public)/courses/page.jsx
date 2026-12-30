@@ -34,7 +34,7 @@ const OG_IMAGE =
   `${SITE_URL}/images/courses/course-search-og.webp`;
 
 const PAGE_TITLE =
-  "Study Abroad Courses for Indian Students | Medcity Overseas";
+  "Study Abroad Courses for Indian Students | Medcity Study Abroad";
 
 const PAGE_DESCRIPTION =
   "Search study abroad courses for Indian students by country, university, level and intake, compare durations and entry details, and talk to a counsellor.";
@@ -83,7 +83,7 @@ const pageMetadata = {
       PAGE_URL,
 
     siteName:
-      "Medcity Overseas",
+      "Medcity Study Abroad",
 
     title:
       PAGE_TITLE,
@@ -103,7 +103,7 @@ const pageMetadata = {
           630,
 
         alt:
-          "Explore study abroad courses and universities with Medcity Overseas",
+          "Explore study abroad courses and universities with Medcity Study Abroad",
       },
     ],
   },
@@ -277,10 +277,10 @@ export default async function CoursesPage() {
 
       <QuickAnswer updated={TEMPLATE_UPDATED} className="pt-4 sm:pt-6 mt-8 mb-10">
         {Number.isFinite(total) && total > 0
-          ? `Search ${total.toLocaleString("en-IN")} study abroad courses listed on Medcity Overseas${
+          ? `Search ${total.toLocaleString("en-IN")} study abroad courses listed on Medcity Study Abroad${
               countries > 0 ? ` in ${countries} ${countries === 1 ? "country" : "countries"}` : ""
             }, by country, university, course, intake and study level. Open a course for its duration, intakes, fees and entry requirements where recorded, then book a counselling session to shortlist and apply.`
-          : "Search study abroad courses for Indian students by country, university, course, intake and study level, then book a counselling session with Medcity Overseas to shortlist and apply."}
+          : "Search study abroad courses for Indian students by country, university, course, intake and study level, then book a counselling session with Medcity Study Abroad to shortlist and apply."}
       </QuickAnswer>
 
       <Suspense

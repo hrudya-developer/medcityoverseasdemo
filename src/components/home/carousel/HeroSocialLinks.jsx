@@ -8,7 +8,6 @@ import {
     FaYoutube,
 } from "react-icons/fa";
 
-import { Sparkles } from "lucide-react";
 
 const socialLinks = [
     {
@@ -72,9 +71,6 @@ const HeroSocialLinks = ({ visible = true }) => {
 
                 {/* FOLLOW US LABEL */}
                 {/* <div className="mb-2 flex flex-col items-center gap-2">
-                    <span className="flex size-7 items-center justify-center rounded-full border border-white/20 bg-white/10 text-logoYellow shadow-lg backdrop-blur-md">
-                        <Sparkles size={13} />
-                    </span>
 
                     <span className="text-[9px] font-extrabold uppercase tracking-[0.25em] text-logoYellow [writing-mode:vertical-rl] rotate-180">
                         Follow Us

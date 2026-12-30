@@ -4,7 +4,7 @@
  * HTML library.
  */
 
-// The site adds " | Medcity Overseas" (18 characters) after every title,
+// The site adds " | Medcity Study Abroad" (18 characters) after every title,
 // and Google shows about 65 characters in total.
 export const META_TITLE_RANGE = [30, 47];
 export const META_DESCRIPTION_RANGE = [120, 160];

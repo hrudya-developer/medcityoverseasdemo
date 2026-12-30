@@ -70,8 +70,8 @@ export default async function LatestCoursesTable({
                     {Number.isFinite(total) && total > 0 && (
                         <>
                             {courses.length < total
-                                ? `The ${courses.length} newest of the ${total.toLocaleString("en-IN")} courses listed on Medcity Overseas. Use the course finder above to search them all.`
-                                : `All ${total.toLocaleString("en-IN")} courses currently listed on Medcity Overseas, newest first.`}{" "}
+                                ? `The ${courses.length} newest of the ${total.toLocaleString("en-IN")} courses listed on Medcity Study Abroad. Use the course finder above to search them all.`
+                                : `All ${total.toLocaleString("en-IN")} courses currently listed on Medcity Study Abroad, newest first.`}{" "}
                         </>
                     )}
                     Open a course for its fees and entry requirements where we have recorded them.

@@ -23,10 +23,10 @@ const ABOUT_URL = `${SITE_URL}/about-us`;
 const ABOUT_OG_IMAGE = `${SITE_URL}/og-images/about-us.webp`;
 
 const PAGE_TITLE =
-  "About Medcity Overseas | Study Abroad Consultants in Kerala";
+  "About Medcity Study Abroad | Study Abroad Consultants in Kerala";
 
 const PAGE_DESCRIPTION =
-  "Medcity Overseas is a study abroad consultancy in Kerala guiding students on universities, courses, scholarships, student visas and pre-departure plans.";
+  "Medcity Study Abroad is a study abroad consultancy in Kerala guiding students on universities, courses, scholarships, student visas and pre-departure plans.";
 
 // Update when this page's text is reviewed.
 const TEMPLATE_UPDATED = "2026-10-24";
@@ -34,7 +34,7 @@ const TEMPLATE_UPDATED = "2026-10-24";
 const pageMetadata = {
   title: {
     absolute:
-      "About Medcity Overseas | Study Abroad Consultants in Kerala",
+      "About Medcity Study Abroad | Study Abroad Consultants in Kerala",
   },
 
   description: PAGE_DESCRIPTION,
@@ -47,18 +47,18 @@ const pageMetadata = {
     type: "website",
     locale: "en_IN",
     url: "/about-us",
-    siteName: "Medcity Overseas",
+    siteName: "Medcity Study Abroad",
     title:
-      "About Medcity Overseas | Study Abroad Consultants in Kerala",
+      "About Medcity Study Abroad | Study Abroad Consultants in Kerala",
     description:
-      "Discover Medcity Overseas, our journey, leadership, values and commitment to helping students pursue international education opportunities with personalised study abroad guidance.",
+      "Discover Medcity Study Abroad, our journey, leadership, values and commitment to helping students pursue international education opportunities with personalised study abroad guidance.",
     images: [
       {
         url: ABOUT_OG_IMAGE,
         width: 1200,
         height: 630,
         alt:
-          "Medcity Overseas study abroad consultants in Kerala",
+          "Medcity Study Abroad consultants in Kerala",
       },
     ],
   },
@@ -66,9 +66,9 @@ const pageMetadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "About Medcity Overseas | Study Abroad Consultants in Kerala",
+      "About Medcity Study Abroad | Study Abroad Consultants in Kerala",
     description:
-      "Learn about Medcity Overseas, our leadership, values and student-focused approach to international education and study abroad guidance.",
+      "Learn about Medcity Study Abroad, our leadership, values and student-focused approach to international education and study abroad guidance.",
     images: [ABOUT_OG_IMAGE],
   },
 
@@ -106,7 +106,7 @@ export default async function AboutUsPage() {
         mainEntity={{ "@id": ORG_ID }}
         breadcrumbs={[
           { name: "Home", path: "/" },
-          { name: "About Medcity Overseas", path: "/about-us" },
+          { name: "About Medcity Study Abroad", path: "/about-us" },
         ]}
       />
 
@@ -121,7 +121,7 @@ export default async function AboutUsPage() {
         <AboutStats />
 
         <QuickAnswer updated={TEMPLATE_UPDATED} className="pt-12">
-          {`Medcity Overseas (Medcity International Overseas Corporation) is a study abroad consultancy in Kerala. Its counsellors help students choose a country, course and university, apply, prepare for student visas and get ready to leave, from ${centers.length} Medcity branches in ${branchCities.length} towns across Kerala and Mangalore.`}
+          {`Medcity Study Abroad (Medcity International Overseas Corporation) is a study abroad consultancy in Kerala. Its counsellors help students choose a country, course and university, apply, prepare for student visas and get ready to leave, from ${centers.length} Medcity branches in ${branchCities.length} towns across Kerala and Mangalore.`}
         </QuickAnswer>
 
         <StorySection />
@@ -129,8 +129,8 @@ export default async function AboutUsPage() {
         <QuestionAnswer
           className="py-5"
           eyebrow="What we do"
-          question="What does Medcity Overseas do for students?"
-          answer="Medcity Overseas guides students from the first counselling session to departure. Counsellors help you compare countries, courses and universities, prepare and submit applications, find scholarships and apply for a student visa. German classes are available at Medcity International Academy. Visa decisions are made by each country's embassy or immigration authority, not by Medcity."
+          question="What does Medcity Study Abroad do for students?"
+          answer="Medcity Study Abroad guides students from the first counselling session to departure. Counsellors help you compare countries, courses and universities, prepare and submit applications, find scholarships and apply for a student visa. German classes are available at Medcity International Academy. Visa decisions are made by each country's embassy or immigration authority, not by Medcity."
           points={[
             <><Link href="/destinations" className="font-bold text-slate-900 hover:text-primary hover:underline">Choosing a country</Link>: compare study destinations.</>,
             <><Link href="/courses" className="font-bold text-slate-900 hover:text-primary hover:underline">Courses and universities</Link>: shortlist options that fit your profile.</>,
@@ -170,7 +170,7 @@ export default async function AboutUsPage() {
           </Link>{" "}
           or{" "}
           <Link href="/contact-us" className="font-bold text-primary hover:underline">
-            contact Medcity Overseas
+            contact Medcity Study Abroad
           </Link>
           .
         </p>

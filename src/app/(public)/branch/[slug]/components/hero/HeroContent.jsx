@@ -4,7 +4,6 @@ import {
   ArrowRight,
   Building2,
   MapPin,
-  Sparkles,
 } from "lucide-react";
 
 import TrustPoint from "./TrustPoint";
@@ -43,23 +42,6 @@ export default function HeroContent({
           backdrop-blur-xl
         "
       >
-        <span
-          className="
-            flex
-            h-7
-            w-7
-            items-center
-            justify-center
-            rounded-full
-            bg-primary/10
-            text-primary
-          "
-        >
-          <Sparkles
-            className="h-3.5 w-3.5"
-            aria-hidden="true"
-          />
-        </span>
 
         <span
           className="
@@ -71,7 +53,7 @@ export default function HeroContent({
             sm:text-[11px]
           "
         >
-          Medcity Overseas
+          Medcity Study Abroad
         </span>
       </div>
 

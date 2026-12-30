@@ -8,7 +8,6 @@ import {
     Clock,
     GraduationCap,
     Landmark,
-    Sparkles,
     Wallet,
 } from "lucide-react";
 
@@ -329,13 +328,6 @@ export default function UniversityCourseCard({
                             xl:px-3
                         "
                     >
-                        <Sparkles
-                            className="
-                                size-3
-                                shrink-0
-                            "
-                            aria-hidden="true"
-                        />
 
                         <span className="truncate">
                             Featured

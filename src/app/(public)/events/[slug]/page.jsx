@@ -22,7 +22,7 @@ import { absoluteUrl, SITE_NAME, SITE_URL } from "@/lib/seoSchema";
 // Read on every request, so closing registration in the admin applies at once.
 export const dynamic = "force-dynamic";
 
-const BRAND_SUFFIX = /\s*\|\s*Medcity Overseas\s*$/i;
+const BRAND_SUFFIX = /\s*\|\s*Medcity Study Abroad\s*$/i;
 
 async function pageGenerateMetadata({ params }) {
     const { slug } = await params;
@@ -30,12 +30,12 @@ async function pageGenerateMetadata({ params }) {
 
     if (!event) {
         return {
-            title: { absolute: "Event not found | Medcity Overseas" },
+            title: { absolute: "Event not found | Medcity Study Abroad" },
             robots: { index: false, follow: true },
         };
     }
 
-    const title = `${event.title.replace(BRAND_SUFFIX, "")} | Medcity Overseas`;
+    const title = `${event.title.replace(BRAND_SUFFIX, "")} | Medcity Study Abroad`;
     const description = event.summary || event.subtitle || `${event.title} on ${eventDateTimeLabel(event.startsAtIso)}.`;
     const image = event.poster
         ? [{ url: absoluteUrl(event.poster), width: 1080, height: 1440, alt: event.posterAlt }]

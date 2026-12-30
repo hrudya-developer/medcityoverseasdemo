@@ -2,7 +2,7 @@ const SITE_URL =
   "https://medcityoverseas.com";
 
 const SITE_NAME =
-  "Medcity Overseas";
+  "Medcity Study Abroad";
 
 const DEFAULT_OG_IMAGE =
   `${SITE_URL}/og-images/medcity-overseas.webp`;
@@ -143,7 +143,7 @@ export function getBranchSeoDescription(
   }
 
   return cleanText(
-    `Visit Medcity Overseas ${location} for expert study abroad counselling, university and course selection, overseas applications, student visa guidance and pre-departure support.`
+    `Visit Medcity Study Abroad ${location} for expert study abroad counselling, university and course selection, overseas applications, student visa guidance and pre-departure support.`
   );
 }
 
@@ -161,7 +161,7 @@ export function getBranchImageAlt(
 
   return cleanText(
     center?.imageAlt ||
-      `${center?.name || "Medcity Overseas"} study abroad consultants in ${location}`
+      `${center?.name || "Medcity Study Abroad"} study abroad consultants in ${location}`
   );
 }
 
@@ -193,7 +193,7 @@ export function getBranchKeywords(
     `study abroad agency ${location}`,
     `student visa consultants ${location}`,
     `overseas education ${location}`,
-    `Medcity Overseas ${location}`,
+    `Medcity Study Abroad ${location}`,
 
     district &&
       district !== location
@@ -217,11 +217,11 @@ export function buildBranchMetadata(
     return {
       title: {
         absolute:
-          "Branch Not Found | Medcity Overseas",
+          "Branch Not Found | Medcity Study Abroad",
       },
 
       description:
-        "The requested Medcity Overseas branch could not be found.",
+        "The requested Medcity Study Abroad branch could not be found.",
 
       robots: {
         index: false,

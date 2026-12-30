@@ -66,8 +66,8 @@ export default function VisaAchieverCard({
                         src={image}
                         alt={
                             country
-                                ? `${name || "Medcity Overseas student"} - student visa approved for ${country}`
-                                : `${name || "Student"} - Medcity Overseas visa achiever`
+                                ? `${name || "Medcity Study Abroad student"} - student visa approved for ${country}`
+                                : `${name || "Student"} - Medcity Study Abroad visa achiever`
                         }
                         fill
                         sizes="

@@ -2,7 +2,6 @@ import {
   ArrowUpRight,
   Globe2,
   GraduationCap,
-  Sparkles,
 } from "lucide-react";
 
 export default function UniversitiesSeoContent() {
@@ -281,22 +280,6 @@ export default function UniversitiesSeoContent() {
                               shadow-sm
                           "
                       >
-                          <span
-                              className="
-                                  grid
-                                  size-10
-                                  shrink-0
-                                  place-items-center
-                                  rounded-xl
-                                  bg-secondary/10
-                                  text-secondary
-                              "
-                          >
-                              <Sparkles
-                                  size={18}
-                                  aria-hidden="true"
-                              />
-                          </span>
 
                           <div>
                               <p
@@ -534,7 +517,7 @@ export default function UniversitiesSeoContent() {
                                       text-slate-600
                                   "
                               >
-                                  Medcity Overseas helps
+                                  Medcity Study Abroad helps
                                   students explore
                                   international
                                   universities, compare

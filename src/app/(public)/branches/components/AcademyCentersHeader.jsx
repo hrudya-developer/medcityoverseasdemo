@@ -5,7 +5,6 @@ import {
   ArrowRight,
   CheckCircle2,
   MapPin,
-  Sparkles,
 } from "lucide-react";
 
 const highlights = [
@@ -59,22 +58,6 @@ export default function AcademyCentersHeader({
                 backdrop-blur-xl
               "
             >
-              <span
-                className="
-                  flex h-8 w-8
-                  items-center justify-center
-                  rounded-full
-                  bg-gradient-to-br
-                  from-primary to-darkPrimary
-                  text-white
-                  shadow-[0_7px_18px_rgba(192,31,83,0.22)]
-                "
-              >
-                <Sparkles
-                  className="h-3.5 w-3.5"
-                  aria-hidden="true"
-                />
-              </span>
 
               <span
                 className="
@@ -85,7 +68,7 @@ export default function AcademyCentersHeader({
                   sm:text-[11px]
                 "
               >
-                Medcity Overseas Branch Network
+                Medcity Study Abroad Branch Network
               </span>
             </div>
 
@@ -151,7 +134,7 @@ export default function AcademyCentersHeader({
                 lg:text-[17px]
               "
             >
-              Find a Medcity Overseas branch near you:
+              Find a Medcity Study Abroad branch near you:
               our consultants across Kerala and Mangalore
               offer expert{" "}
               <strong className="font-semibold text-slate-800">
@@ -516,7 +499,7 @@ export default function AcademyCentersHeader({
               >
                 <Image
                   src="/assets/kerala-map.webp"
-                  alt="Medcity Overseas study abroad branch locations across Kerala"
+                  alt="Medcity Study Abroad branch locations across Kerala"
                   width={408}
                   height={612}
                   priority

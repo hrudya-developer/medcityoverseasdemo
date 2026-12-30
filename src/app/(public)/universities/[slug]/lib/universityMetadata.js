@@ -115,8 +115,8 @@ import {
   
     const fallback =
       countryName
-        ? `Explore ${universityName} in ${countryName}. Discover available courses, admission requirements, intakes and study abroad guidance for Indian students with Medcity Overseas.`
-        : `Explore ${universityName}. Discover available courses, admission requirements, intakes and study abroad guidance for Indian students with Medcity Overseas.`;
+        ? `Explore ${universityName} in ${countryName}. Discover available courses, admission requirements, intakes and study abroad guidance for Indian students with Medcity Study Abroad.`
+        : `Explore ${universityName}. Discover available courses, admission requirements, intakes and study abroad guidance for Indian students with Medcity Study Abroad.`;
   
     return truncateText(
       fallback,
@@ -145,7 +145,7 @@ import {
       return {
         title: {
           absolute:
-            "University Not Found | Medcity Overseas",
+            "University Not Found | Medcity Study Abroad",
         },
   
         description:
@@ -173,11 +173,11 @@ import {
       return {
         title: {
           absolute:
-            "University Not Found | Medcity Overseas",
+            "University Not Found | Medcity Study Abroad",
         },
   
         description:
-          "The requested university could not be found. Explore universities and study abroad opportunities with Medcity Overseas.",
+          "The requested university could not be found. Explore universities and study abroad opportunities with Medcity Study Abroad.",
   
         robots: {
           index: false,
@@ -221,7 +221,7 @@ import {
       return {
         title: {
           absolute:
-            "Universities Abroad | Medcity Overseas",
+            "Universities Abroad | Medcity Study Abroad",
         },
   
         description:
@@ -270,15 +270,15 @@ import {
      * Keep title concise.
      *
      * Example:
-     * University of Greenwich in UK | Medcity Overseas
+     * University of Greenwich in UK | Medcity Study Abroad
      *
      * Avoid adding "Ranking" unless actual ranking
      * information exists on the page.
      */
     const title =
       countryName
-        ? `${universityName} in ${countryName} | Medcity Overseas`
-        : `${universityName} | Medcity Overseas`;
+        ? `${universityName} in ${countryName} | Medcity Study Abroad`
+        : `${universityName} | Medcity Study Abroad`;
   
     /* =======================================================
        DESCRIPTION
@@ -365,7 +365,7 @@ import {
           canonicalUrl,
   
         siteName:
-          "Medcity Overseas",
+          "Medcity Study Abroad",
   
         title:
           socialTitle,

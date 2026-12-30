@@ -99,7 +99,7 @@ export async function generateMetadata() {
         path: PATH,
         title: TITLE,
         description: DESCRIPTION,
-        imageAlt: "Study abroad after 12th from Kerala with Medcity Overseas",
+        imageAlt: "Study abroad after 12th from Kerala with Medcity Study Abroad",
     });
 }
 
@@ -136,7 +136,7 @@ export default async function AfterTwelfthPage() {
                 path={PATH}
                 type="Article"
                 headline={TITLE}
-                name={`${TITLE} | Medcity Overseas`}
+                name={`${TITLE} | Medcity Study Abroad`}
                 description={DESCRIPTION}
                 dateModified={UPDATED}
                 image="/og-images/default.webp"

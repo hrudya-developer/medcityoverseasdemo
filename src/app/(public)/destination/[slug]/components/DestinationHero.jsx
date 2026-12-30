@@ -5,7 +5,6 @@ import Link from "next/link";
 
 import {
     ArrowRight,
-    Sparkles,
     University,
 } from "lucide-react";
 
@@ -115,12 +114,7 @@ export default function DestinationHero({
                                     className="object-cover"
                                 />
                             </span>
-                        ) : (
-                            <Sparkles
-                                size={15}
-                                aria-hidden="true"
-                            />
-                        )}
+                        ) : null}
 
                         Study Destination
                     </div>
@@ -151,7 +145,7 @@ export default function DestinationHero({
                         <strong className="font-bold text-slate-900">
                             {countryName}
                         </strong>
-                        : Medcity Overseas guides students from
+                        : Medcity Study Abroad guides students from
                         Kerala to quality education and global
                         career opportunities there.
                     </p>

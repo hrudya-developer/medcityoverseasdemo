@@ -108,8 +108,8 @@ export function countryFaqs(countryName, facts) {
 
     if (facts.universities > 0) {
         faqs.push({
-            question: `How many universities in ${countryName} can I apply to through Medcity Overseas?`,
-            answer: `Medcity Overseas currently lists ${facts.universities} universities in ${countryName}${
+            question: `How many universities in ${countryName} can I apply to through Medcity Study Abroad?`,
+            answer: `Medcity Study Abroad currently lists ${facts.universities} universities in ${countryName}${
                 facts.courses > 0 ? `, with ${facts.courses.toLocaleString("en-IN")} courses between them` : ""
             }. Each university page shows its courses, and our counsellors can shortlist the ones that match your marks, budget and career plans.`,
         });
@@ -135,7 +135,7 @@ export function countryFaqs(countryName, facts) {
 
     faqs.push({
         question: `How do I apply to a university in ${countryName} from Kerala?`,
-        answer: `Book a counselling session with Medcity Overseas. We check your eligibility, shortlist universities and courses, prepare and submit your applications, and guide you through the offer letter, funding and student visa. Call or WhatsApp +91 90729 82555, or visit any of our 18 branches.`,
+        answer: `Book a counselling session with Medcity Study Abroad. We check your eligibility, shortlist universities and courses, prepare and submit your applications, and guide you through the offer letter, funding and student visa. Call or WhatsApp +91 90729 82555, or visit any of our 18 branches.`,
     });
 
     return faqs;

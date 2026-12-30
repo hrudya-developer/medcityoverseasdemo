@@ -4,7 +4,6 @@ import {
   ArrowUpRight,
   Building2,
   MapPin,
-  Sparkles,
 } from "lucide-react";
 
 import { createSlug } from "@/lib/slug";
@@ -241,24 +240,6 @@ export default function DestinationCard({
         >
           <MapPin size={25} strokeWidth={2.2} />
 
-          <span
-            className="
-              absolute
-              -right-1
-              -top-1
-              grid
-              size-6
-              place-items-center
-              rounded-full
-              border-2
-              border-white
-              bg-logoYellow
-              text-darkPrimary
-              shadow-sm
-            "
-          >
-            <Sparkles size={11} />
-          </span>
         </div>
 
         <div

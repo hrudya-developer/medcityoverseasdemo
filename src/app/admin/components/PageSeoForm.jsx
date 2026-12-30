@@ -168,7 +168,7 @@ export default function PageSeoForm({ path, initial, audit: initialAudit, update
     }
 
     const summaryWords = countWords(form.summary);
-    const previewTitle = form.meta_title || audit?.title?.replace(/\s*\|\s*Medcity Overseas$/, "") || "Page title";
+    const previewTitle = form.meta_title || audit?.title?.replace(/\s*\|\s*Medcity Study Abroad$/, "") || "Page title";
 
     return (
         <div className="mt-6 space-y-6">
@@ -190,7 +190,7 @@ export default function PageSeoForm({ path, initial, audit: initialAudit, update
                                 Meta title <Counter value={form.meta_title.trim().length} range={META_TITLE_RANGE} />
                             </span>
                             <input value={form.meta_title} maxLength={255} onChange={(event) => update("meta_title", event.target.value)} className={inputClass} />
-                            <span className="text-xs font-normal text-slate-400">&quot;| Medcity Overseas&quot; is added after it, so keep this to 47 characters or fewer.</span>
+                            <span className="text-xs font-normal text-slate-400">&quot;| Medcity Study Abroad&quot; is added after it, so keep this to 47 characters or fewer.</span>
                         </label>
 
                         <label className="block text-sm font-semibold">
@@ -203,7 +203,7 @@ export default function PageSeoForm({ path, initial, audit: initialAudit, update
                         <div className="rounded-lg border border-slate-200 bg-slate-50 p-3">
                             <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-400">Google preview</p>
                             <p className="mt-1 truncate text-xs text-slate-600">medcityoverseas.com{path === "/" ? "" : path.replaceAll("/", " › ")}</p>
-                            <p className="mt-0.5 line-clamp-2 text-[17px] leading-snug text-[#1a0dab]">{previewTitle} | Medcity Overseas</p>
+                            <p className="mt-0.5 line-clamp-2 text-[17px] leading-snug text-[#1a0dab]">{previewTitle} | Medcity Study Abroad</p>
                             <p className="mt-0.5 line-clamp-3 text-xs text-slate-600">{form.meta_description || "Uses the page's own description until you write one here."}</p>
                         </div>
                     </div>

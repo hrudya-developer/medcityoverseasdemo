@@ -25,7 +25,7 @@ async function pageGenerateMetadata({ params }) {
 
   if (!found?.post) {
     return {
-      title: { absolute: "Blog not found | Medcity Overseas" },
+      title: { absolute: "Blog not found | Medcity Study Abroad" },
       robots: { index: false, follow: true },
     };
   }
@@ -39,7 +39,7 @@ async function pageGenerateMetadata({ params }) {
     // Always branded and never cut. The SEO meta title (at most 47
     // characters) fits with the brand; a long post title without one
     // shows a length warning in the SEO manager as a nudge to add it.
-    title: { absolute: `${title.replace(/\s*\|\s*Medcity Overseas\s*$/i, "")} | Medcity Overseas` },
+    title: { absolute: `${title.replace(/\s*\|\s*Medcity Study Abroad\s*$/i, "")} | Medcity Study Abroad` },
     description: post.metaDescription,
     ...(post.focusKeyword ? { keywords: [post.focusKeyword] } : {}),
     alternates: { canonical: `/blog-details/${post.slug}` },
@@ -48,7 +48,7 @@ async function pageGenerateMetadata({ params }) {
       type: "article",
       locale: "en_IN",
       url,
-      siteName: "Medcity Overseas",
+      siteName: "Medcity Study Abroad",
       title,
       description: post.metaDescription,
       publishedTime: post.published,

@@ -5,7 +5,6 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import {
     ArrowUpRight,
-    Sparkles,
 } from "lucide-react";
 
 import HeroVideo from "./HeroVideo";
@@ -318,17 +317,6 @@ export default function Carousel() {
                                         backdrop-blur-lg
                                     "
                                 >
-                                    <span
-                                        className="
-                                            flex size-7 shrink-0
-                                            items-center justify-center
-                                            rounded-full
-                                            bg-[#c01f53]/30
-                                            text-[#f0ea2c]
-                                        "
-                                    >
-                                        <Sparkles size={15} />
-                                    </span>
 
                                     <span
                                         className="

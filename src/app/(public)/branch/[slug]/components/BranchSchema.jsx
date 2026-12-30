@@ -90,7 +90,7 @@ export default function BranchSchema({
                 "EducationalOrganization",
 
             name:
-                "Medcity Overseas",
+                "Medcity Study Abroad",
 
             url:
                 SITE_URL,

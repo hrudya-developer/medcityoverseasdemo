@@ -37,10 +37,10 @@ const OG_IMAGE_URL =
 ========================================================= */
 
 const PAGE_TITLE =
-  "Study Abroad Consultants in Kerala & Mangalore | Medcity Overseas";
+  "Study Abroad Consultants in Kerala & Mangalore | Medcity Study Abroad";
 
 const PAGE_DESCRIPTION =
-  "Find Medcity Overseas study abroad consultants across Kerala and Mangalore: branch addresses, phone numbers and counselling at a branch near you.";
+  "Find Medcity Study Abroad consultants across Kerala and Mangalore: branch addresses, phone numbers and counselling at a branch near you.";
 
 const pageMetadata = {
   title: {
@@ -68,8 +68,8 @@ const pageMetadata = {
     "international education consultants Kerala",
     "study abroad consultants in Mangalore",
     "overseas education consultants Mangalore",
-    "Medcity Overseas branches",
-    "Medcity Overseas Kerala",
+    "Medcity Study Abroad branches",
+    "Medcity Study Abroad Kerala",
   ],
 
   alternates: {
@@ -86,7 +86,7 @@ const pageMetadata = {
       PAGE_URL,
 
     siteName:
-      "Medcity Overseas",
+      "Medcity Study Abroad",
 
     title:
       PAGE_TITLE,
@@ -104,7 +104,7 @@ const pageMetadata = {
         height: 630,
 
         alt:
-          "Medcity Overseas study abroad consultants and branches across Kerala and Mangalore",
+          "Medcity Study Abroad consultants and branches across Kerala and Mangalore",
       },
     ],
   },
@@ -205,7 +205,7 @@ function getBranchName(
     cleanText(
       center?.branch
     ) ||
-    `Medcity Overseas Branch ${
+    `Medcity Study Abroad Branch ${
       index + 1
     }`
   );
@@ -471,7 +471,7 @@ function getBranchDescription(
     cleanText(
       center?.seoDescription
     ) ||
-    `Visit Medcity Overseas ${location} for expert study abroad counselling, university admissions, course selection, overseas applications and student visa guidance.`
+    `Visit Medcity Study Abroad ${location} for expert study abroad counselling, university admissions, course selection, overseas applications and student visa guidance.`
   );
 }
 
@@ -770,7 +770,7 @@ const branchesStructuredData =
           630,
 
         caption:
-          "Medcity Overseas study abroad branches across Kerala and Mangalore",
+          "Medcity Study Abroad branches across Kerala and Mangalore",
       },
 
       {
@@ -819,10 +819,10 @@ const branchesStructuredData =
           `${PAGE_URL}#branches-list`,
 
         name:
-          "Medcity Overseas Study Abroad Branches",
+          "Medcity Study Abroad Branches",
 
         description:
-          "Directory of Medcity Overseas study abroad counselling and overseas education branches across Kerala and Mangalore.",
+          "Directory of Medcity Study Abroad counselling and overseas education branches across Kerala and Mangalore.",
 
         numberOfItems:
           branchItems.length,
@@ -946,7 +946,7 @@ export default async function BranchesPage() {
         }
         intro={
           <QuickAnswer updated={TEMPLATE_UPDATED} className="pb-10 pt-2">
-            {`Medcity Overseas has ${centers.length} study abroad branches: ${kerala.length} across Kerala, in ${joinList(keralaTowns)}${
+            {`Medcity Study Abroad has ${centers.length} study abroad branches: ${kerala.length} across Kerala, in ${joinList(keralaTowns)}${
               otherTowns.length ? `, and ${otherTowns.length === 1 ? "one" : otherTowns.length} in ${joinList(otherTowns)}` : ""
             }. Book a study abroad counselling session at the branch nearest to you; each branch page lists its own address and phone numbers.`}
           </QuickAnswer>
@@ -1024,7 +1024,7 @@ export default async function BranchesPage() {
               </Link>
               , read{" "}
               <Link href="/about-us" className="font-bold text-primary hover:underline">
-                about Medcity Overseas
+                about Medcity Study Abroad
               </Link>{" "}
               or{" "}
               <Link href="/contact-us" className="font-bold text-primary hover:underline">

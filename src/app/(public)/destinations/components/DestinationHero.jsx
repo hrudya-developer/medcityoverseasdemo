@@ -4,7 +4,6 @@ import {
     GraduationCap,
     MapPin,
     Plane,
-    Sparkles,
   } from "lucide-react";
   
   export default function DestinationHero() {
@@ -354,10 +353,6 @@ import {
               text-slate-500
             "
           >
-            <Sparkles
-              aria-hidden="true"
-              className="h-4 w-4 text-secondary"
-            />
   
             Discover your ideal destination and begin your overseas
             education journey.

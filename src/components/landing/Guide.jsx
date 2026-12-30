@@ -183,7 +183,7 @@ export function RelatedLinks({ title = "Related guides", links, className = "" }
 
 /*
  * The language training note. Classes are given by Medcity
- * International Academy (medcityacademy.com), not Medcity Overseas.
+ * International Academy (medcityacademy.com), not Medcity Study Abroad.
  * subjects: "German", "IELTS and OET", ...
  */
 export function AcademyNote({ lead, subjects = "German" }) {
@@ -199,7 +199,7 @@ export function AcademyNote({ lead, subjects = "German" }) {
     );
 }
 
-export function ContactBand({ title = "Talk to a Medcity Overseas counsellor", text }) {
+export function ContactBand({ title = "Talk to a Medcity Study Abroad counsellor", text }) {
     return (
         <section className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
             <div className="rounded-3xl bg-secondary p-6 text-white sm:p-8">

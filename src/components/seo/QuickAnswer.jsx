@@ -180,7 +180,7 @@ export default async function QuickAnswer({
             >
               <span className="text-[#10234b]">About</span>
               <span className="text-primary">
-                Medcity Overseas
+                Medcity Study Abroad
               </span>
             </h2>
 
@@ -406,7 +406,7 @@ export default async function QuickAnswer({
                   <p>
                     Last updated: {" "}
                     <time dateTime={isoDate(updated)}>{updatedText}</time>
-                    {" "}by Medcity Overseas
+                    {" "}by Medcity Study Abroad
                   </p>
                 </div>
               )}

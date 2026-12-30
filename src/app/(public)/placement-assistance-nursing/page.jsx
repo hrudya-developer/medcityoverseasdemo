@@ -35,10 +35,10 @@ import GuideLinks, { GUIDES } from "@/components/landing/GuideLinks";
 
 const PAGE_PATH = "/placement-assistance-nursing";
 
-const PAGE_TITLE = "UK Nursing MSc Route for Kerala Nurses | Medcity Overseas";
+const PAGE_TITLE = "UK Nursing MSc Route for Kerala Nurses | Medcity Study Abroad";
 
 const PAGE_DESCRIPTION =
-  "MSc Mental Health Nursing and Leadership route to the UK for Kerala nurses: eligibility, admission and NMC registration guidance from Medcity Overseas.";
+  "MSc Mental Health Nursing and Leadership route to the UK for Kerala nurses: eligibility, admission and NMC registration guidance from Medcity Study Abroad.";
 
 // Update when this page's text is reviewed.
 const TEMPLATE_UPDATED = "2026-10-24";
@@ -65,12 +65,12 @@ const FAQS = [
   {
     question: "What are the steps on the UK MSc nursing route?",
     answer:
-      "Apply for the master's, attend the university interview, meet the NMC requirements, clear the CBT exam, receive confirmation, secure your visa and begin your studies. Medcity Overseas guides you up to the start of the course; finding work after you register is between you and employers.",
+      "Apply for the master's, attend the university interview, meet the NMC requirements, clear the CBT exam, receive confirmation, secure your visa and begin your studies. Medcity Study Abroad guides you up to the start of the course; finding work after you register is between you and employers.",
   },
   {
-    question: "Does Medcity Overseas guarantee admission, registration or a visa?",
+    question: "Does Medcity Study Abroad guarantee admission, registration or a visa?",
     answer:
-      "No. Admission decisions are made by the university, registration by the Nursing and Midwifery Council and visas by UK Visas and Immigration. Medcity Overseas helps you meet their requirements and prepare a strong application. Call or WhatsApp +91 90729 82555 to check your eligibility.",
+      "No. Admission decisions are made by the university, registration by the Nursing and Midwifery Council and visas by UK Visas and Immigration. Medcity Study Abroad helps you meet their requirements and prepare a strong application. Call or WhatsApp +91 90729 82555 to check your eligibility.",
   },
 ];
 
@@ -87,10 +87,10 @@ const pageMetadata = {
     type: "website",
     locale: "en_IN",
     url: "https://medcityoverseas.com/placement-assistance-nursing",
-    siteName: "Medcity Overseas",
+    siteName: "Medcity Study Abroad",
     title: PAGE_TITLE,
     description:
-      "MSc Mental Health Nursing and Leadership pathway in the UK: eligibility, admissions and nursing registration guidance from Medcity Overseas.",
+      "MSc Mental Health Nursing and Leadership pathway in the UK: eligibility, admissions and nursing registration guidance from Medcity Study Abroad.",
   },
 };
 
@@ -316,7 +316,7 @@ export default async function PlacementAssistanceNursingPage() {
       <HeroSection />
 
       <QuickAnswer updated={TEMPLATE_UPDATED} className="pt-12">
-        Medcity Overseas guides Kerala nurses applying to a 1-year MSc in Mental Health Nursing and Leadership in the UK, with 6 months of theory and 6 months of supervised clinical placement. BSc, Post Basic BSc and MSc Nursing graduates with at least 55% marks can apply, freshers included, and Medcity guides you through admission, the English test, the NMC registration steps and the student visa.
+        Medcity Study Abroad guides Kerala nurses applying to a 1-year MSc in Mental Health Nursing and Leadership in the UK, with 6 months of theory and 6 months of supervised clinical placement. BSc, Post Basic BSc and MSc Nursing graduates with at least 55% marks can apply, freshers included, and Medcity guides you through admission, the English test, the NMC registration steps and the student visa.
       </QuickAnswer>
 
       <MastersRouteSection />
@@ -390,7 +390,7 @@ export default async function PlacementAssistanceNursingPage() {
         </Link>{" "}
         or{" "}
         <Link href="/contact-us" className="font-bold text-primary hover:underline">
-          contact Medcity Overseas
+          contact Medcity Study Abroad
         </Link>
         .
       </p>

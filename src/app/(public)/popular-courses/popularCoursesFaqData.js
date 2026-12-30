@@ -18,9 +18,9 @@ export const faqs = [
   },
   {
     question:
-      "Can Medcity Overseas help me compare different courses?",
+      "Can Medcity Study Abroad help me compare different courses?",
     answer:
-      "Yes. Medcity Overseas can help you compare courses based on universities, destinations, eligibility, duration, tuition fees, intakes and other important factors so you can make a better-informed decision.",
+      "Yes. Medcity Study Abroad can help you compare courses based on universities, destinations, eligibility, duration, tuition fees, intakes and other important factors so you can make a better-informed decision.",
   },
   {
     question:
@@ -44,12 +44,12 @@ export const faqs = [
     question:
       "Can I apply for scholarships for popular study abroad courses?",
     answer:
-      "Scholarship opportunities may be available depending on the university, destination, academic profile and chosen course. Medcity Overseas can help you explore relevant scholarship options during your application process.",
+      "Scholarship opportunities may be available depending on the university, destination, academic profile and chosen course. Medcity Study Abroad can help you explore relevant scholarship options during your application process.",
   },
   {
     question:
-      "How can I apply for a course through Medcity Overseas?",
+      "How can I apply for a course through Medcity Study Abroad?",
     answer:
-      "You can begin by selecting a suitable course and contacting Medcity Overseas. Our team can guide you through university shortlisting, eligibility checks, application preparation, documentation and the next stages of your study abroad journey.",
+      "You can begin by selecting a suitable course and contacting Medcity Study Abroad. Our team can guide you through university shortlisting, eligibility checks, application preparation, documentation and the next stages of your study abroad journey.",
   },
 ];

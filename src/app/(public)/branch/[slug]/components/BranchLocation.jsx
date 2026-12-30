@@ -147,7 +147,7 @@ import {
                   text-slate-600
                 "
               >
-                Visit Medcity Overseas{" "}
+                Visit Medcity Study Abroad{" "}
                 {location} for personalised
                 study abroad counselling,
                 university admission guidance,

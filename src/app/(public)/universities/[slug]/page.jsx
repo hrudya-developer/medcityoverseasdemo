@@ -709,8 +709,8 @@ export default async function UniversityDetailsPage({
             universityDescription ||
             (
                 resolvedCountryName
-                    ? `Explore ${universityName} in ${resolvedCountryName}. Find courses, admission information and study abroad guidance for international students with Medcity Overseas.`
-                    : `Explore ${universityName}, available courses, admission information and study abroad guidance with Medcity Overseas.`
+                    ? `Explore ${universityName} in ${resolvedCountryName}. Find courses, admission information and study abroad guidance for international students with Medcity Study Abroad.`
+                    : `Explore ${universityName}, available courses, admission information and study abroad guidance with Medcity Study Abroad.`
             ),
 
         isPartOf: {

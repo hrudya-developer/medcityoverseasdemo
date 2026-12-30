@@ -44,10 +44,10 @@ const OG_IMAGE_URL =
   `${SITE_URL}${OG_IMAGE_PATH}`;
 
 const PAGE_TITLE =
-  "Migrate to Canada from Kerala | Medcity Overseas";
+  "Migrate to Canada from Kerala | Medcity Study Abroad";
 
 const PAGE_DESCRIPTION =
-  "Migrate to Canada from Kerala: Express Entry, Provincial Nominee Programs, work permits, family sponsorship and PR guidance from Medcity Overseas.";
+  "Migrate to Canada from Kerala: Express Entry, Provincial Nominee Programs, work permits, family sponsorship and PR guidance from Medcity Study Abroad.";
 
 const pageMetadata = {
   title: { absolute: PAGE_TITLE },
@@ -91,7 +91,7 @@ const pageMetadata = {
     type: "website",
     locale: "en_IN",
     url: PAGE_URL,
-    siteName: "Medcity Overseas",
+    siteName: "Medcity Study Abroad",
 
     title:
       "Migrate to Canada from Kerala | Canada Immigration Consultants",
@@ -114,7 +114,7 @@ const pageMetadata = {
     card: "summary_large_image",
 
     title:
-      "Migrate to Canada from Kerala | Medcity Overseas",
+      "Migrate to Canada from Kerala | Medcity Study Abroad",
 
     description:
       "Explore Canada immigration pathways including Express Entry, PNP, work permits, family sponsorship and permanent residence options.",
@@ -346,7 +346,7 @@ export default async function MigrateToCanadaPage() {
       <CanadaMigrationContent
         intro={
           <QuickAnswer updated={TEMPLATE_UPDATED} className="py-10">
-            To migrate to Canada from Kerala, most skilled workers apply for permanent residence through Express Entry, which manages 3 programs: the Federal Skilled Worker Program, the Canadian Experience Class and the Federal Skilled Trades Program. Provincial Nominee Programs, work permits and family sponsorship are other routes. Medcity Overseas can explain these routes in general terms; for advice on your own case, speak to an authorised immigration representative.
+            To migrate to Canada from Kerala, most skilled workers apply for permanent residence through Express Entry, which manages 3 programs: the Federal Skilled Worker Program, the Canadian Experience Class and the Federal Skilled Trades Program. Provincial Nominee Programs, work permits and family sponsorship are other routes. Medcity Study Abroad can explain these routes in general terms; for advice on your own case, speak to an authorised immigration representative.
           </QuickAnswer>
         }
         beforeFaq={
@@ -525,7 +525,7 @@ export default async function MigrateToCanadaPage() {
               </Link>{" "}
               or{" "}
               <Link href="/contact-us" className="font-bold text-primary hover:underline">
-                contact Medcity Overseas
+                contact Medcity Study Abroad
               </Link>
               .
             </p>

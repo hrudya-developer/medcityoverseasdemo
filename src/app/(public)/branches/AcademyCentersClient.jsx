@@ -146,7 +146,7 @@ export default function AcademyCentersClient({
                 {
                   safeCenters.length
                 }{" "}
-                Medcity Overseas
+                Medcity Study Abroad
                 branches are
                 displayed.
               </p>

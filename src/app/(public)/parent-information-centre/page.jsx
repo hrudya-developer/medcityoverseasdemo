@@ -15,7 +15,6 @@ import {
     Plane,
     Phone,
     ShieldCheck,
-    Sparkles,
     Wallet,
 } from "lucide-react";
 
@@ -237,7 +236,7 @@ export async function generateMetadata() {
         keywords: [...new Set([...SEO_KEYWORDS, ...[].concat(metadata.keywords ?? [])])],
         openGraph: {
             ...metadata.openGraph,
-            authors: ["Medcity Overseas"],
+            authors: ["Medcity Study Abroad"],
         },
         robots: {
             ...metadata.robots,
@@ -322,7 +321,7 @@ function CounsellorActions({
                     href={CONTACT_WHATSAPP}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label={`Message Medcity Overseas on WhatsApp at ${CONTACT_PHONE_DISPLAY}`}
+                    aria-label={`Message Medcity Study Abroad on WhatsApp at ${CONTACT_PHONE_DISPLAY}`}
                     className={`${buttonClassName} ${whatsappAppearance}`}
                 >
                     <MessageCircle size={17} aria-hidden="true" />
@@ -416,7 +415,7 @@ export default function ParentInformationCentrePage() {
             <PageSchema
                 path={PATH}
                 type="Article"
-                name={`${TITLE} | Medcity Overseas`}
+                name={`${TITLE} | Medcity Study Abroad`}
                 headline={TITLE}
                 description={DESCRIPTION}
                 dateModified={UPDATED}
@@ -451,7 +450,6 @@ export default function ParentInformationCentrePage() {
                         <div className="relative isolate mx-auto flex w-full min-w-0 max-w-none flex-col justify-center overflow-hidden rounded-[1.75rem] border border-white/80 bg-white/60 p-6 [padding-bottom:max(96px,calc(20px_+_min(20.5%,127px)))] shadow-[0_18px_48px_rgba(15,23,42,0.06)] backdrop-blur-xl sm:p-8 sm:[padding-bottom:max(112px,calc(20px_+_min(20.5%,127px)))] lg:mx-0 lg:max-w-2xl lg:pb-8">
                             <div className="relative z-10 text-center lg:text-left">
                                 <div className="inline-flex items-center gap-2 rounded-full border border-white bg-white/80 px-4 py-2 text-xs font-extrabold uppercase tracking-[0.16em] text-primary shadow-sm shadow-slate-900/[0.04] backdrop-blur">
-                                    <Sparkles size={15} aria-hidden="true" />
                                     For parents and families
                                 </div>
 
@@ -791,7 +789,7 @@ export default function ParentInformationCentrePage() {
                                 Every big journey starts with a good conversation.
                             </h2>
                             <p className="mt-3 text-sm leading-6 text-white/75 sm:text-base">
-                                Talk through your student&apos;s goals and questions with the Medcity Overseas team.
+                                Talk through your student&apos;s goals and questions with the Medcity Study Abroad team.
                             </p>
                             <CounsellorActions
                                 dark

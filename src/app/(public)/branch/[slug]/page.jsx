@@ -120,7 +120,7 @@ export default async function BranchPage({
                     phoneDisplay={branchPhone(center).display || undefined}
                     whatsapp={branchPhone(center).tel ? null : undefined}
                 >
-                    {`${center.name} is a Medcity Overseas branch for students looking for study abroad consultants in ${branchLocation(center)}${
+                    {`${center.name} is a Medcity Study Abroad branch for students looking for study abroad consultants in ${branchLocation(center)}${
                         center.address ? `, at ${center.address}` : ""
                     }. Visit for one-to-one counselling on courses, universities, applications, language preparation and student visas${
                         branchPhone(center).display ? `, or call ${branchPhone(center).display}` : ""
@@ -130,8 +130,8 @@ export default async function BranchPage({
                 <QuestionAnswer
                     className="pt-12"
                     eyebrow="Services"
-                    question={`What does Medcity Overseas ${branchLocation(center)} help with?`}
-                    answer={`Medcity Overseas ${branchLocation(center)} helps students plan their study abroad journey from the first counselling session to departure. Counsellors help you choose a country, course and university, prepare applications and documents, get ready for language tests and follow the student visa and pre-departure steps.`}
+                    question={`What does Medcity Study Abroad ${branchLocation(center)} help with?`}
+                    answer={`Medcity Study Abroad ${branchLocation(center)} helps students plan their study abroad journey from the first counselling session to departure. Counsellors help you choose a country, course and university, prepare applications and documents, get ready for language tests and follow the student visa and pre-departure steps.`}
                     points={[
                         { title: "Counselling", text: "one-to-one advice on countries, courses and universities." },
                         { title: "Applications", text: "documents, statements and university applications." },

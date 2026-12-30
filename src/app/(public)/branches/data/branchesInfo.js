@@ -9,7 +9,7 @@ const services = [
 
 const sharedIntroduction =
   (location) =>
-    `Medcity Overseas ${location} provides personalised guidance to students planning to pursue higher education abroad. Our counsellors help students choose the right course and university based on their academic background, career goals, budget and preferred study destination. We also assist with university applications, documentation, scholarships and student visa guidance throughout the admission journey.`;
+    `Medcity Study Abroad ${location} provides personalised guidance to students planning to pursue higher education abroad. Our counsellors help students choose the right course and university based on their academic background, career goals, budget and preferred study destination. We also assist with university applications, documentation, scholarships and student visa guidance throughout the admission journey.`;
 
 const branchInformation = [
   {
@@ -17,7 +17,7 @@ const branchInformation = [
     heading:
       "Study Abroad Consultants in Thiruvalla, Pathanamthitta",
     introduction:
-      "Medcity Overseas Thiruvalla provides personalised guidance to students planning to pursue higher education abroad. Our counsellors help you choose the right course and university based on your academic background, career goals, budget and preferred study destination. We also provide support with university applications, documentation, scholarships and student visa guidance throughout the admission process.",
+      "Medcity Study Abroad Thiruvalla provides personalised guidance to students planning to pursue higher education abroad. Our counsellors help you choose the right course and university based on your academic background, career goals, budget and preferred study destination. We also provide support with university applications, documentation, scholarships and student visa guidance throughout the admission process.",
     coverage:
       "Students from Thiruvalla, across Pathanamthitta district, and nearby areas can visit our branch for one-to-one counselling and step-by-step support from course selection to pre-departure preparation.",
   },

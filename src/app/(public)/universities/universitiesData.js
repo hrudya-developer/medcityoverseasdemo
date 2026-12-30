@@ -17,9 +17,9 @@ export const faqs = [
   
     {
       question:
-        "Can Medcity Overseas help with university applications?",
+        "Can Medcity Study Abroad help with university applications?",
   
       answer:
-        "Medcity Overseas supports students with university selection, course selection, applications, documentation and other stages of the study abroad journey.",
+        "Medcity Study Abroad supports students with university selection, course selection, applications, documentation and other stages of the study abroad journey.",
     },
   ];

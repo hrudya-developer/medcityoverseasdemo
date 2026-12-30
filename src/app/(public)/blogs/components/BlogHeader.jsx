@@ -1,7 +1,6 @@
 "use client";
 
 import { FaRss } from "react-icons/fa6";
-import { HiSparkles } from "react-icons/hi2";
 
 export default function BlogHeader() {
     return (
@@ -45,7 +44,6 @@ export default function BlogHeader() {
                 </span>
 
                 <div className="mt-8 inline-flex items-center gap-2 rounded-full border border-primary/10 bg-white/70 px-6 py-2 backdrop-blur-md shadow-md">
-                    <HiSparkles className="text-primary" />
 
                     <span className="text-sm font-bold uppercase tracking-[0.22em] text-primary">
                         Stay Updated

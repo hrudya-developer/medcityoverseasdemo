@@ -44,7 +44,7 @@ const HOME_UPDATED = "2026-10-23";
 
 const SITE_URL = "https://medcityoverseas.com";
 
-const SITE_NAME = "Medcity Overseas";
+const SITE_NAME = "Medcity Study Abroad";
 
 const LEGAL_NAME =
   "Medcity International Overseas Corporation";
@@ -61,10 +61,10 @@ const HOME_OG_IMAGE =
 ========================================================= */
 
 const HOME_TITLE =
-  "Study Abroad Consultants in Kerala | Medcity Overseas";
+  "Study Abroad Consultants in Kerala | Medcity Study Abroad";
 
 const HOME_DESCRIPTION =
-  "Medcity Overseas is a study abroad consultancy in Kerala for university admissions, student visas, scholarships, Ausbildung and other routes to Germany.";
+  "Medcity Study Abroad is a study abroad consultancy in Kerala for university admissions, student visas, scholarships, Ausbildung and other routes to Germany.";
 
 /* =========================================================
    PAGE METADATA
@@ -98,7 +98,7 @@ const pageMetadata = {
     "German language courses Kerala",
     "Ausbildung Germany",
     "Ausbildung consultants Kerala",
-    "Medcity Overseas",
+    "Medcity Study Abroad",
     "Medcity Study Abroad",
   ],
 
@@ -124,7 +124,7 @@ const pageMetadata = {
         width: 1200,
         height: 630,
         alt:
-          "Medcity Overseas study abroad consultants in Kerala",
+          "Medcity Study Abroad consultants in Kerala",
       },
     ],
   },
@@ -174,7 +174,7 @@ const organizationJsonLd = {
 
   legalName: LEGAL_NAME,
 
-  alternateName: "Medcity Study Abroad",
+  alternateName: ["Medcity Overseas", "Medcity Overseas Corporation"],
 
   url: SITE_URL,
 
@@ -209,7 +209,7 @@ const organizationJsonLd = {
   },
 
   description:
-    "Medcity International Overseas Corporation, operating as Medcity Overseas, provides study abroad counselling, university admissions guidance, scholarship guidance, student visa assistance and overseas education support.",
+    "Medcity International Overseas Corporation, operating as Medcity Study Abroad, provides study abroad counselling, university admissions guidance, scholarship guidance, student visa assistance and overseas education support.",
 
   areaServed: {
     "@type": "Country",
@@ -363,7 +363,7 @@ const websiteJsonLd = {
   name: SITE_NAME,
 
   alternateName: [
-    "Medcity Study Abroad",
+    "Medcity Overseas",
     LEGAL_NAME,
   ],
 
@@ -527,7 +527,7 @@ export default async function Home() {
       <SearchSection />
       <QuickAnswer updated={HOME_UPDATED} className="mt-10">
         <p>
-          {`Medcity Overseas (Medcity International Overseas Corporation) is a study abroad consultancy in Kerala with ${centers.length} branches across Kerala and in Mangalore. It helps students choose countries, universities and courses, and supports admissions, scholarships, student visas, Ausbildung and pre-departure preparation. German classes are available at `}
+          {`Medcity Study Abroad (Medcity International Overseas Corporation) is a study abroad consultancy in Kerala with ${centers.length} branches across Kerala and in Mangalore. It helps students choose countries, universities and courses, and supports admissions, scholarships, student visas, Ausbildung and pre-departure preparation. German classes are available at `}
           <a href="https://medcityacademy.com/" target="_blank" rel="noopener" className="font-bold text-primary hover:underline">
             Medcity International Academy
           </a>

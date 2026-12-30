@@ -42,7 +42,7 @@ export default function AboutFAQ() {
           </h2>
 
           <p className="mt-4 text-sm leading-7 text-slate-500 sm:text-base">
-            Learn more about Medcity Overseas and how
+            Learn more about Medcity Study Abroad and how
             we support students throughout their study
             abroad journey.
           </p>

@@ -34,26 +34,26 @@ const PAGE_TITLE =
     "Student Testimonials and Success Stories";
 
 const PAGE_DESCRIPTION =
-    "Read testimonials and success stories from Medcity Overseas students about university admissions, course choice, visa guidance and studying abroad.";
+    "Read testimonials and success stories from Medcity Study Abroad students about university admissions, course choice, visa guidance and studying abroad.";
 
 // Update when the content of this page is reviewed.
 const PAGE_UPDATED = "2026-10-23";
 
 const FAQS = [
     {
-        question: "How does Medcity Overseas help students study abroad?",
+        question: "How does Medcity Study Abroad help students study abroad?",
         answer:
-            "Medcity Overseas counsellors help students shortlist countries, universities and courses, prepare applications and documents, plan English or German language tests, and follow the student visa and pre-departure steps.",
+            "Medcity Study Abroad counsellors help students shortlist countries, universities and courses, prepare applications and documents, plan English or German language tests, and follow the student visa and pre-departure steps.",
     },
     {
-        question: "How do I book a counselling session with Medcity Overseas?",
+        question: "How do I book a counselling session with Medcity Study Abroad?",
         answer:
             "Call or message +91 90729 82555 on WhatsApp, or use the contact page. A counsellor reviews your profile and explains suitable countries, courses and next steps.",
     },
     {
-        question: "Which countries do Medcity Overseas students study in?",
+        question: "Which countries do Medcity Study Abroad students study in?",
         answer:
-            "Medcity Overseas helps students explore destinations such as Germany, the UK, Canada, Australia, Ireland and New Zealand. The destinations page lists each country's universities, courses and visa guidance.",
+            "Medcity Study Abroad helps students explore destinations such as Germany, the UK, Canada, Australia, Ireland and New Zealand. The destinations page lists each country's universities, courses and visa guidance.",
     },
 ];
 
@@ -63,7 +63,7 @@ const FAQS = [
 
 const pageMetadata = {
     title: {
-        absolute: `${PAGE_TITLE} | Medcity Overseas`,
+        absolute: `${PAGE_TITLE} | Medcity Study Abroad`,
     },
 
     description:
@@ -72,8 +72,8 @@ const pageMetadata = {
     keywords: [
         "study abroad student testimonials",
         "study abroad success stories",
-        "Medcity Overseas testimonials",
-        "Medcity Overseas student reviews",
+        "Medcity Study Abroad testimonials",
+        "Medcity Study Abroad student reviews",
         "study abroad student reviews",
         "overseas education testimonials",
         "study abroad experiences",
@@ -97,13 +97,13 @@ const pageMetadata = {
             PAGE_PATH,
 
         siteName:
-            "Medcity Overseas",
+            "Medcity Study Abroad",
 
         title:
-            `${PAGE_TITLE} | Medcity Overseas`,
+            `${PAGE_TITLE} | Medcity Study Abroad`,
 
         description:
-            "Explore genuine study abroad experiences and student success stories from students supported by Medcity Overseas.",
+            "Explore genuine study abroad experiences and student success stories from students supported by Medcity Study Abroad.",
 
         images: [
             {
@@ -117,7 +117,7 @@ const pageMetadata = {
                     630,
 
                 alt:
-                    "Medcity Overseas study abroad student testimonials and success stories",
+                    "Medcity Study Abroad student testimonials and success stories",
             },
         ],
     },
@@ -127,10 +127,10 @@ const pageMetadata = {
             "summary_large_image",
 
         title:
-            `${PAGE_TITLE} | Medcity Overseas`,
+            `${PAGE_TITLE} | Medcity Study Abroad`,
 
         description:
-            "Read study abroad student testimonials, experiences and success stories from Medcity Overseas.",
+            "Read study abroad student testimonials, experiences and success stories from Medcity Study Abroad.",
 
         images: [
             OG_IMAGE,
@@ -204,7 +204,7 @@ function getStudentName(
         testimonial?.studentName ||
         testimonial?.name ||
         testimonial?.authorName ||
-        "Medcity Overseas student"
+        "Medcity Study Abroad student"
     );
 }
 
@@ -256,7 +256,7 @@ export default async function AllTestimonialsPage() {
             PAGE_URL,
 
         name:
-            `${PAGE_TITLE} | Medcity Overseas`,
+            `${PAGE_TITLE} | Medcity Study Abroad`,
 
         headline:
             "Student Testimonials and Study Abroad Success Stories",
@@ -355,10 +355,10 @@ export default async function AllTestimonialsPage() {
             `${PAGE_URL}#testimonial-list`,
 
         name:
-            "Medcity Overseas Study Abroad Student Testimonials",
+            "Medcity Study Abroad Student Testimonials",
 
         description:
-            "Study abroad experiences and success stories shared by students supported by Medcity Overseas.",
+            "Study abroad experiences and success stories shared by students supported by Medcity Study Abroad.",
 
         numberOfItems:
             testimonials.length,
@@ -500,9 +500,9 @@ export default async function AllTestimonialsPage() {
             >
                 {`${
                     testimonials.length > 0
-                        ? `This page shares ${testimonials.length} testimonials from Medcity Overseas students`
-                        : "This page shares testimonials from Medcity Overseas students"
-                } about their study abroad journeys: choosing a country and course, university admissions, student visas and preparing to leave. Medcity Overseas is a study abroad consultancy in Kerala offering study abroad counselling.`}
+                        ? `This page shares ${testimonials.length} testimonials from Medcity Study Abroad students`
+                        : "This page shares testimonials from Medcity Study Abroad students"
+                } about their study abroad journeys: choosing a country and course, university admissions, student visas and preparing to leave. Medcity Study Abroad is a study abroad consultancy in Kerala offering study abroad counselling.`}
             </QuickAnswer>
 
             {/* =================================================
@@ -683,8 +683,8 @@ export default async function AllTestimonialsPage() {
             <div className="space-y-14 bg-white py-14 sm:py-16">
                 <QuestionAnswer
                     eyebrow="How we help"
-                    question="How does Medcity Overseas support students like these?"
-                    answer="Medcity Overseas supports students from the first counselling session to departure. Counsellors help shortlist universities and courses, prepare applications and documents, plan English or German language tests, and guide the student visa and pre-departure steps. The testimonials on this page come from students who went through this process."
+                    question="How does Medcity Study Abroad support students like these?"
+                    answer="Medcity Study Abroad supports students from the first counselling session to departure. Counsellors help shortlist universities and courses, prepare applications and documents, plan English or German language tests, and guide the student visa and pre-departure steps. The testimonials on this page come from students who went through this process."
                     points={[
                         { title: "Counselling", text: "a session to review your profile and goals." },
                         { title: "Applications", text: "shortlisting, documents and university applications." },

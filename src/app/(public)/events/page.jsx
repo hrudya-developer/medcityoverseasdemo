@@ -37,7 +37,7 @@ export const dynamic = "force-dynamic";
 const PAGE_PATH = "/events";
 const PAGE_TITLE = "Events and Webinars";
 const PAGE_DESCRIPTION =
-  "Upcoming events and live webinars by Medcity Overseas for students and nurses planning to study or work abroad. See the dates and register online.";
+  "Upcoming events and live webinars by Medcity Study Abroad for students and nurses planning to study or work abroad. See the dates and register online.";
 
 export async function generateMetadata() {
   return applySeoOverrides({
@@ -48,13 +48,13 @@ export async function generateMetadata() {
       type: "website",
       locale: "en_IN",
       url: pageUrl(PAGE_PATH),
-      siteName: "Medcity Overseas",
-      title: `${PAGE_TITLE} | Medcity Overseas`,
+      siteName: "Medcity Study Abroad",
+      title: `${PAGE_TITLE} | Medcity Study Abroad`,
       description: PAGE_DESCRIPTION,
     },
     twitter: {
       card: "summary_large_image",
-      title: `${PAGE_TITLE} | Medcity Overseas`,
+      title: `${PAGE_TITLE} | Medcity Study Abroad`,
       description: PAGE_DESCRIPTION,
     },
   });
@@ -218,7 +218,7 @@ export default async function EventsPage() {
       <span className="h-1.5 w-3 rounded-full bg-yellow-400" />
 
       <span className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#b30e50] sm:text-xs">
-        Medcity Overseas
+        Medcity Study Abroad
       </span>
 
     </div>

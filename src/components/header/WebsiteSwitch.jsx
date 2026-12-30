@@ -2,7 +2,7 @@
 "use client";
 
 import Image from "next/image";
-import { ExternalLink, Sparkles } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 
 const websites = [
     {
@@ -52,17 +52,6 @@ const WebsiteSwitch = () => {
                 flex shrink-0 items-center
                 gap-2 px-2 sm:px-3
             ">
-                <div className="
-                    flex h-9 w-9 shrink-0
-                    items-center justify-center
-                    rounded-xl
-                    bg-gradient-to-br
-                    from-[#c01f53] to-[#0466af]
-                    text-white
-                    shadow-[0_4px_12px_rgba(192,31,83,0.20)]
-                ">
-                    <Sparkles size={17} strokeWidth={2.2} />
-                </div>
 
                 <div className="flex flex-col">
                     <span className="

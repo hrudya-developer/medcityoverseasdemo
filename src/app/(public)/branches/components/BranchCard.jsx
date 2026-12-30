@@ -99,7 +99,7 @@ export default function BranchCard({
 
   const branchName =
     center?.name ||
-    `Medcity Overseas ${city}`;
+    `Medcity Study Abroad ${city}`;
 
   const branchTitle =
     center?.seoTitle ||
@@ -107,7 +107,7 @@ export default function BranchCard({
 
   const branchDescription =
     center?.seoDescription ||
-    `Visit Medcity Overseas ${city} for expert study abroad counselling, university admissions, course selection, applications and student visa guidance.`;
+    `Visit Medcity Study Abroad ${city} for expert study abroad counselling, university admissions, course selection, applications and student visa guidance.`;
 
   const imageAlt =
     center?.imageAlt ||
@@ -464,7 +464,7 @@ export default function BranchCard({
               text-primary
             "
           >
-            Medcity Overseas
+            Medcity Study Abroad
           </p>
         </div>
 

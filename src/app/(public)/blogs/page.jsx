@@ -170,7 +170,7 @@ export default async function StudyAbroadBlogPage() {
   const blogNode = {
     "@type": "Blog",
     "@id": `${PAGE_URL}#blog`,
-    name: "Medcity Overseas study abroad blog",
+    name: "Medcity Study Abroad blog",
     url: PAGE_URL,
     inLanguage: "en-IN",
     publisher: { "@id": ORG_ID },
@@ -191,7 +191,7 @@ export default async function StudyAbroadBlogPage() {
       <PageSchema
         path={PAGE_PATH}
         type="CollectionPage"
-        name={`${PAGE_TITLE} | Medcity Overseas`}
+        name={`${PAGE_TITLE} | Medcity Study Abroad`}
         description={PAGE_DESCRIPTION}
         dateModified={dateModified}
         image={OG_IMAGE}
@@ -213,15 +213,15 @@ export default async function StudyAbroadBlogPage() {
         intro={
           <QuickAnswer updated={dateModified} className="pb-10 pt-8">
             {published.length > 0
-              ? `The Medcity Overseas blog has ${published.length} ${published.length === 1 ? "article" : "articles"} for students planning to study abroad, on student visas, scholarships, university admissions, destinations and courses. The latest is "${latest.title}". Rules change, so check the official sources below before you apply.`
-              : "The Medcity Overseas blog publishes guides for students planning to study abroad, on student visas, scholarships, university admissions, destinations and courses."}
+              ? `The Medcity Study Abroad blog has ${published.length} ${published.length === 1 ? "article" : "articles"} for students planning to study abroad, on student visas, scholarships, university admissions, destinations and courses. The latest is "${latest.title}". Rules change, so check the official sources below before you apply.`
+              : "The Medcity Study Abroad blog publishes guides for students planning to study abroad, on student visas, scholarships, university admissions, destinations and courses."}
           </QuickAnswer>
         }
         beforeFaq={
           <QuestionAnswer
             className="pb-6"
             eyebrow="About the blog"
-            question="What does the Medcity Overseas study abroad blog cover?"
+            question="What does the Medcity Study Abroad blog cover?"
             answer="The blog explains the steps of studying abroad for students from Kerala and the rest of India: choosing a country and course, university applications, student visas, scholarships, English and German language tests, nursing careers abroad and student life. Rules change often, so check the official sources linked in each article before you apply."
             points={[
               { title: "Destinations", text: "studying in Germany, the UK, Ireland, Canada, Australia and more." },
@@ -250,7 +250,7 @@ export default async function StudyAbroadBlogPage() {
               </Link>{" "}
               or{" "}
               <Link href="/contact-us" className="font-bold text-primary hover:underline">
-                contact Medcity Overseas
+                contact Medcity Study Abroad
               </Link>{" "}
               to book a counselling session.
             </p>

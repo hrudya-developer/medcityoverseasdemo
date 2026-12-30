@@ -104,7 +104,7 @@ export default function GermanLanguageHero() {
                                 href={CONTACT_WHATSAPP}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                aria-label={`Ask Medcity Overseas about German courses on WhatsApp at ${CONTACT_PHONE_DISPLAY}`}
+                                aria-label={`Ask Medcity Study Abroad about German courses on WhatsApp at ${CONTACT_PHONE_DISPLAY}`}
                                 className="inline-flex h-14 min-h-14 w-full max-w-full items-center justify-center gap-2.5 rounded-2xl border border-white/20 bg-darkPrimary px-4 text-sm font-extrabold text-white shadow-[0_12px_28px_rgba(99,26,51,0.2)] ring-1 ring-black/5 transition hover:-translate-y-0.5 hover:bg-primary hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-darkPrimary focus-visible:ring-offset-2 min-[480px]:w-auto sm:px-5"
                             >
                                 <span className="flex size-8 shrink-0 items-center justify-center rounded-xl bg-white/15">

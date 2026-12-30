@@ -114,7 +114,7 @@ function RecentDepartureThumbnail({
                 src={imageSrc}
                 alt={
                     video?.title ||
-                    "Medcity Overseas student departure"
+                    "Medcity Study Abroad student departure"
                 }
                 fill
                 sizes="78px"

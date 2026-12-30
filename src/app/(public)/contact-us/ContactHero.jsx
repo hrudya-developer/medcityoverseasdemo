@@ -7,7 +7,6 @@ import {
     Headphones,
     Plane,
     ShieldCheck,
-    Sparkles,
     Star,
     UsersRound,
 } from "lucide-react";
@@ -327,10 +326,6 @@ const HeroVisual = () => {
                     </p>
                 </div>
 
-                <Sparkles
-                    aria-hidden="true"
-                    className="h-4 w-4 shrink-0 text-primary"
-                />
             </div>
         </div>
     );

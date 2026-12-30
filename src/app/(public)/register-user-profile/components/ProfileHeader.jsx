@@ -2,7 +2,6 @@ import {
     CheckCircle2,
     LockKeyhole,
     ShieldCheck,
-    Sparkles,
     UserRoundCheck,
 } from "lucide-react";
 
@@ -118,10 +117,6 @@ export default function ProfileHeader({
                         lg:inline-flex
                     "
                 >
-                    <Sparkles
-                        size={13}
-                        className="text-[#F7EC22]"
-                    />
 
                     Student Registration
                 </div>

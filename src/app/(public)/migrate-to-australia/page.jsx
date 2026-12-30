@@ -37,10 +37,10 @@ const OG_IMAGE_URL =
   `${SITE_URL}${OG_IMAGE_PATH}`;
 
 const PAGE_TITLE =
-  "Migrate to Australia from Kerala | Medcity Overseas";
+  "Migrate to Australia from Kerala | Medcity Study Abroad";
 
 const PAGE_DESCRIPTION =
-  "Migrate to Australia from Kerala: skilled visas 189, 190 and 491, employer-sponsored options, eligibility and migration guidance from Medcity Overseas.";
+  "Migrate to Australia from Kerala: skilled visas 189, 190 and 491, employer-sponsored options, eligibility and migration guidance from Medcity Study Abroad.";
 
 const pageMetadata = {
   title: {
@@ -86,7 +86,7 @@ const pageMetadata = {
     type: "website",
     locale: "en_IN",
     url: PAGE_URL,
-    siteName: "Medcity Overseas",
+    siteName: "Medcity Study Abroad",
 
     title:
       "Migrate to Australia from Kerala | Australia Migration Consultants",
@@ -109,7 +109,7 @@ const pageMetadata = {
     card: "summary_large_image",
 
     title:
-      "Migrate to Australia from Kerala | Medcity Overseas",
+      "Migrate to Australia from Kerala | Medcity Study Abroad",
 
     description:
       "Explore Australian skilled migration, state nomination, regional pathways and employer-sponsored visa options.",
@@ -367,7 +367,7 @@ export default async function MigrateToAustraliaPage() {
       <AustraliaMigrationContent
         intro={
           <QuickAnswer updated={TEMPLATE_UPDATED} className="py-10">
-            To migrate to Australia from Kerala, skilled workers usually apply through the points tested skilled visas: the Skilled Independent visa (subclass 189), the state nominated Skilled Nominated visa (subclass 190) and the regional Skilled Work Regional visa (subclass 491). Employer sponsored visas are another route. Medcity Overseas can explain these routes in general terms; for advice on your own case, speak to a registered migration agent.
+            To migrate to Australia from Kerala, skilled workers usually apply through the points tested skilled visas: the Skilled Independent visa (subclass 189), the state nominated Skilled Nominated visa (subclass 190) and the regional Skilled Work Regional visa (subclass 491). Employer sponsored visas are another route. Medcity Study Abroad can explain these routes in general terms; for advice on your own case, speak to a registered migration agent.
           </QuickAnswer>
         }
         beforeFaq={
@@ -532,7 +532,7 @@ export default async function MigrateToAustraliaPage() {
               </Link>{" "}
               or{" "}
               <Link href="/contact-us" className="font-bold text-primary hover:underline">
-                contact Medcity Overseas
+                contact Medcity Study Abroad
               </Link>
               .
             </p>

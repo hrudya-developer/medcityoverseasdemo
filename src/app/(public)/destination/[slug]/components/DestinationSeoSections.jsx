@@ -28,12 +28,12 @@ export function destinationSummary(countryName, country, facts) {
 
     if (facts?.universities > 0) {
         sentences.push(
-            `Medcity Overseas lists ${facts.universities} ${facts.universities === 1 ? "university" : "universities"} in ${countryName}${
+            `Medcity Study Abroad lists ${facts.universities} ${facts.universities === 1 ? "university" : "universities"} in ${countryName}${
                 facts.courses > 0 ? ` with ${facts.courses.toLocaleString("en-IN")} courses between them` : ""
             }${facts.cities.length ? `, in cities such as ${joinList(facts.cities.slice(0, 3).map((city) => city.name))}` : ""}.`
         );
     } else {
-        sentences.push(`Medcity Overseas helps Indian students plan their studies in ${countryName}.`);
+        sentences.push(`Medcity Study Abroad helps Indian students plan their studies in ${countryName}.`);
     }
 
     const capital = value(country?.capital);
@@ -64,7 +64,7 @@ export function DestinationInShort({ countryName, country, facts, updated }) {
             <QuestionAnswer
                 eyebrow="Getting started"
                 question={`How can Indian students study in ${countryName}?`}
-                answer={`To study in ${countryName} from India, choose a course and university, check its entry requirements and English test scores, and apply before the intake deadline. After you receive an offer, prepare proof of funds and apply for the ${countryName} student visa. Medcity Overseas guides Kerala students through each of these steps.`}
+                answer={`To study in ${countryName} from India, choose a course and university, check its entry requirements and English test scores, and apply before the intake deadline. After you receive an offer, prepare proof of funds and apply for the ${countryName} student visa. Medcity Study Abroad guides Kerala students through each of these steps.`}
                 points={[
                     { title: "Choose", text: "shortlist courses and universities that fit your profile." },
                     { title: "Prepare", text: "take the English test and gather your documents." },

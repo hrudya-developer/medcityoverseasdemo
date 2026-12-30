@@ -43,7 +43,7 @@ export function courseSummary(facts) {
         sentences.push(intakes);
     }
 
-    sentences.push("Medcity Overseas helps Indian students check the entry requirements, prepare the application and apply for the student visa.");
+    sentences.push("Medcity Study Abroad helps Indian students check the entry requirements, prepare the application and apply for the student visa.");
 
     return sentences.join(" ");
 }

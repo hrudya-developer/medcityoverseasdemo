@@ -18,31 +18,31 @@ export const metadata = {
 
     title: {
         default:
-            "Study Abroad Consultants in Kerala | Medcity Overseas",
+            "Study Abroad Consultants in Kerala | Medcity Study Abroad",
         template:
-            "%s | Medcity Overseas",
+            "%s | Medcity Study Abroad",
     },
 
     description:
-        "Medcity Overseas is a study abroad consultancy in Kerala offering expert guidance for overseas university admissions, course selection, scholarships, student visas and pre-departure support.",
+        "Medcity Study Abroad is a study abroad consultancy in Kerala offering expert guidance for overseas university admissions, course selection, scholarships, student visas and pre-departure support.",
 
     applicationName:
-        "Medcity Overseas",
+        "Medcity Study Abroad",
 
     authors: [
         {
             name:
-                "Medcity Overseas",
+                "Medcity Study Abroad",
             url:
                 SITE_URL,
         },
     ],
 
     creator:
-        "Medcity Overseas",
+        "Medcity Study Abroad",
 
     publisher:
-        "Medcity Overseas",
+        "Medcity Study Abroad",
 
     category:
         "Education",
@@ -58,9 +58,9 @@ export const metadata = {
         url:
             SITE_URL,
         siteName:
-            "Medcity Overseas",
+            "Medcity Study Abroad",
         title:
-            "Study Abroad Consultants in Kerala | Medcity Overseas",
+            "Study Abroad Consultants in Kerala | Medcity Study Abroad",
         description:
             "Get expert guidance for overseas university admissions, course selection, scholarships, student visas and study abroad planning.",
         images: [
@@ -72,7 +72,7 @@ export const metadata = {
                 height:
                     630,
                 alt:
-                    "Medcity Overseas study abroad consultants in Kerala",
+                    "Medcity Study Abroad consultants in Kerala",
             },
         ],
     },
@@ -81,7 +81,7 @@ export const metadata = {
         card:
             "summary_large_image",
         title:
-            "Study Abroad Consultants in Kerala | Medcity Overseas",
+            "Study Abroad Consultants in Kerala | Medcity Study Abroad",
         description:
             "Expert guidance for overseas education, university admissions, scholarships, student visas and pre-departure planning.",
         images: [

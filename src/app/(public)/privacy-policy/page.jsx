@@ -16,25 +16,25 @@ const SITE_URL =
     "https://medcityoverseas.com";
 
 const PAGE_TITLE =
-    "Privacy Policy: How We Protect Your Data | Medcity Overseas";
+    "Privacy Policy: How We Protect Your Data | Medcity Study Abroad";
 
 const PAGE_DESCRIPTION =
-    "Read the Medcity Overseas Privacy Policy to understand how we collect, use, protect and manage personal information across our study abroad services.";
+    "Read the Medcity Study Abroad Privacy Policy to understand how we collect, use, protect and manage personal information across our study abroad services.";
 
 // Every answer here restates the policy below; keep them in step.
 const FAQS = [
     {
-        question: "What personal information does Medcity Overseas collect?",
+        question: "What personal information does Medcity Study Abroad collect?",
         answer:
             "We may collect your name, contact details, educational information, preferred study destination and other information needed to provide our services, when you contact us, register, request counselling or apply for study abroad opportunities.",
     },
     {
-        question: "How does Medcity Overseas protect my information?",
+        question: "How does Medcity Study Abroad protect my information?",
         answer:
             "We take reasonable administrative, technical and organisational measures to protect personal information against unauthorised access, misuse, loss or disclosure.",
     },
     {
-        question: "Can I ask Medcity Overseas to correct or delete my data?",
+        question: "Can I ask Medcity Study Abroad to correct or delete my data?",
         answer:
             "Yes. You may request access to, correction of, or deletion of your personal information, subject to applicable legal and operational requirements. Contact us on +91 90729 82555 or through the contact page to make a request.",
     },
@@ -63,13 +63,13 @@ const pageMetadata = {
         images: [DEFAULT_OG_IMAGE],
 
         description:
-            "Learn how Medcity Overseas protects your personal information and handles data across our study abroad services.",
+            "Learn how Medcity Study Abroad protects your personal information and handles data across our study abroad services.",
 
         url:
             `${SITE_URL}/privacy-policy`,
 
         siteName:
-            "Medcity Overseas",
+            "Medcity Study Abroad",
 
         type:
             "website",
@@ -97,7 +97,7 @@ export default function PrivacyPolicyPage() {
             <PrivacyBreadcrumb />
 
             <QuickAnswer className="pt-10">
-                This Privacy Policy explains how Medcity Overseas (Medcity International Overseas Corporation) collects, uses and protects the personal information you share through our website, student portal, mobile app and counselling sessions. We use it to provide study abroad services, and you can ask to access, correct or delete it.
+                This Privacy Policy explains how Medcity Study Abroad (Medcity International Overseas Corporation) collects, uses and protects the personal information you share through our website, student portal, mobile app and counselling sessions. We use it to provide study abroad services, and you can ask to access, correct or delete it.
             </QuickAnswer>
 
             <div
@@ -236,8 +236,8 @@ export default function PrivacyPolicyPage() {
                 <div className="mt-6">
                     <QuestionAnswer
                         className="!px-0"
-                        question="How does Medcity Overseas use your personal information?"
-                        answer="Medcity Overseas uses the information you share to provide counselling, university and course guidance, admissions assistance, visa support, student services and relevant communication. It may also be used to improve our website and services. You can ask us to access, correct or delete your personal information, subject to legal and operational requirements."
+                        question="How does Medcity Study Abroad use your personal information?"
+                        answer="Medcity Study Abroad uses the information you share to provide counselling, university and course guidance, admissions assistance, visa support, student services and relevant communication. It may also be used to improve our website and services. You can ask us to access, correct or delete your personal information, subject to legal and operational requirements."
                         points={[
                             { title: "Access", text: "ask what personal information we hold about you." },
                             { title: "Correction", text: "ask us to fix details that are wrong or out of date." },
@@ -273,7 +273,7 @@ export default function PrivacyPolicyPage() {
                     </Link>
                     , read{" "}
                     <Link href="/about-us" className="font-bold text-primary hover:underline">
-                        about Medcity Overseas
+                        about Medcity Study Abroad
                     </Link>{" "}
                     or find your nearest{" "}
                     <Link href="/branches" className="font-bold text-primary hover:underline">

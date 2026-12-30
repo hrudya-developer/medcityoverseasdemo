@@ -72,11 +72,11 @@ export function getDestinationSeo({
     );
 
   const defaultDescription =
-    `Study in ${safeCountry} from Kerala with Medcity Overseas. Explore universities, courses, eligibility, admissions, scholarships, intakes and student visa guidance.`;
+    `Study in ${safeCountry} from Kerala with Medcity Study Abroad. Explore universities, courses, eligibility, admissions, scholarships, intakes and student visa guidance.`;
 
   let description =
     suppliedDescription
-      ? `${suppliedDescription} Explore study opportunities in ${safeCountry} with Medcity Overseas.`
+      ? `${suppliedDescription} Explore study opportunities in ${safeCountry} with Medcity Study Abroad.`
       : defaultDescription;
 
   description = description
@@ -104,7 +104,7 @@ export function getDestinationSeo({
     title,
 
     fullTitle:
-      `${title} | Medcity Overseas`,
+      `${title} | Medcity Study Abroad`,
 
     description,
 
@@ -114,7 +114,7 @@ export function getDestinationSeo({
       `Study in ${safeCountry}`,
 
     heroDescription:
-      `Explore universities, courses and study opportunities in ${safeCountry} with guidance from Medcity Overseas. Get support with course selection, eligibility, admissions, scholarships and student visa preparation.`,
+      `Explore universities, courses and study opportunities in ${safeCountry} with guidance from Medcity Study Abroad. Get support with course selection, eligibility, admissions, scholarships and student visa preparation.`,
 
     pagePath,
     pageUrl,

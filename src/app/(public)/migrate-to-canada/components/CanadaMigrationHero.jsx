@@ -9,7 +9,6 @@ import {
     CheckCircle2,
     MapPinned,
     Plane,
-    Sparkles,
 } from "lucide-react";
 
 const highlights = [
@@ -67,10 +66,6 @@ function HeroContent() {
 
       {/* Badge */}
       <div className="mt-4 inline-flex items-center gap-2 rounded-full border border-primary/15 bg-white/85 px-4 py-2 text-[10px] font-black uppercase tracking-[0.16em] text-primary shadow-[0_8px_25px_rgba(99,26,51,0.08)] backdrop-blur-xl sm:text-xs">
-        <Sparkles
-          size={14}
-          aria-hidden="true"
-        />
 
         Migrate. Work. Build Your Future.
       </div>
@@ -94,7 +89,7 @@ function HeroContent() {
       {/* SEO-rich intro */}
       <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base sm:leading-8 lg:mx-0 lg:text-lg">
         Explore pathways to migrate to Canada from Kerala with
-        guidance from Medcity Overseas. Understand Express
+        guidance from Medcity Study Abroad. Understand Express
         Entry, Provincial Nominee Programs, work permits,
         family sponsorship and permanent residence pathways.
       </p>

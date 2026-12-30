@@ -15,7 +15,6 @@ import {
   MapPin,
   Search,
   ShieldCheck,
-  Sparkles,
 } from "lucide-react";
 
 import {
@@ -279,7 +278,6 @@ const FAQSection = () => {
             <div
               className="mx-auto mb-5 inline-flex items-center gap-2 rounded-full border border-primary/15 bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-[0.16em] text-primary shadow-sm"
             >
-              <Sparkles className="h-4 w-4" />
               Study Abroad FAQs
             </div>
 

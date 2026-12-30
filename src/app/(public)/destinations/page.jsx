@@ -18,7 +18,7 @@ const OG_IMAGE_PATH = "/images/destinations-og.webp";
 const OG_IMAGE_URL = `${SITE_URL}${OG_IMAGE_PATH}`;
 
 const PAGE_TITLE =
-  "Study Abroad Destinations for Indian Students | Medcity Overseas";
+  "Study Abroad Destinations for Indian Students | Medcity Study Abroad";
 
 const PAGE_DESCRIPTION =
   "Compare study abroad destinations for Indian students: Germany, Canada, the UK, Australia, Ireland and New Zealand, with universities, courses and admissions.";
@@ -74,10 +74,10 @@ const pageMetadata = {
     type: "website",
     locale: "en_IN",
     url: PAGE_PATH,
-    siteName: "Medcity Overseas",
+    siteName: "Medcity Study Abroad",
     title: PAGE_TITLE,
     description:
-      "Discover leading study abroad destinations for Indian students and explore universities, courses, admissions and international education opportunities with Medcity Overseas.",
+      "Discover leading study abroad destinations for Indian students and explore universities, courses, admissions and international education opportunities with Medcity Study Abroad.",
     images: [
       {
         url: OG_IMAGE_PATH,
@@ -231,7 +231,7 @@ const destinationsSchema = {
       name:
         "Top Study Abroad Destinations for Indian Students",
       description:
-        "Popular international study destinations for students exploring higher education abroad with Medcity Overseas.",
+        "Popular international study destinations for students exploring higher education abroad with Medcity Study Abroad.",
 
       numberOfItems: destinations.length,
 
@@ -488,7 +488,7 @@ export default async function DestinationsPage() {
 
         <div className="space-y-14 bg-white py-12 sm:py-14">
           <QuickAnswer updated={PAGE_UPDATED}>
-            Medcity Overseas helps Indian students compare study abroad destinations such as Germany, Canada, the United Kingdom, Australia, Ireland and New Zealand. Each destination guide covers universities, courses, admission requirements and student visas, and our counsellors help you choose the country that fits your goals and budget.
+            Medcity Study Abroad helps Indian students compare study abroad destinations such as Germany, Canada, the United Kingdom, Australia, Ireland and New Zealand. Each destination guide covers universities, courses, admission requirements and student visas, and our counsellors help you choose the country that fits your goals and budget.
           </QuickAnswer>
 
           <QuestionAnswer

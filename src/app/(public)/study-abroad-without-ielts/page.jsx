@@ -102,7 +102,7 @@ export async function generateMetadata() {
         title: TITLE,
         description: DESCRIPTION,
         image: "/og-images/universities.webp",
-        imageAlt: "Study abroad without IELTS with Medcity Overseas",
+        imageAlt: "Study abroad without IELTS with Medcity Study Abroad",
     });
 }
 
@@ -138,7 +138,7 @@ export default async function WithoutIeltsPage() {
                 path={PATH}
                 type="Article"
                 headline={TITLE}
-                name={`${TITLE} | Medcity Overseas`}
+                name={`${TITLE} | Medcity Study Abroad`}
                 description={DESCRIPTION}
                 dateModified={UPDATED}
                 image="/og-images/universities.webp"

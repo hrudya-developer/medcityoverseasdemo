@@ -28,7 +28,7 @@ export default function HeroVideo() {
             >
                 <iframe
                     src={YOUTUBE_EMBED_URL}
-                    title="Medcity Overseas study abroad background video"
+                    title="Medcity Study Abroad background video"
                     loading="eager"
                     allow="autoplay; encrypted-media; picture-in-picture"
                     referrerPolicy="strict-origin-when-cross-origin"

@@ -70,7 +70,7 @@ function buildSeoDescription(
   }
 
   return cleanText(
-    `Visit Medcity Overseas ${location} for expert study abroad counselling, overseas university admissions, course and university selection, application support, student visa guidance and pre-departure assistance.`
+    `Visit Medcity Study Abroad ${location} for expert study abroad counselling, overseas university admissions, course and university selection, application support, student visa guidance and pre-departure assistance.`
   );
 }
 
@@ -209,8 +209,8 @@ function buildBranchAbout(center) {
   const introduction =
     center.slug ===
     "medcity-thiruvalla-ksrtc"
-      ? `Medcity Overseas ${location} provides personalised guidance to students planning to pursue higher education abroad. Our counsellors help you choose the right course and university based on your academic background, career goals, budget and preferred study destination. We also provide support with university applications, documentation, scholarships and student visa guidance throughout the admission process.`
-      : `Medcity Overseas ${location} provides personalised guidance to students planning to pursue higher education abroad. Our counsellors help students choose the right course and university based on their academic background, career goals, budget and preferred study destination. We also assist with university applications, documentation, scholarships and student visa guidance throughout the admission journey.`;
+      ? `Medcity Study Abroad ${location} provides personalised guidance to students planning to pursue higher education abroad. Our counsellors help you choose the right course and university based on your academic background, career goals, budget and preferred study destination. We also provide support with university applications, documentation, scholarships and student visa guidance throughout the admission process.`
+      : `Medcity Study Abroad ${location} provides personalised guidance to students planning to pursue higher education abroad. Our counsellors help students choose the right course and university based on their academic background, career goals, budget and preferred study destination. We also assist with university applications, documentation, scholarships and student visa guidance throughout the admission journey.`;
 
   return {
     heading:
@@ -267,31 +267,31 @@ function buildBranchFaqs(center) {
 
     {
       question:
-        `What study abroad services are available at Medcity Overseas ${location}?`,
+        `What study abroad services are available at Medcity Study Abroad ${location}?`,
 
       answer:
-        `Medcity Overseas ${location} supports students with study abroad counselling, course and university selection, application assistance, admission guidance, student visa support and pre-departure guidance based on the student's academic profile and overseas education goals. IELTS, OET and German classes are available at Medcity International Academy.`,
+        `Medcity Study Abroad ${location} supports students with study abroad counselling, course and university selection, application assistance, admission guidance, student visa support and pre-departure guidance based on the student's academic profile and overseas education goals. IELTS, OET and German classes are available at Medcity International Academy.`,
     },
 
     {
       question:
-        `Which countries can students apply to through Medcity Overseas ${location}?`,
+        `Which countries can students apply to through Medcity Study Abroad ${location}?`,
 
       answer:
-        `Students visiting Medcity Overseas ${location} can explore study opportunities in ${destinationText}. Suitable destinations, universities and courses are recommended according to academic qualifications, career plans, budget and admission eligibility.`,
+        `Students visiting Medcity Study Abroad ${location} can explore study opportunities in ${destinationText}. Suitable destinations, universities and courses are recommended according to academic qualifications, career plans, budget and admission eligibility.`,
     },
 
     {
       question:
-        `Does Medcity Overseas ${location} provide student visa assistance?`,
+        `Does Medcity Study Abroad ${location} provide student visa assistance?`,
 
       answer:
-        `Yes. Medcity Overseas ${location} provides student visa guidance for eligible students, including support with visa documentation, application requirements, financial documentation guidance and preparation for the visa process of the selected study destination.`,
+        `Yes. Medcity Study Abroad ${location} provides student visa guidance for eligible students, including support with visa documentation, application requirements, financial documentation guidance and preparation for the visa process of the selected study destination.`,
     },
 
     {
       question:
-        `Can Medcity Overseas ${location} help me choose the right university and course?`,
+        `Can Medcity Study Abroad ${location} help me choose the right university and course?`,
 
       answer:
         `Yes. The counsellors at ${branchName} help students compare suitable universities, courses, entry requirements, tuition considerations and study destinations. The guidance is based on the student's academic background, interests and long-term career goals.`,
@@ -299,7 +299,7 @@ function buildBranchFaqs(center) {
 
     {
       question:
-        `How can I contact Medcity Overseas ${location}?`,
+        `How can I contact Medcity Study Abroad ${location}?`,
 
       answer:
         `You can visit ${branchName} at ${center?.address || `${location}, ${state}`}.${phone ? ` You can also call ${phone}` : ""}${center?.email ? ` or email ${center.email}` : ""} to enquire about study abroad counselling, university applications and student visa guidance.`,
@@ -367,7 +367,7 @@ const rawCenters = [
       "Study Abroad Consultants in Thiruvalla",
 
     seoDescription:
-      "Visit Medcity Overseas Thiruvalla KSRTC for study abroad counselling, university applications, course selection and student visa guidance.",
+      "Visit Medcity Study Abroad Thiruvalla KSRTC for study abroad counselling, university applications, course selection and student visa guidance.",
 
     image:
       thiruvallaKsrtcImage,
@@ -408,7 +408,7 @@ const rawCenters = [
       "Study Abroad Consultants in Kottayam",
 
     seoDescription:
-      "Visit Medcity Overseas Kottayam for expert study abroad counselling, university and course selection, overseas applications and student visa guidance.",
+      "Visit Medcity Study Abroad Kottayam for expert study abroad counselling, university and course selection, overseas applications and student visa guidance.",
 
     image:
       kottayamImage,
@@ -449,7 +449,7 @@ const rawCenters = [
       "Study Abroad Consultants in Kollam",
 
     seoDescription:
-      "Connect with Medcity Overseas Kollam for expert study abroad counselling, international university applications, course selection and student visa guidance.",
+      "Connect with Medcity Study Abroad Kollam for expert study abroad counselling, international university applications, course selection and student visa guidance.",
 
     image:
       kollamImage,
@@ -491,7 +491,7 @@ const rawCenters = [
       "Study Abroad Consultants in Kannur",
 
     seoDescription:
-      "Visit Medcity Overseas Kannur for expert study abroad counselling, university admissions, course selection and student visa guidance.",
+      "Visit Medcity Study Abroad Kannur for expert study abroad counselling, university admissions, course selection and student visa guidance.",
 
     image:
       kannurImage,
@@ -533,7 +533,7 @@ const rawCenters = [
       "Study Abroad Consultants in Kochi",
 
     seoDescription:
-      "Visit Medcity Overseas Kochi for expert study abroad counselling, overseas university admissions, course selection, applications and student visa guidance.",
+      "Visit Medcity Study Abroad Kochi for expert study abroad counselling, overseas university admissions, course selection, applications and student visa guidance.",
 
     image:
       kochiImage,
@@ -577,7 +577,7 @@ const rawCenters = [
       "Study Abroad Consultants in Trivandrum",
 
     seoDescription:
-      "Visit Medcity Overseas Trivandrum for expert overseas education counselling, university applications, course selection and student visa guidance.",
+      "Visit Medcity Study Abroad Trivandrum for expert overseas education counselling, university applications, course selection and student visa guidance.",
 
     image:
       tvmImage,
@@ -619,7 +619,7 @@ const rawCenters = [
       "Study Abroad Consultants in Kanjikuzhi",
 
     seoDescription:
-      "Visit Medcity Overseas Kanjikuzhi for expert study abroad counselling, overseas university applications, course guidance and student visa support.",
+      "Visit Medcity Study Abroad Kanjikuzhi for expert study abroad counselling, overseas university applications, course guidance and student visa support.",
 
     image:
       kanjikuzhyImage,
@@ -660,7 +660,7 @@ const rawCenters = [
       "Study Abroad Consultants in Thrissur",
 
     seoDescription:
-      "Visit Medcity Overseas Thrissur for expert study abroad counselling, university admissions, course selection, applications and student visa guidance.",
+      "Visit Medcity Study Abroad Thrissur for expert study abroad counselling, university admissions, course selection, applications and student visa guidance.",
 
     image:
       thrissurImage,
@@ -702,7 +702,7 @@ const rawCenters = [
       "Study Abroad Consultants in Pala",
 
     seoDescription:
-      "Visit Medcity Overseas Pala for expert study abroad counselling, overseas university admissions, course selection and student visa support.",
+      "Visit Medcity Study Abroad Pala for expert study abroad counselling, overseas university admissions, course selection and student visa support.",
 
     image:
       palaImage,
@@ -744,7 +744,7 @@ const rawCenters = [
       "Study Abroad Consultants in Mavelikkara",
 
     seoDescription:
-      "Visit Medcity Overseas Mavelikkara for expert study abroad counselling, overseas university applications, course selection and student visa guidance.",
+      "Visit Medcity Study Abroad Mavelikkara for expert study abroad counselling, overseas university applications, course selection and student visa guidance.",
 
     image:
       mavelikkaraImage,
@@ -783,7 +783,7 @@ const rawCenters = [
       "Study Abroad Consultants in Mangalore",
 
     seoDescription:
-      "Visit Medcity Overseas Mangalore for expert study abroad counselling, international university applications, course selection and student visa guidance.",
+      "Visit Medcity Study Abroad Mangalore for expert study abroad counselling, international university applications, course selection and student visa guidance.",
 
     image:
       mangaloreImage,
@@ -828,7 +828,7 @@ const rawCenters = [
       "Chandrima Thiruvalla Study Abroad Consultants",
 
     seoDescription:
-      "Visit Medcity Overseas Chandrima branch in Thiruvalla for expert study abroad counselling, university applications, course selection and student visa guidance.",
+      "Visit Medcity Study Abroad Chandrima branch in Thiruvalla for expert study abroad counselling, university applications, course selection and student visa guidance.",
 
     image:
       thiruvallaChandrimaImage,
@@ -869,7 +869,7 @@ const rawCenters = [
       "Study Abroad Consultants in Thodupuzha",
 
     seoDescription:
-      "Visit Medcity Overseas Thodupuzha for expert study abroad counselling, overseas university applications, course selection and student visa guidance.",
+      "Visit Medcity Study Abroad Thodupuzha for expert study abroad counselling, overseas university applications, course selection and student visa guidance.",
 
     image:
       thodupuzhaImage,
@@ -911,7 +911,7 @@ const rawCenters = [
       "Study Abroad Consultants in Kattappana",
 
     seoDescription:
-      "Visit Medcity Overseas Kattappana for expert study abroad counselling, overseas education guidance, university applications and student visa support.",
+      "Visit Medcity Study Abroad Kattappana for expert study abroad counselling, overseas education guidance, university applications and student visa support.",
 
     image:
       kattappanaImage,
@@ -956,7 +956,7 @@ const rawCenters = [
       "Study Abroad Consultants in Calicut",
 
     seoDescription:
-      "Visit Medcity Overseas Calicut for expert study abroad counselling, university admissions, course selection, overseas applications and student visa guidance.",
+      "Visit Medcity Study Abroad Calicut for expert study abroad counselling, university admissions, course selection, overseas applications and student visa guidance.",
 
     image:
       calicutImage,
@@ -997,7 +997,7 @@ const rawCenters = [
       "Study Abroad Consultants in Muvattupuzha",
 
     seoDescription:
-      "Visit Medcity Overseas Muvattupuzha for expert study abroad counselling, overseas university applications, course selection and student visa guidance.",
+      "Visit Medcity Study Abroad Muvattupuzha for expert study abroad counselling, overseas university applications, course selection and student visa guidance.",
 
     image:
       muvattupuzhaImage,
@@ -1039,7 +1039,7 @@ const rawCenters = [
       "Study Abroad Consultants in Kothamangalam",
 
     seoDescription:
-      "Visit Medcity Overseas Kothamangalam for expert study abroad counselling, overseas university applications, course selection and student visa support.",
+      "Visit Medcity Study Abroad Kothamangalam for expert study abroad counselling, overseas university applications, course selection and student visa support.",
 
     image:
       kothamangalamImage,
@@ -1081,7 +1081,7 @@ const rawCenters = [
       "Study Abroad Consultants in Pala - Branch 2",
 
     seoDescription:
-      "Visit Medcity Overseas Pala Branch 2 for expert study abroad counselling, overseas university applications, course selection and student visa guidance.",
+      "Visit Medcity Study Abroad Pala Branch 2 for expert study abroad counselling, overseas university applications, course selection and student visa guidance.",
 
     image:
       pala2Image,

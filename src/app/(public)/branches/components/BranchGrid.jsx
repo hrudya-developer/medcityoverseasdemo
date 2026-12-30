@@ -7,7 +7,7 @@ export default function BranchGrid({
     <div
       id="branch-grid"
       role="list"
-      aria-label="Medcity Overseas study abroad branches"
+      aria-label="Medcity Study Abroad branches"
       className="mx-auto mt-10 grid w-full max-w-7xl grid-cols-1 gap-5 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-3 lg:px-8 xl:gap-6"
     >
       {centers.map(

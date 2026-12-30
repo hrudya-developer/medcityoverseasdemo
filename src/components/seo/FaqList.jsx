@@ -1,5 +1,5 @@
 
-import { ChevronDown, MessageCircleQuestion, Sparkles } from "lucide-react";
+import { ChevronDown, MessageCircleQuestion } from "lucide-react";
 
 import { faqsWithPageSeo } from "@/lib/pageSeo";
 import {
@@ -147,9 +147,6 @@ export default async function FaqList({
 
                     <div className="relative flex flex-col items-center gap-4 text-center sm:flex-row sm:text-left">
 
-                        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-white/10 text-white sm:h-14 sm:w-14">
-                            <Sparkles size={22} />
-                        </div>
 
                         <div className="flex-1">
                             <h3 className="text-base font-bold text-white sm:text-lg">

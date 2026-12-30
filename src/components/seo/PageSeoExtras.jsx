@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-import { ChevronRight, Sparkles } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 
 import { currentPagePath, getPageSeo, SITE_URL } from "@/lib/pageSeo";
 import { templateOutputsFaqSchema } from "@/lib/faqSchemaPaths";
@@ -60,7 +60,6 @@ export default async function PageSeoExtras() {
                 {seo.summary && (
                     <div className="rounded-2xl border border-secondary/20 bg-gradient-to-br from-secondary/[0.07] to-primary/[0.05] p-6">
                         <p className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-[0.14em] text-secondary">
-                            <Sparkles size={15} aria-hidden="true" />
                             In short
                         </p>
                         <div className="mt-2 space-y-3 text-[1.05rem] leading-8 text-slate-800">

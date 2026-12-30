@@ -58,7 +58,7 @@ export default function GermanLanguageInstituteKeralaPage() {
             <PageSchema
                 path={PATH}
                 type="Article"
-                name={`${TITLE} | Medcity Overseas`}
+                name={`${TITLE} | Medcity Study Abroad`}
                 headline={HEADLINE}
                 description={DESCRIPTION}
                 dateModified={UPDATED}

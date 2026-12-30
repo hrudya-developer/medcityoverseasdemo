@@ -6,7 +6,6 @@ import Link from "next/link";
 import {
     ArrowRight,
     Plane,
-    Sparkles,
 } from "lucide-react";
 
 import {
@@ -94,7 +93,7 @@ const HeroContent = () => {
   id="about-page-heading"
   className="mt-4 max-w-3xl font-nunito text-3xl font-extrabold leading-[1.08] tracking-[-0.04em] text-darkPrimary sm:text-4xl lg:text-5xl"
 >
-  About Medcity Overseas:{" "} <br />
+  About Medcity Study Abroad:{" "} <br />
   <span className="bg-gradient-to-r from-primary via-[#d72d62] to-secondary bg-clip-text text-transparent">
     Study Abroad Consultants in Kerala
   </span>
@@ -110,7 +109,7 @@ const HeroContent = () => {
             </div>
 
             <p className="mt-4 max-w-2xl text-sm leading-6 text-slate-600 sm:text-[15px] sm:leading-7 lg:text-base">
-  Medcity Overseas is a study abroad consultancy in Kerala. Our
+  Medcity Study Abroad is a study abroad consultancy in Kerala. Our
   consultants help students pursue higher education at universities
   worldwide, with personalised guidance for course and
   university selection, admissions, scholarships, language preparation,
@@ -191,7 +190,7 @@ const HeroVisual = () => {
                 >
                     <Image
                         src={`/assets/about-medcity-study-abroad-student.webp`}
-                        alt="Student exploring international education opportunities with Medcity Overseas"
+                        alt="Student exploring international education opportunities with Medcity Study Abroad"
                         fill
                         priority
                         sizes="
@@ -213,10 +212,6 @@ const HeroVisual = () => {
                         <div
                             className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/15 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.14em] text-white backdrop-blur-md"
                         >
-                            <Sparkles
-                                aria-hidden="true"
-                                className="h-3.5 w-3.5 text-logoYellow"
-                            />
 
                             Your global journey starts here
                         </div>

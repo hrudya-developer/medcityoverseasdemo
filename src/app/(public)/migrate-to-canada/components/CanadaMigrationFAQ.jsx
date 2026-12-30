@@ -4,7 +4,6 @@ import { useState } from "react";
 import {
   ChevronDown,
   HelpCircle,
-  Sparkles,
 } from "lucide-react";
 
 import { canadaFaqs as faqs } from "../canadaFaqData";
@@ -110,18 +109,6 @@ export default function StudyInCanadaFAQ() {
                     className="flex w-full items-center justify-between gap-5 px-5 py-5 text-left sm:px-6 sm:py-6"
                   >
                     <span className="flex min-w-0 items-start gap-4">
-                      <span
-                        className={`mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl transition-all duration-300 ${
-                          isOpen
-                            ? "bg-primary text-white shadow-[0_8px_20px_rgba(192,31,83,0.22)]"
-                            : "bg-primary/10 text-primary"
-                        }`}
-                      >
-                        <Sparkles
-                          size={18}
-                          aria-hidden="true"
-                        />
-                      </span>
 
                       <span
                         className={`text-base font-extrabold leading-7 transition-colors sm:text-lg ${

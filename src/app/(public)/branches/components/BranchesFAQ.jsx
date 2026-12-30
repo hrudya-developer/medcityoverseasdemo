@@ -60,7 +60,7 @@ export default function BranchesFAQ() {
           </h2>
 
           <p className="mx-auto mt-5 max-w-2xl text-base leading-8 text-slate-600 sm:text-lg">
-            Find answers about Medcity Overseas
+            Find answers about Medcity Study Abroad
             branch locations, study abroad
             counselling, university applications,
             student visa guidance and language
@@ -215,7 +215,7 @@ export default function BranchesFAQ() {
 
     <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-white/75 sm:text-base sm:leading-8">
       Explore our branch directory to find a
-      Medcity Overseas study abroad counselling
+      Medcity Study Abroad counselling
       center near you. Get guidance for university
       applications, course selection and student
       visas. Language classes are available at

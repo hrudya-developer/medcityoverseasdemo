@@ -605,7 +605,7 @@ export function guideSummaryText(guide, summary) {
 
     if (summary?.total) {
         sentences.push(
-            `Medcity Overseas lists ${courseCount(summary)} for ${guide.subjectPhrase} in ${country.fullName}, at ${plural(summary.universities.length, "university", "universities")}.`
+            `Medcity Study Abroad lists ${courseCount(summary)} for ${guide.subjectPhrase} in ${country.fullName}, at ${plural(summary.universities.length, "university", "universities")}.`
         );
 
         if (summary.intakes.length) {
@@ -616,7 +616,7 @@ export function guideSummaryText(guide, summary) {
             sentences.push(`${mostOften("IELTS requirement", summary.ielts, 2)}.`);
         }
     } else {
-        sentences.push(`Medcity Overseas helps Indian students apply for ${guide.subjectPhrase} in ${country.fullName}.`);
+        sentences.push(`Medcity Study Abroad helps Indian students apply for ${guide.subjectPhrase} in ${country.fullName}.`);
     }
 
     sentences.push(`Once you hold an offer, you apply for ${visaPhrase(country)}.`);
@@ -665,7 +665,7 @@ export function guideFaqs(guide, summary) {
 
     faqs.push({
         question: `How do I apply for ${topic} from Kerala?`,
-        answer: `Shortlist courses, check their entry and English requirements, and apply before the intake deadline. Once you hold an offer, you apply for ${visaPhrase(country)}. Medcity Overseas counsellors help with the applications and the visa file; universities decide admissions and the immigration authorities decide visas.`,
+        answer: `Shortlist courses, check their entry and English requirements, and apply before the intake deadline. Once you hold an offer, you apply for ${visaPhrase(country)}. Medcity Study Abroad counsellors help with the applications and the visa file; universities decide admissions and the immigration authorities decide visas.`,
     });
 
     return faqs;

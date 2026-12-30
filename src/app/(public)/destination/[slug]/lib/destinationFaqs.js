@@ -41,8 +41,8 @@ export function createDestinationFaqs(countryName) {
       answer: `Visa requirements depend on the student's nationality, duration of study and immigration rules of ${countryName}. Applicants should verify current requirements through the relevant official immigration or embassy website before applying.`,
     },
     {
-      question: `How can Medcity Overseas help me study in ${countryName}?`,
-      answer: `Medcity Overseas can help students understand available study options, shortlist suitable universities and courses, review general eligibility, prepare applications and understand the overall study abroad process for ${countryName}.`,
+      question: `How can Medcity Study Abroad help me study in ${countryName}?`,
+      answer: `Medcity Study Abroad can help students understand available study options, shortlist suitable universities and courses, review general eligibility, prepare applications and understand the overall study abroad process for ${countryName}.`,
     },
   ];
 }

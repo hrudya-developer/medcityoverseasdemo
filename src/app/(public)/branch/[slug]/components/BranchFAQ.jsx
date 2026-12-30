@@ -174,7 +174,7 @@ import {
               Find answers to common
               questions about studying
               abroad and getting support
-              from Medcity Overseas{" "}
+              from Medcity Study Abroad{" "}
               {location}.
             </p>
           </div>

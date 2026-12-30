@@ -1,6 +1,5 @@
 import {
     Quote,
-    Sparkles,
 } from "lucide-react";
 
 const TestimonialHeader = () => {
@@ -9,7 +8,6 @@ const TestimonialHeader = () => {
             <div
                 className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-white/80 px-4 py-2 text-xs font-bold uppercase tracking-[0.16em] text-primary shadow-sm backdrop-blur-md"
             >
-                <Sparkles className="h-4 w-4" />
 
                 Our Students, Their Success
                 Stories

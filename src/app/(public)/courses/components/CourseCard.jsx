@@ -8,7 +8,6 @@ import {
   GraduationCap,
   MapPin,
   School,
-  Sparkles,
 } from "lucide-react";
 
 import {
@@ -263,10 +262,6 @@ export default function CourseCard({
             text-primary
           "
         >
-          <Sparkles
-            aria-hidden="true"
-            size={13}
-          />
 
           Study Program
         </span>

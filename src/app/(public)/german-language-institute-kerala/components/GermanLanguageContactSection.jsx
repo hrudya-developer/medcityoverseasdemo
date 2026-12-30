@@ -32,7 +32,7 @@ export default function GermanLanguageContactSection() {
                             href={CONTACT_WHATSAPP}
                             target="_blank"
                             rel="noopener noreferrer"
-                            aria-label={`Message Medcity Overseas on WhatsApp at ${CONTACT_PHONE_DISPLAY}`}
+                            aria-label={`Message Medcity Study Abroad on WhatsApp at ${CONTACT_PHONE_DISPLAY}`}
                             className="inline-flex h-14 min-h-14 items-center justify-center gap-2.5 rounded-2xl bg-logoYellow px-4 text-sm font-extrabold text-darkPrimary shadow-lg transition hover:-translate-y-0.5 hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-logoYellow focus-visible:ring-offset-2 focus-visible:ring-offset-secondary sm:px-5"
                         >
                             <MessageCircle size={18} aria-hidden="true" />
@@ -40,7 +40,7 @@ export default function GermanLanguageContactSection() {
                         </a>
                         <a
                             href={`tel:${CONTACT_PHONE}`}
-                            aria-label={`Call Medcity Overseas at ${CONTACT_PHONE_DISPLAY}`}
+                            aria-label={`Call Medcity Study Abroad at ${CONTACT_PHONE_DISPLAY}`}
                             className="inline-flex h-14 min-h-14 items-center justify-center gap-2.5 rounded-2xl border border-white/25 bg-white/10 px-4 text-sm font-extrabold text-white transition hover:-translate-y-0.5 hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-secondary sm:px-5"
                         >
                             <Phone size={18} aria-hidden="true" />

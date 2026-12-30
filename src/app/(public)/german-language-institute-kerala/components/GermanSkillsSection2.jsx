@@ -5,7 +5,6 @@ import {
   BookOpen,
   PenLine,
   ArrowUpRight,
-  Sparkles,
   Languages,
 } from "lucide-react";
 
@@ -133,9 +132,6 @@ export default function GermanSkillsSection() {
             <div className="pointer-events-none absolute -right-8 top-28 h-48 w-48 rounded-full border border-white/10" />
 
             <div className="relative">
-              <div className="mb-10 flex h-12 w-12 items-center justify-center rounded-2xl bg-white text-secondary">
-                <Sparkles size={22} />
-              </div>
 
               <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#d3e1ee]">
                 Four essential skills

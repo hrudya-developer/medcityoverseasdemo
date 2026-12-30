@@ -87,7 +87,7 @@ function describe(facts) {
         facts.level && `Level: ${facts.level}.`,
         facts.duration && `Duration: ${facts.duration}.`,
         facts.intakes && `Intakes: ${facts.intakes}.`,
-        "Entry requirements, English test scores and application help from Medcity Overseas.",
+        "Entry requirements, English test scores and application help from Medcity Study Abroad.",
     ].filter(Boolean);
 
     return parts.join(" ").slice(0, 300);
@@ -97,9 +97,9 @@ function describe(facts) {
 function metaDescription(facts) {
     const where = [facts.location, facts.country].filter(Boolean).join(", ");
     const endings = [
-        "Entry requirements and application help from Medcity Overseas.",
-        "Entry requirements and help from Medcity Overseas.",
-        "Apply with Medcity Overseas.",
+        "Entry requirements and application help from Medcity Study Abroad.",
+        "Entry requirements and help from Medcity Study Abroad.",
+        "Apply with Medcity Study Abroad.",
     ];
     let text = `${facts.name} at ${facts.university}${where ? ` (${where})` : ""}.`;
 
@@ -138,7 +138,7 @@ async function pageGenerateMetadata({ params }) {
 
     if (!loaded) {
         return {
-            title: { absolute: "Course not found | Medcity Overseas" },
+            title: { absolute: "Course not found | Medcity Study Abroad" },
             robots: { index: false, follow: true },
         };
     }
@@ -150,14 +150,14 @@ async function pageGenerateMetadata({ params }) {
     const image = imageUrl(loaded.universityImagePath, loaded.course.image || loaded.course.logo);
 
     return {
-        title: { absolute: `${title} | Medcity Overseas` },
+        title: { absolute: `${title} | Medcity Study Abroad` },
         description,
         alternates: { canonical: `/courses/${loaded.slug}` },
         openGraph: {
             type: "website",
             locale: "en_IN",
             url,
-            siteName: "Medcity Overseas",
+            siteName: "Medcity Study Abroad",
             title,
             description,
             images: [{ url: image, alt: `${facts.university}` }],

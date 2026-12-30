@@ -6,7 +6,6 @@ import {
     ArrowUpRight,
     CheckCircle2,
     HandHelping,
-    Sparkles,
 } from "lucide-react";
 
 const getServiceName = (service) =>
@@ -90,10 +89,6 @@ export default function AddOnServiceCard({
                 >
                     {featured ? (
                         <>
-                            <Sparkles
-                                aria-hidden="true"
-                                className="size-3.5 text-primary"
-                            />
 
                             Featured Service
                         </>

@@ -171,17 +171,17 @@ export const DEFAULT_OG_IMAGE = {
     url: "/og-images/default.webp",
     width: 1200,
     height: 630,
-    alt: "Medcity Overseas study abroad consultants in Kerala",
+    alt: "Medcity Study Abroad consultants in Kerala",
 };
 
-const BRAND_SUFFIX = /\s*\|\s*Medcity Overseas\s*$/i;
+const BRAND_SUFFIX = /\s*\|\s*Medcity Study Abroad\s*$/i;
 
 /*
  * Fixes every page gets, with or without admin edits:
  * - A page that sets openGraph without images replaces the layout's
  *   share image (metadata merges shallowly), so the default is put back.
  * - A plain string title that already ends in the brand would get the
- *   layout's "%s | Medcity Overseas" template a second time.
+ *   layout's "%s | Medcity Study Abroad" template a second time.
  */
 function withSiteDefaults(metadata) {
     const next = { ...metadata };
@@ -216,7 +216,7 @@ export async function applySeoOverrides(metadata) {
     const next = { ...base };
 
     if (seo.metaTitle) {
-        next.title = { absolute: `${seo.metaTitle.replace(BRAND_SUFFIX, "")} | Medcity Overseas` };
+        next.title = { absolute: `${seo.metaTitle.replace(BRAND_SUFFIX, "")} | Medcity Study Abroad` };
     }
 
     if (seo.metaDescription) {

@@ -1,4 +1,3 @@
-import { Sparkles } from "lucide-react";
 
 import CounsellingButton from "../CounsellingButton";
 
@@ -19,14 +18,6 @@ const CounsellingCard = () => {
                 <div
                     className="flex items-center gap-3 text-center sm:text-left"
                 >
-                    <div
-                        className="hidden h-10 w-10 shrink-0 items-center justify-center rounded-2xl border border-logoYellow/20 bg-logoYellow/10 text-logoYellow sm:flex"
-                    >
-                        <Sparkles
-                            aria-hidden="true"
-                            className="h-5 w-5"
-                        />
-                    </div>
 
                     <div>
                         <h3

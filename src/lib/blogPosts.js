@@ -14,7 +14,7 @@ import { imagePath } from "@/lib/legacy/util";
  */
 
 export const SITE_URL = "https://medcityoverseas.com";
-export const DEFAULT_AUTHOR = "Medcity Overseas Editorial Team";
+export const DEFAULT_AUTHOR = "Medcity Study Abroad Editorial Team";
 
 export function blogImageUrl(value) {
     const image = String(value ?? "").trim();

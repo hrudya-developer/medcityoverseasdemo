@@ -1,6 +1,5 @@
 import {
     ArrowRight,
-    Sparkles,
 } from "lucide-react";
 
 import Link from "next/link";
@@ -72,10 +71,6 @@ const ContactCard = ({
                     <div
                         className="inline-flex items-center gap-2 rounded-full border border-black/10 bg-black/10 px-3 py-1.5 text-[11px] font-bold text-black backdrop-blur-md"
                     >
-                        <Sparkles
-                            aria-hidden="true"
-                            className="h-3.5 w-3.5"
-                        />
 
                         Expert support
                     </div>

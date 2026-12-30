@@ -108,7 +108,7 @@ export async function generateMetadata() {
         path: PATH,
         title: TITLE,
         description: DESCRIPTION,
-        imageAlt: "Study abroad for nurses from Kerala with Medcity Overseas",
+        imageAlt: "Study abroad for nurses from Kerala with Medcity Study Abroad",
     });
 }
 
@@ -151,7 +151,7 @@ export default async function StudyAbroadForNursesPage() {
                 path={PATH}
                 type="Article"
                 headline={TITLE}
-                name={`${TITLE} | Medcity Overseas`}
+                name={`${TITLE} | Medcity Study Abroad`}
                 description={DESCRIPTION}
                 dateModified={UPDATED}
                 image="/og-images/default.webp"
@@ -236,7 +236,7 @@ export default async function StudyAbroadForNursesPage() {
 
             <div className="space-y-14 py-12 sm:py-14">
                 <QuickAnswer updated={UPDATED}>
-                    Nurses from Kerala have three kinds of route abroad: study (an MSc or a nursing degree), training (nursing Ausbildung in Germany) and registration (joining the nursing register in the UK, Ireland, Germany, Australia, New Zealand or Malta). Each country&apos;s regulator sets its own steps and language level. Medcity Overseas guides applications to study routes such as the UK MSc nursing route and nursing Ausbildung.
+                    Nurses from Kerala have three kinds of route abroad: study (an MSc or a nursing degree), training (nursing Ausbildung in Germany) and registration (joining the nursing register in the UK, Ireland, Germany, Australia, New Zealand or Malta). Each country&apos;s regulator sets its own steps and language level. Medcity Study Abroad guides applications to study routes such as the UK MSc nursing route and nursing Ausbildung.
                 </QuickAnswer>
 
                 <QuestionAnswer
@@ -372,7 +372,7 @@ export default async function StudyAbroadForNursesPage() {
                 {/* Content */}
                 <div className="min-w-0 flex-1">
                     <p className="text-base leading-8 text-slate-700 sm:text-[17px] sm:leading-8">
-                        Registering as a nurse in another country is decided by that country&apos;s regulator, listed in the table above; follow its own published steps. Medcity Overseas guides applications to study routes, such as the MSc on our{" "}
+                        Registering as a nurse in another country is decided by that country&apos;s regulator, listed in the table above; follow its own published steps. Medcity Study Abroad guides applications to study routes, such as the MSc on our{" "}
                         <TextLink href="/placement-assistance-nursing">
                             UK nursing pathway
                         </TextLink>

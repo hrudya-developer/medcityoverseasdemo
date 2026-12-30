@@ -13,7 +13,6 @@ import {
   Phone,
   RefreshCw,
   ShieldCheck,
-  Sparkles,
   UserRound,
 } from "lucide-react";
 
@@ -139,7 +138,6 @@ function QuickAnswer({ text }) {
       className="mb-10 rounded-2xl border border-secondary/20 bg-gradient-to-br from-secondary/[0.07] to-primary/[0.05] p-5 sm:p-6"
     >
       <p className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-[0.14em] text-secondary">
-        <Sparkles size={15} aria-hidden="true" />
         Quick answer
       </p>
       <div className="mt-2 space-y-3 text-[1.05rem] leading-8 text-slate-800">
@@ -269,7 +267,7 @@ function AuthorCard({ post }) {
           </p>
         )}
         <p className="mt-2 text-sm leading-6 text-slate-600">
-          Medcity Overseas has guided students from Kerala to universities abroad since 2012. Rules on visas,
+          Medcity Study Abroad has guided students from Kerala to universities abroad since 2012. Rules on visas,
           fees and admissions change often: always check the official source linked in the article, or ask
           our counsellors before you apply.
         </p>
@@ -359,7 +357,6 @@ export default function BlogArticle({ post, related, replacementBody = null, sou
 
             <div className="mt-6 max-w-4xl">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-primary/10 px-3 py-1 text-xs font-extrabold uppercase tracking-[0.14em] text-primary">
-                <Sparkles size={13} aria-hidden="true" />
                 Study abroad guide
               </span>
 

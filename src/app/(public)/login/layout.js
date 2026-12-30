@@ -8,7 +8,7 @@ import { DEFAULT_OG_IMAGE } from "@/lib/pageSeo";
 export const metadata = {
     title: "Student Login",
     description:
-        "Sign in to your Medcity Overseas student account with a one-time code to track course applications and your wishlist.",
+        "Sign in to your Medcity Study Abroad student account with a one-time code to track course applications and your wishlist.",
     alternates: {
         canonical: "/login",
     },
@@ -17,10 +17,10 @@ export const metadata = {
     openGraph: {
         type: "website",
         locale: "en_IN",
-        siteName: "Medcity Overseas",
-        title: "Student Login | Medcity Overseas",
+        siteName: "Medcity Study Abroad",
+        title: "Student Login | Medcity Study Abroad",
         description:
-            "Sign in to your Medcity Overseas student account with a one-time code to track course applications and your wishlist.",
+            "Sign in to your Medcity Study Abroad student account with a one-time code to track course applications and your wishlist.",
         url: "/login",
         images: [DEFAULT_OG_IMAGE],
     },

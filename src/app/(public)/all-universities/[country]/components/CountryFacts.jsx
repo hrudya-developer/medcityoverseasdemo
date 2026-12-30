@@ -32,7 +32,7 @@ export default function CountryFacts({ countryName, countrySlug, facts, faqs }) 
                     Studying in {countryName}: key facts
                 </h2>
                 <p className="mt-3 max-w-3xl leading-7 text-slate-600">
-                    Medcity Overseas lists {facts.universities} {facts.universities === 1 ? "university" : "universities"} in {countryName}
+                    Medcity Study Abroad lists {facts.universities} {facts.universities === 1 ? "university" : "universities"} in {countryName}
                     {facts.courses > 0 ? ` offering ${facts.courses.toLocaleString("en-IN")} courses` : ""}
                     {facts.levels.length > 0
                         ? `, mainly at ${facts.levels.slice(0, 3).map((level) => level.name).join(", ")} level`

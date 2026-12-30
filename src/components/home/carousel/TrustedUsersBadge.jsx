@@ -4,7 +4,6 @@
 import {
     ArrowUpRight,
     ShieldCheck,
-    Sparkles,
 } from "lucide-react";
 
 const TrustedUsersBadge = () => {
@@ -62,10 +61,6 @@ const TrustedUsersBadge = () => {
                     </p>
                 </div>
 
-                <Sparkles className="
-                    absolute right-2 top-2 size-4
-                    text-logoYellow animate-pulse
-                " />
             </div>
 
             {/* Text content */}

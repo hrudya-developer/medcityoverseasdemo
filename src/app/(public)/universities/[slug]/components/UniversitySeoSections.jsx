@@ -48,7 +48,7 @@ export function universityFaqs(universityName, countryName, facts) {
     if (facts?.courses > 0) {
         faqs.push({
             question: `What courses can I study at ${universityName}?`,
-            answer: `Medcity Overseas lists ${facts.courses} ${
+            answer: `Medcity Study Abroad lists ${facts.courses} ${
                 facts.courses === 1 ? "course" : "courses"
             } at ${universityName}${
                 facts.areas.length
@@ -87,8 +87,8 @@ export function universityFaqs(universityName, countryName, facts) {
     }
 
     faqs.push({
-        question: `How can Medcity Overseas help me apply to ${universityName}?`,
-        answer: `Medcity Overseas counsellors help you choose a course at ${universityName}, check your eligibility, prepare your documents and application, and guide you through the offer, student visa and pre-departure steps. Call or WhatsApp +91 90729 82555 to talk to a counsellor.`,
+        question: `How can Medcity Study Abroad help me apply to ${universityName}?`,
+        answer: `Medcity Study Abroad counsellors help you choose a course at ${universityName}, check your eligibility, prepare your documents and application, and guide you through the offer, student visa and pre-departure steps. Call or WhatsApp +91 90729 82555 to talk to a counsellor.`,
     });
 
     return faqs;
@@ -104,7 +104,7 @@ export function UniversityInShort({
 
     return (
         <QuickAnswer updated={updated} className="py-8">
-            {`${universityName}${where ? `, in ${where},` : ""} is listed on Medcity Overseas. ${
+            {`${universityName}${where ? `, in ${where},` : ""} is listed on Medcity Study Abroad. ${
                 facts?.courses > 0
                     ? `We list ${facts.courses} ${
                           facts.courses === 1 ? "course" : "courses"
@@ -206,7 +206,7 @@ export function UniversityGuide({
             icon: "location",
         },
         {
-            label: "Courses listed on Medcity Overseas",
+            label: "Courses listed on Medcity Study Abroad",
             value: facts ? String(facts.courses ?? 0) : NOT_RECORDED,
             icon: "courses",
         },
@@ -282,7 +282,7 @@ export function UniversityGuide({
                     </h2>
 
                     <p className="mt-3 max-w-3xl text-sm leading-7 text-slate-600 sm:text-base">
-                        From the courses Medcity Overseas lists at{" "}
+                        From the courses Medcity Study Abroad lists at{" "}
                         {universityName}. Each course page has its own
                         requirements and fees.
                     </p>
@@ -371,7 +371,7 @@ export function UniversityGuide({
             <QuestionAnswer
                 eyebrow="Applying" className="mb-0"
                 question={`How do you apply to ${universityName} from India?`}
-                answer={`To apply to ${universityName} from India, choose a course on this page and check its entry requirements, English test scores and intake. Prepare your academic certificates, passport, test results and statement of purpose, then apply with Medcity Overseas, which guides you through the offer, student visa and pre-departure steps.`}
+                answer={`To apply to ${universityName} from India, choose a course on this page and check its entry requirements, English test scores and intake. Prepare your academic certificates, passport, test results and statement of purpose, then apply with Medcity Study Abroad, which guides you through the offer, student visa and pre-departure steps.`}
             />
 
             {/* Links */}

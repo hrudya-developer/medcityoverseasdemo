@@ -2,7 +2,7 @@ export const offices = [
     {
         id: 1,
         type: "Head Office",
-        name: "Medcity International Academy",
+        name: "Medcity Study Abroad",
         address:
             "Chettipeedika, Kannur, Kerala, India, 670004",
         locality: "Kannur",
@@ -15,7 +15,7 @@ export const offices = [
     {
         id: 2,
         type: "Corporate Office",
-        name: "Medcity International Academy",
+        name: "Medcity Study Abroad",
         address:
             "Civil Line Rd, Chembumukku, Vazhakkala, Ernakulam, Kochi, Kerala 682021",
         locality: "Kochi",
@@ -23,6 +23,6 @@ export const offices = [
         postalCode: "682021",
         phone: "+91 90729 82555",
         phoneLink: "+919072982555",
-        email: "medcitykochi@miak.in",
+        email: "info@mioc.in",
     },
 ];

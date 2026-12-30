@@ -29,7 +29,7 @@ const PAGE_TITLE =
     "Study Abroad Community Stories and Updates";
 
 const PAGE_DESCRIPTION =
-    "Explore student stories, study abroad opportunities, international education updates and community announcements from Medcity Overseas.";
+    "Explore student stories, study abroad opportunities, international education updates and community announcements from Medcity Study Abroad.";
 
 const pageMetadata = {
     title: PAGE_TITLE,
@@ -41,7 +41,7 @@ const pageMetadata = {
         "study abroad opportunities",
         "overseas education updates",
         "student community posts",
-        "Medcity Overseas community",
+        "Medcity Study Abroad community",
     ],
 
     alternates: {
@@ -52,18 +52,18 @@ const pageMetadata = {
         type: "website",
         locale: "en_IN",
         url: PAGE_PATH,
-        siteName: "Medcity Overseas",
+        siteName: "Medcity Study Abroad",
         title:
-            "Study Abroad Community Stories and Updates | Medcity Overseas",
+            "Study Abroad Community Stories and Updates | Medcity Study Abroad",
         description:
-            "Read student stories, overseas education updates, study opportunities and announcements from the Medcity Overseas community.",
+            "Read student stories, overseas education updates, study opportunities and announcements from the Medcity Study Abroad community.",
         images: [
             {
                 url: OG_IMAGE_PATH,
                 width: 1200,
                 height: 630,
                 alt:
-                    "Study abroad community stories and updates from Medcity Overseas",
+                    "Study abroad community stories and updates from Medcity Study Abroad",
             },
         ],
     },
@@ -71,7 +71,7 @@ const pageMetadata = {
     twitter: {
         card: "summary_large_image",
         title:
-            "Study Abroad Community Stories | Medcity Overseas",
+            "Study Abroad Community Stories | Medcity Study Abroad",
         description:
             "Explore student experiences, international education updates and study abroad opportunities.",
         images: [OG_IMAGE_PATH],
@@ -137,7 +137,7 @@ export default async function CommunityPostsPage() {
             <PageSchema
                 path={PAGE_PATH}
                 type="CollectionPage"
-                name={`${PAGE_TITLE} | Medcity Overseas`}
+                name={`${PAGE_TITLE} | Medcity Study Abroad`}
                 description={PAGE_DESCRIPTION}
                 dateModified={dateModified}
                 image={OG_IMAGE_PATH}
@@ -158,16 +158,16 @@ export default async function CommunityPostsPage() {
                 intro={
                     <QuickAnswer updated={dateModified} className="py-10">
                         {total > 0
-                            ? `The Medcity Overseas study abroad community has ${total} ${total === 1 ? "post" : "posts"} from students: announcements, opportunities and updates on their journeys abroad, newest first. Read them below, or book a counselling session to start your own study abroad plan.`
-                            : "Community posts from Medcity Overseas students share announcements, opportunities and updates on their journeys abroad. Book a counselling session to start your own study abroad plan."}
+                            ? `The Medcity Study Abroad community has ${total} ${total === 1 ? "post" : "posts"} from students: announcements, opportunities and updates on their journeys abroad, newest first. Read them below, or book a counselling session to start your own study abroad plan.`
+                            : "Community posts from Medcity Study Abroad students share announcements, opportunities and updates on their journeys abroad. Book a counselling session to start your own study abroad plan."}
                     </QuickAnswer>
                 }
                 beforeFaq={
                     <QuestionAnswer
                         className="pb-12"
                         eyebrow="About the community"
-                        question="What are Medcity Overseas community posts?"
-                        answer="Community posts are short updates shared by students in the Medcity Overseas community. They include announcements, study abroad opportunities and news from students about their applications, visas and life abroad. Posts are personal experiences, so check official sources and talk to a counsellor before you make decisions based on them."
+                        question="What are Medcity Study Abroad community posts?"
+                        answer="Community posts are short updates shared by students in the Medcity Study Abroad community. They include announcements, study abroad opportunities and news from students about their applications, visas and life abroad. Posts are personal experiences, so check official sources and talk to a counsellor before you make decisions based on them."
                         points={[
                             "Announcements and opportunities",
                             "Student updates on applications and visas",
@@ -190,7 +190,7 @@ export default async function CommunityPostsPage() {
                             </Link>{" "}
                             or{" "}
                             <Link href="/contact-us" className="font-bold text-primary hover:underline">
-                                contact Medcity Overseas
+                                contact Medcity Study Abroad
                             </Link>{" "}
                             to book a counselling session.
                         </p>

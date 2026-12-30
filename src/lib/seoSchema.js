@@ -6,7 +6,7 @@
  */
 
 export const SITE_URL = "https://medcityoverseas.com";
-export const SITE_NAME = "Medcity Overseas";
+export const SITE_NAME = "Medcity Study Abroad";
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
 
@@ -63,7 +63,7 @@ export function organizationNode() {
         "@id": ORG_ID,
         name: SITE_NAME,
         legalName: "Medcity International Overseas Corporation",
-        alternateName: "Medcity Study Abroad",
+        alternateName: ["Medcity Overseas", "Medcity Overseas Corporation"],
         url: SITE_URL,
         logo: {
             "@type": "ImageObject",

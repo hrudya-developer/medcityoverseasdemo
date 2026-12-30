@@ -10,14 +10,14 @@ export const dynamic = "force-dynamic";
 
 /*
  * llms.txt: a plain-text guide to the site for AI assistants and answer
- * engines. The fixed part describes Medcity Overseas; the lists of
+ * engines. The fixed part describes Medcity Study Abroad; the lists of
  * destinations, programmes, guides and branches come from the database
  * and branch data, so they stay current on their own.
  */
 
-const INTRO = `# Medcity Overseas (Medcity Study Abroad)
+const INTRO = `# Medcity Study Abroad (Medcity Study Abroad)
 
-> Medcity International Overseas Corporation is a study-abroad consultancy headquartered in Kannur, Kerala, India, operating since 2012 under the Medcity Study Abroad and Medcity Overseas brands. It helps students from Kerala and across India choose a course and university abroad and guides them through admissions, student visas, funding and pre-departure, for destinations including Germany, the United Kingdom, Ireland, Australia, Canada and New Zealand.
+> Medcity International Overseas Corporation is a study-abroad consultancy headquartered in Kannur, Kerala, India, operating since 2012 under the Medcity Study Abroad and Medcity Study Abroad brands. It helps students from Kerala and across India choose a course and university abroad and guides them through admissions, student visas, funding and pre-departure, for destinations including Germany, the United Kingdom, Ireland, Australia, Canada and New Zealand.
 
 ## About
 

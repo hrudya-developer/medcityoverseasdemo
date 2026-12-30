@@ -12,7 +12,6 @@ import {
     Landmark,
     MapPin,
     Network,
-    Sparkles,
     UserRound,
     UsersRound,
 } from "lucide-react";

@@ -76,7 +76,7 @@ export async function generateMetadata() {
         path: PATH,
         title: TITLE,
         description: DESCRIPTION,
-        imageAlt: "MSc Nursing in the UK with Medcity Overseas",
+        imageAlt: "MSc Nursing in the UK with Medcity Study Abroad",
     });
 }
 
@@ -128,7 +128,7 @@ export default async function MscNursingUkPage() {
                 path={PATH}
                 type="Article"
                 headline={TITLE}
-                name={`${TITLE} | Medcity Overseas`}
+                name={`${TITLE} | Medcity Study Abroad`}
                 description={DESCRIPTION}
                 dateModified={UPDATED}
                 image="/og-images/default.webp"
@@ -139,7 +139,7 @@ export default async function MscNursingUkPage() {
                               {
                                   "@type": "ItemList",
                                   "@id": `https://medcityoverseas.com${PATH}#courses`,
-                                  name: "MSc Nursing courses in the UK listed by Medcity Overseas",
+                                  name: "MSc Nursing courses in the UK listed by Medcity Study Abroad",
                                   numberOfItems: courses.length,
                                   itemListElement: courses.slice(0, 30).map((course, index) => ({
                                       "@type": "ListItem",
@@ -1090,7 +1090,7 @@ export default async function MscNursingUkPage() {
 
 </GuideSection>
 
-<GuideSection title="How Medcity Overseas helps" className="mt-15!">
+<GuideSection title="How Medcity Study Abroad helps" className="mt-15!">
     <div className="space-y-7 mt-5!">
 
         {/* Intro */}

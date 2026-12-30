@@ -104,9 +104,9 @@ const FAQS = [
             "Early, and usually after or alongside your course application. The Irish government scholarship asks for a conditional or final offer when you apply, and its 2026 call closed on 12 March 2026. Chevening asks you to apply to three UK courses. GREAT deadlines vary by university, so check each one.",
     },
     {
-        question: "Does Medcity Overseas give scholarships?",
+        question: "Does Medcity Study Abroad give scholarships?",
         answer:
-            "No. Scholarships are given by universities, governments and foundations. Medcity Overseas helps you find schemes you may be eligible for, check the official criteria and prepare your course and scholarship applications. We never promise that you will receive one.",
+            "No. Scholarships are given by universities, governments and foundations. Medcity Study Abroad helps you find schemes you may be eligible for, check the official criteria and prepare your course and scholarship applications. We never promise that you will receive one.",
     },
 ];
 
@@ -116,7 +116,7 @@ export async function generateMetadata() {
         title: TITLE,
         description: DESCRIPTION,
         image: "/og-images/universities.webp",
-        imageAlt: "Scholarships for Indian students abroad with Medcity Overseas",
+        imageAlt: "Scholarships for Indian students abroad with Medcity Study Abroad",
     });
 }
 
@@ -130,7 +130,7 @@ export default async function ScholarshipsPage() {
                 path={PATH}
                 type="Article"
                 headline={TITLE}
-                name={`${TITLE} | Medcity Overseas`}
+                name={`${TITLE} | Medcity Study Abroad`}
                 description={DESCRIPTION}
                 dateModified={UPDATED}
                 image="/og-images/universities.webp"
@@ -150,7 +150,7 @@ export default async function ScholarshipsPage() {
 
             <div className="space-y-14 py-12 sm:py-14">
                 <QuickAnswer updated={UPDATED}>
-                    Indian students can apply for university scholarships, government scholarships such as Chevening (UK), GREAT (UK) and the Government of Ireland International Education Scholarship, and external awards found through the DAAD database for Germany. Most need an offer or a course application first, and few cover every cost. Medcity Overseas helps you find schemes and apply; it does not award them.
+                    Indian students can apply for university scholarships, government scholarships such as Chevening (UK), GREAT (UK) and the Government of Ireland International Education Scholarship, and external awards found through the DAAD database for Germany. Most need an offer or a course application first, and few cover every cost. Medcity Study Abroad helps you find schemes and apply; it does not award them.
                 </QuickAnswer>
 
                 <QuestionAnswer

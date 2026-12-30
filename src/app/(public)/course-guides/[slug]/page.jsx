@@ -88,7 +88,7 @@ export async function generateMetadata({ params }) {
         path: guidePath(guide),
         title: guideHeading(guide),
         description: guide.description,
-        imageAlt: `${guide.subject} in ${country.fullName} with Medcity Overseas`,
+        imageAlt: `${guide.subject} in ${country.fullName} with Medcity Study Abroad`,
     });
 
     // Thin, or unknown because the database could not be read: keep it
@@ -135,7 +135,7 @@ export default async function CourseGuidePage({ params }) {
                 path={path}
                 type="Article"
                 headline={title}
-                name={`${title} | Medcity Overseas`}
+                name={`${title} | Medcity Study Abroad`}
                 description={guide.description}
                 dateModified={UPDATED}
                 image="/og-images/default.webp"
@@ -146,7 +146,7 @@ export default async function CourseGuidePage({ params }) {
                               {
                                   "@type": "ItemList",
                                   "@id": `${pageUrl(path)}#courses`,
-                                  name: `${guide.subject} courses in ${country.fullName} listed by Medcity Overseas`,
+                                  name: `${guide.subject} courses in ${country.fullName} listed by Medcity Study Abroad`,
                                   numberOfItems: listItems.length,
                                   itemListElement: listItems,
                               },
@@ -318,7 +318,7 @@ export default async function CourseGuidePage({ params }) {
                         ...(countryGuide ? [{ href: countryGuide, title: `Study in ${country.fullName}`, text: `Our full country guide for ${country.fullName}.` }] : []),
                         { href: "/student-visa-guidance", title: "Student visa guidance", text: "How we prepare visa files for each country." },
                         { href: "/popular-courses", title: "Popular courses", text: "Course areas students from Kerala choose most." },
-                        { href: "/contact-us", title: "Contact us", text: "Book a counselling session with Medcity Overseas." },
+                        { href: "/contact-us", title: "Contact us", text: "Book a counselling session with Medcity Study Abroad." },
                     ]}
                 />
 

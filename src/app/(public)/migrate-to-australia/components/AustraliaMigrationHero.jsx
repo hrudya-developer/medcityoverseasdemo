@@ -9,7 +9,6 @@ import {
     CheckCircle2,
     MapPinned,
     Plane,
-    Sparkles,
 } from "lucide-react";
 
 const highlights = [
@@ -68,10 +67,6 @@ function HeroContent() {
             <div
                 className="inline-flex items-center gap-2 rounded-full border border-primary/15 bg-white/85 px-4 py-2 text-[10px] font-black uppercase tracking-[0.16em] text-primary shadow-[0_8px_25px_rgba(99,26,51,0.08)] backdrop-blur-xl sm:text-xs"
             >
-                <Sparkles
-                    size={14}
-                    aria-hidden="true"
-                />
 
                 Live. Work. Build Your Future.
             </div>

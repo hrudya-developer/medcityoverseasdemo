@@ -10,7 +10,6 @@ import {
   Plane,
   Search,
   ShieldCheck,
-  Sparkles,
 } from "lucide-react";
 
 export default function UniversitiesHero() {
@@ -89,7 +88,6 @@ export default function UniversitiesHero() {
               Your Global Education Journey
             </span>
 
-            <Sparkles size={14} className="text-[#d5a42b]" />
           </div>
 
           {/* HEADING */}

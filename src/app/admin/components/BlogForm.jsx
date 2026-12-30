@@ -125,7 +125,7 @@ function GooglePreview({ form }) {
                 {SITE} › blog-details › {form.slug || "post-address"}
             </p>
             <p className="mt-0.5 line-clamp-2 text-[17px] leading-snug text-[#1a0dab]">
-                {title.length > 60 ? `${title.slice(0, 58)}…` : title} | Medcity Overseas
+                {title.length > 60 ? `${title.slice(0, 58)}…` : title} | Medcity Study Abroad
             </p>
             <p className="mt-0.5 line-clamp-3 text-xs leading-relaxed text-slate-600">
                 {description.length > 160 ? `${description.slice(0, 157)}…` : description}

@@ -3,7 +3,6 @@ import Link from "next/link";
 import {
     ArrowRight,
     Quote,
-    Sparkles,
     Star,
 } from "lucide-react";
 
@@ -187,10 +186,6 @@ export default function TestimonialsHero({
                             sm:text-xs
                         "
                     >
-                        <Sparkles
-                            className="size-3.5"
-                            aria-hidden="true"
-                        />
 
                         Real Student Voices
                     </div>
@@ -239,7 +234,7 @@ export default function TestimonialsHero({
                         Read genuine student testimonials and
                         success stories that inspire study abroad
                         journeys, from students supported
-                        by Medcity Overseas through admissions,
+                        by Medcity Study Abroad through admissions,
                         course selection, visa guidance and
                         overseas education support.
                     </p>
@@ -499,7 +494,7 @@ export default function TestimonialsHero({
                                             text-logoYellow
                                         "
                                     >
-                                        Medcity Overseas
+                                        Medcity Study Abroad
                                     </p>
 
                                     <p

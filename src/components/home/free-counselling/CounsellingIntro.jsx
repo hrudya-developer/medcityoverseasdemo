@@ -4,7 +4,6 @@ import {
     CheckCircle2,
     Headphones,
     ShieldCheck,
-    Sparkles,
 } from "lucide-react";
 
 const benefits = [
@@ -106,10 +105,6 @@ const CounsellingIntro = () => {
                     <div
                         className="rounded-2xl border border-white/15 bg-white/10 p-4 backdrop-blur-md"
                     >
-                        <Sparkles
-                            aria-hidden="true"
-                            className="h-5 w-5 text-logoYellow"
-                        />
 
                         <p className="mt-3 text-sm font-bold text-white">
                             Free consultation

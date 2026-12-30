@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useRouter } from "next/navigation";
-import { GraduationCap, Headphones, Plane, Sparkles } from "lucide-react";
+import { GraduationCap, Headphones, Plane } from "lucide-react";
 
 export default function CoursesHero() {
   const router = useRouter();
@@ -149,9 +149,6 @@ function HeroImage() {
     </div>
 
     {/* Small decorative sparkle */}
-    <div className="courses-sparkle absolute right-[10%] top-[12%] z-20 flex size-9 items-center justify-center rounded-full bg-[#fff3c4] text-[#b88619] shadow-md sm:size-10">
-        <Sparkles size={18} />
-    </div>
 
 </div>
 

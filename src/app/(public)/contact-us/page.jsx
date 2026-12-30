@@ -29,10 +29,10 @@ const OG_IMAGE_URL = `${SITE_URL}${OG_IMAGE_PATH}`;
 const PAGE_TITLE = "Contact Study Abroad Consultants in Kerala";
 
 const PAGE_DESCRIPTION =
-    "Contact Medcity Overseas on +91 90729 82555, also on WhatsApp, for study abroad counselling, admissions, scholarships and student visa guidance.";
+    "Contact Medcity Study Abroad on +91 90729 82555, also on WhatsApp, for study abroad counselling, admissions, scholarships and student visa guidance.";
 
 const BUSINESS_PHONE = "+91-9072982555";
-const BUSINESS_EMAIL = "medcitykochi@miak.in";
+const BUSINESS_EMAIL = "info@mioc.in";
 
 const SOCIAL_PROFILES = [
     "https://www.instagram.com/medcitystudyabroad",
@@ -44,10 +44,10 @@ const SOCIAL_PROFILES = [
 const pageMetadata = {
     /*
      * Your root layout title template appends:
-     * | Medcity Overseas
+     * | Medcity Study Abroad
      *
      * Final title:
-     * Contact Study Abroad Consultants in Kerala | Medcity Overseas
+     * Contact Study Abroad Consultants in Kerala | Medcity Study Abroad
      */
     title: PAGE_TITLE,
 
@@ -61,16 +61,16 @@ const pageMetadata = {
         type: "website",
         locale: "en_IN",
         url: PAGE_PATH,
-        siteName: "Medcity Overseas",
-        title: `${PAGE_TITLE} | Medcity Overseas`,
+        siteName: "Medcity Study Abroad",
+        title: `${PAGE_TITLE} | Medcity Study Abroad`,
         description:
-            "Speak with Medcity Overseas counsellors for personalised guidance on courses, international universities, admissions, scholarships and student visas.",
+            "Speak with Medcity Study Abroad counsellors for personalised guidance on courses, international universities, admissions, scholarships and student visas.",
         images: [
             {
                 url: OG_IMAGE_PATH,
                 width: 1200,
                 height: 630,
-                alt: "Contact Medcity Overseas study abroad consultants in Kerala",
+                alt: "Contact Medcity Study Abroad consultants in Kerala",
                 type: "image/webp",
             },
         ],
@@ -78,7 +78,7 @@ const pageMetadata = {
 
     twitter: {
         card: "summary_large_image",
-        title: `${PAGE_TITLE} | Medcity Overseas`,
+        title: `${PAGE_TITLE} | Medcity Study Abroad`,
         description:
             "Get expert support with course selection, overseas university applications, scholarships and student visa guidance.",
         images: [OG_IMAGE_PATH],
@@ -106,7 +106,7 @@ const contactPageSchema = {
             "@type": "ContactPage",
             "@id": `${PAGE_URL}/#webpage`,
             url: PAGE_URL,
-            name: `${PAGE_TITLE} | Medcity Overseas`,
+            name: `${PAGE_TITLE} | Medcity Study Abroad`,
             description: PAGE_DESCRIPTION,
             image: {
                 "@type": "ImageObject",
@@ -162,7 +162,7 @@ const contactPageSchema = {
         {
             "@type": "ItemList",
             "@id": `${PAGE_URL}/#contact-options`,
-            name: "Medcity Overseas Contact Options",
+            name: "Medcity Study Abroad Contact Options",
             numberOfItems: 2,
             itemListOrder: "https://schema.org/ItemListOrderUnordered",
 
@@ -232,7 +232,7 @@ export default async function ContactUsPage() {
                 <ContactHero />
 
                 <QuickAnswer updated={TEMPLATE_UPDATED} className="py-10">
-                    {`Call or WhatsApp Medcity Overseas on +91 90729 82555, or email info@mioc.in, to talk to a study abroad counsellor. The head office is in ${offices[0].locality} and the corporate office in ${offices[1].locality}, and you can also visit any Medcity branch across Kerala and Mangalore. Book a session with the form below and a counsellor will get back to you.`}
+                    {`Call or WhatsApp Medcity Study Abroad on +91 90729 82555, or email info@mioc.in, to talk to a study abroad counsellor. The head office is in ${offices[0].locality} and the corporate office in ${offices[1].locality}, and you can also visit any Medcity branch across Kerala and Mangalore. Book a session with the form below and a counsellor will get back to you.`}
                 </QuickAnswer>
 
                 <section
@@ -250,7 +250,7 @@ export default async function ContactUsPage() {
                         id="contact-information-heading"
                         className="sr-only"
                     >
-                        Contact Medcity Overseas
+                        Contact Medcity Study Abroad
                     </h2>
 
                     <ContactInfo />
@@ -264,7 +264,7 @@ export default async function ContactUsPage() {
                         id="contact-branches-heading"
                         className="sr-only"
                     >
-                        Find a Medcity Overseas branch near you
+                        Find a Medcity Study Abroad branch near you
                     </h2>
 
                     <OurBranches />
@@ -288,7 +288,7 @@ export default async function ContactUsPage() {
                     className="py-12"
                     eyebrow="Before you call"
                     question="What should you have ready for your first counselling session?"
-                    answer="Keep your mark sheets, passport and any English or German test results to hand, and think about the countries, courses and budget you have in mind. With these, a Medcity Overseas counsellor can check your eligibility, suggest suitable courses and universities and explain the application and student visa steps in one session."
+                    answer="Keep your mark sheets, passport and any English or German test results to hand, and think about the countries, courses and budget you have in mind. With these, a Medcity Study Abroad counsellor can check your eligibility, suggest suitable courses and universities and explain the application and student visa steps in one session."
                     points={[
                         "Mark sheets and certificates",
                         "Passport, if you have one",
@@ -314,7 +314,7 @@ export default async function ContactUsPage() {
                     </Link>{" "}
                     before your session, or read{" "}
                     <Link href="/about-us" className="font-bold text-primary hover:underline">
-                        about Medcity Overseas
+                        about Medcity Study Abroad
                     </Link>
                     .
                 </p>
