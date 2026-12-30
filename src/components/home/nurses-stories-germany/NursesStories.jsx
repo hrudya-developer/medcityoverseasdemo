@@ -9,7 +9,7 @@ export default function NursesStories() {
       aria-labelledby="nurses-stories-title"
       className="relative overflow-hidden px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20"
     >
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-7xl" data-aos="fade-up">
         <div className="grid overflow-hidden rounded-[28px] shadow-[0_30px_90px_rgba(4,44,63,0.16)] lg:grid-cols-2 lg:rounded-[36px]">
 
           {/* LEFT CONTENT */}
@@ -80,7 +80,7 @@ export default function NursesStories() {
                 <div>
                   <div className="flex items-center gap-2">
                     <span className="text-lg font-extrabold text-white">
-                      4.9/5
+                      4.8/5
                     </span>
                     <span className="rounded-full bg-[#e9bd79]/15 px-2 py-1 text-[9px] font-bold tracking-wider text-[#f3ce91]">
                       EXCELLENT
