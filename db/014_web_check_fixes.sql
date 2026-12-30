@@ -24,13 +24,15 @@ SET summary = REPLACE(summary, 'is rated 4.3 by 4,000+ students', 'is rated 4.8 
 WHERE path = '/contact-us'
   AND summary LIKE '%is rated 4.3 by 4,000+ students%';
 
--- /destinations: letters that were saved as question marks.
+-- /destinations: letters that were saved as question marks. The table
+-- uses the latin1 character set, which has no A-macron or S-comma, so
+-- the plain English spellings are used.
 UPDATE tb_destinations
-SET language = REPLACE(language, 'M?ORI', 'MĀORI')
+SET language = REPLACE(language, 'M?ORI', 'MAORI')
 WHERE language LIKE '%M?ORI%';
 
 UPDATE tb_destinations
-SET capital = REPLACE(capital, 'CHI?IN?U', 'CHIȘINĂU')
+SET capital = REPLACE(capital, 'CHI?IN?U', 'CHISINAU')
 WHERE capital LIKE '%CHI?IN?U%';
 
 -- Dubai: English is widely used alongside Arabic.

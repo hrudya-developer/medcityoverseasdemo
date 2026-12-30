@@ -43,10 +43,6 @@ const heroSlides = [
 export default function Carousel() {
     const sectionRef = useRef(null);
     const activeSlideRef = useRef(0);
-    const scrollGestureLockedRef = useRef(false);
-    const scrollUnlockTimerRef = useRef(null);
-    const touchStartYRef = useRef(null);
-    const touchHandledRef = useRef(false);
     const [activeSlide, setActiveSlide] = useState(0);
     const [prefersReducedMotion, setPrefersReducedMotion] =
         useState(false);
@@ -65,89 +61,112 @@ export default function Carousel() {
         return () => media.removeEventListener("change", update);
     }, []);
 
-    // Use one wheel gesture or swipe per slide. At the final slide, native
-    // downward scrolling continues into the next page section.
+    // One wheel gesture or swipe moves one slide. The hero only takes over
+    // scrolling while it sits fully at the top of the window; anywhere else
+    // the page scrolls normally. Past the first or last slide the gesture
+    // scrolls the page, except for the tail of the same gesture that just
+    // changed slide (trackpad momentum), which is held back so one flick
+    // does not change a slide and then fling the page down.
     useEffect(() => {
         const section = sectionRef.current;
         if (!section) return;
 
-        const unlockAfterGesture = () => {
-            window.clearTimeout(scrollUnlockTimerRef.current);
-            scrollUnlockTimerRef.current = window.setTimeout(() => {
-                scrollGestureLockedRef.current = false;
-                touchHandledRef.current = false;
-            }, 650);
+        const SLIDE_LOCK_MS = 650;
+        const NEW_GESTURE_GAP_MS = 180;
+
+        let lockedUntil = 0;
+        let lastWheelAt = 0;
+        let lastWheelSize = 0;
+        let heldGesture = false;
+        let touchStartY = null;
+        let touchMovedSlide = false;
+
+        const heroAtTop = () =>
+            section.getBoundingClientRect().top >= -2;
+
+        const canMove = (direction) => {
+            const next = activeSlideRef.current + direction;
+            return next >= 0 && next < heroSlides.length;
         };
 
-        const advanceSlide = (direction) => {
-            const nextSlide = activeSlideRef.current + direction;
-            if (nextSlide < 0 || nextSlide >= heroSlides.length) {
-                return false;
-            }
-
-            activeSlideRef.current = nextSlide;
-            setActiveSlide(nextSlide);
-            return true;
+        const move = (direction) => {
+            activeSlideRef.current += direction;
+            setActiveSlide(activeSlideRef.current);
+            lockedUntil = performance.now() + SLIDE_LOCK_MS;
         };
 
         const handleWheel = (event) => {
             if (event.ctrlKey || event.deltaY === 0) return;
 
-            if (scrollGestureLockedRef.current) {
+            const now = performance.now();
+            const size = Math.abs(event.deltaY);
+            // A pause, or a sudden jump in speed, starts a new gesture;
+            // anything else is the same swipe still running (momentum).
+            const newGesture =
+                now - lastWheelAt > NEW_GESTURE_GAP_MS ||
+                size > lastWheelSize * 2 + 4;
+            lastWheelAt = now;
+            lastWheelSize = size;
+
+            if (newGesture) heldGesture = false;
+
+            if (!heroAtTop()) return;
+
+            if (now < lockedUntil || heldGesture) {
                 event.preventDefault();
-                unlockAfterGesture();
                 return;
             }
 
             const direction = event.deltaY > 0 ? 1 : -1;
-            if (!advanceSlide(direction)) return;
+            if (!canMove(direction)) return;
 
             event.preventDefault();
-            scrollGestureLockedRef.current = true;
-            unlockAfterGesture();
+            heldGesture = true;
+            move(direction);
         };
 
         const handleTouchStart = (event) => {
-            touchStartYRef.current =
+            touchStartY =
                 event.touches.length === 1
                     ? event.touches[0].clientY
                     : null;
-            touchHandledRef.current = false;
+            touchMovedSlide = false;
         };
 
         const handleTouchMove = (event) => {
-            if (event.touches.length !== 1 || touchStartYRef.current === null) {
-                return;
-            }
+            if (event.touches.length !== 1 || touchStartY === null) return;
 
-            if (scrollGestureLockedRef.current) {
+            // A swipe that already changed slide keeps the page still
+            // until the finger lifts.
+            if (touchMovedSlide) {
                 event.preventDefault();
-                unlockAfterGesture();
                 return;
             }
 
-            const delta =
-                touchStartYRef.current - event.touches[0].clientY;
+            if (!heroAtTop()) return;
+
+            const delta = touchStartY - event.touches[0].clientY;
             if (Math.abs(delta) < 8) return;
 
             const direction = delta > 0 ? 1 : -1;
-            const nextSlide = activeSlideRef.current + direction;
-            if (nextSlide < 0 || nextSlide >= heroSlides.length) return;
+            if (!canMove(direction)) return;
 
-            // Stop page movement while this swipe is being interpreted.
             event.preventDefault();
 
-            if (Math.abs(delta) < 42 || touchHandledRef.current) return;
+            if (
+                Math.abs(delta) < 42 ||
+                performance.now() < lockedUntil
+            ) {
+                return;
+            }
 
-            touchHandledRef.current = true;
-            scrollGestureLockedRef.current = true;
-            activeSlideRef.current = nextSlide;
-            setActiveSlide(nextSlide);
-            unlockAfterGesture();
+            touchMovedSlide = true;
+            move(direction);
         };
 
         const handleTouchEnd = () => {
-            touchStartYRef.current = null;
+            touchStartY = null;
+            touchMovedSlide = false;
         };
 
         section.addEventListener("wheel", handleWheel, { passive: false });
@@ -165,7 +184,6 @@ export default function Carousel() {
         });
 
         return () => {
-            window.clearTimeout(scrollUnlockTimerRef.current);
             section.removeEventListener("wheel", handleWheel);
             section.removeEventListener("touchstart", handleTouchStart);
             section.removeEventListener("touchmove", handleTouchMove);
