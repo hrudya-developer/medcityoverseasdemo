@@ -17,6 +17,13 @@ SET summary = REPLACE(REPLACE(summary,
 WHERE path = '/'
   AND (summary LIKE '%across South India%' OR summary LIKE '%25+ study destinations%');
 
+-- Contact page "In short" box: the rating is 4.8 from 15,000+ reviews
+-- (as the top of the page shows), not 4.3 from 4,000+ students.
+UPDATE web_page_seo
+SET summary = REPLACE(summary, 'is rated 4.3 by 4,000+ students', 'is rated 4.8 from 15,000+ reviews')
+WHERE path = '/contact-us'
+  AND summary LIKE '%is rated 4.3 by 4,000+ students%';
+
 -- /destinations: letters that were saved as question marks.
 UPDATE tb_destinations
 SET language = REPLACE(language, 'M?ORI', 'MĀORI')

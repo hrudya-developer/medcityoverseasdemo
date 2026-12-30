@@ -323,7 +323,7 @@ const HeroVisual = () => {
                     </p>
 
                     <p className="text-[8px] text-slate-500">
-                        Rated by 4,000+ students
+                        15,000+ reviews
                     </p>
                 </div>
 
