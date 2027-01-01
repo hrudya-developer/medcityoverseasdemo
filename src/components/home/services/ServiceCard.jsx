@@ -12,6 +12,7 @@ export default function ServiceCard({
 }) {
     const {
         id,
+        href: serviceHref,
         title,
         actionLabel,
         description,
@@ -48,9 +49,10 @@ export default function ServiceCard({
     };
 
     const href =
-        isUniversityService
+        serviceHref ||
+        (isUniversityService
             ? "/universities"
-            : SERVICE_LINKS[normalizedId] ?? "/contact-us";
+            : SERVICE_LINKS[normalizedId] ?? "/contact-us");
 
     const actionEyebrow =
         href === "/contact-us" ? "Get help" : "Explore";

@@ -16,6 +16,9 @@ const VideoModal = ({
   onClose,
 }) => {
   const videoRef = useRef(null);
+  const youtubeEmbedUrl = video?.youtubeId
+    ? `https://www.youtube-nocookie.com/embed/${encodeURIComponent(video.youtubeId)}?autoplay=1&playsinline=1&rel=0`
+    : null;
 
   useEffect(() => {
     if (!video) return;
@@ -127,36 +130,49 @@ const VideoModal = ({
         />
       </button>
 
-      <video
-        ref={videoRef}
-        key={video.videoUrl}
-        src={video.videoUrl}
-        poster={video.poster}
-        controls
-        muted
-        playsInline
-        preload="metadata"
-        controlsList="nodownload"
-        className="h-full max-h-[100dvh] w-full max-w-[560px] bg-black object-contain"
-        onLoadedMetadata={(
-          event
-        ) => {
-          const player =
-            event.currentTarget;
+      {youtubeEmbedUrl ? (
+        <iframe
+          key={video.youtubeId}
+          src={youtubeEmbedUrl}
+          title={video.title || "Pre-departure video"}
+          allow="autoplay; encrypted-media; picture-in-picture"
+          allowFullScreen
+          referrerPolicy="strict-origin-when-cross-origin"
+          className="border-0 bg-black"
+          style={{
+            width: "min(100vw, 56.25dvh, 560px)",
+            height: "min(100dvh, 177.78vw, 995.56px)",
+          }}
+        />
+      ) : (
+        <video
+          ref={videoRef}
+          key={video.videoUrl}
+          src={video.videoUrl}
+          poster={video.poster}
+          controls
+          muted
+          playsInline
+          preload="metadata"
+          controlsList="nodownload"
+          className="h-full max-h-[100dvh] w-full max-w-[560px] bg-black object-contain"
+          onLoadedMetadata={(event) => {
+            const player = event.currentTarget;
 
-          player.muted = true;
-          player.defaultMuted = true;
-        }}
-        onError={(event) => {
-          console.error(
-            "Video playback failed:",
-            video.videoUrl,
-            event.currentTarget.error
-          );
-        }}
-      >
-        Your browser does not support video playback.
-      </video>
+            player.muted = true;
+            player.defaultMuted = true;
+          }}
+          onError={(event) => {
+            console.error(
+              "Video playback failed:",
+              video.videoUrl,
+              event.currentTarget.error
+            );
+          }}
+        >
+          Your browser does not support video playback.
+        </video>
+      )}
     </div>,
     document.body
   );

@@ -29,6 +29,7 @@ export const services = [
     },
     {
         id: "study-abroad-scholarships",
+        href: "/scholarships-for-indian-students",
         number: "02",
         title: "Scholarships",
         actionLabel: "Scholarships",
@@ -50,6 +51,7 @@ export const services = [
     },
     {
         id: "student-visa-guidance",
+        href: "/student-visa-guidance",
         number: "03",
         title: "Visa Guidance",
         actionLabel: "Visa Guidance",

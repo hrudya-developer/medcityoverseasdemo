@@ -1,13 +1,16 @@
 "use client";
 
+import Image from "next/image";
 import { Play } from "lucide-react";
 
 import cn from "@/lib/cn";
+import styles from "./VideoCard.module.css";
 
 const VideoCard = ({
   position,
   video,
   dragOffset,
+  slideDirection,
   onOpen,
   onImageError,
 }) => {
@@ -40,6 +43,7 @@ const VideoCard = ({
   return (
     <article
       className={cn(`
+        ${styles.card}
         absolute top-1/2
         overflow-hidden
         rounded-[26px]
@@ -53,6 +57,13 @@ const VideoCard = ({
             : "z-20 border border-white/15 opacity-70"
         }
       `)}
+      data-slide-direction={
+        slideDirection > 0
+          ? "next"
+          : slideDirection < 0
+            ? "previous"
+            : "initial"
+      }
       style={{
         left,
 
@@ -87,6 +98,7 @@ const VideoCard = ({
     >
       <button
         type="button"
+        data-carousel-control
         onClick={handlePlay}
         aria-label={`Play ${
           video.title ||
@@ -95,22 +107,31 @@ const VideoCard = ({
         className="group relative block h-full w-full overflow-hidden rounded-[25px] bg-black text-left"
       >
         {/* Static poster: no preview video */}
-        <img
+        <Image
           src={video.poster}
           alt={`${
             video.title ||
             "Departure"
           } video`}
-          draggable="false"
+          fill
           loading="lazy"
-          decoding="async"
+          fetchPriority={isCenter ? "high" : "auto"}
+          unoptimized
           onError={(event) =>
             onImageError?.(
               event,
               video.placeholder
             )
           }
-          className="absolute inset-0 h-full w-full object-cover"
+          onLoad={(event) => {
+            if (event.currentTarget.naturalWidth < 320) {
+              onImageError?.(
+                event,
+                video.placeholder
+              );
+            }
+          }}
+          className="object-cover"
         />
 
         <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/10" />

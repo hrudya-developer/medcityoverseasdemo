@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 
 import {
   ChevronLeft,
@@ -10,18 +10,21 @@ import {
 import VideoCard from "./VideoCard";
 
 import cn from "@/lib/cn";
+import { DRAG_THRESHOLD } from "./utils/videoUtils";
 
 const VideoCarousel = ({
   videos,
   controller,
-  previewVideoRef,
   onOpen,
   onImageError,
-  onPreviewError,
 }) => {
+  const [slideDirection, setSlideDirection] =
+    useState(0);
+
   const {
     activeIndex,
     dragOffset,
+    dragOffsetRef,
     visibleCards,
     goToIndex,
     goToPrevious,
@@ -44,6 +47,35 @@ const VideoCarousel = ({
       stopAutoplay();
     };
   }, [stopAutoplay]);
+
+  const handlePrevious = () => {
+    setSlideDirection(-1);
+    goToPrevious();
+  };
+
+  const handleNext = () => {
+    setSlideDirection(1);
+    goToNext();
+  };
+
+  const handleGoToIndex = (index) => {
+    const forwardDistance =
+      ((index - activeIndex) % videos.length +
+        videos.length) %
+      videos.length;
+    const backwardDistance =
+      forwardDistance - videos.length;
+
+    setSlideDirection(
+      forwardDistance === 0
+        ? 0
+        : forwardDistance <=
+            Math.abs(backwardDistance)
+          ? 1
+          : -1
+    );
+    goToIndex(index);
+  };
 
   const handlePointerDown = (
     event
@@ -88,6 +120,14 @@ const VideoCarousel = ({
       event.pointerId
     );
 
+    if (dragOffsetRef.current > DRAG_THRESHOLD) {
+      setSlideDirection(-1);
+    } else if (
+      dragOffsetRef.current < -DRAG_THRESHOLD
+    ) {
+      setSlideDirection(1);
+    }
+
     handleDragEnd();
   };
 
@@ -128,6 +168,7 @@ const VideoCarousel = ({
     key={`${card.position}-${card.video.id}-${card.videoIndex}`}
     {...card}
     dragOffset={dragOffset}
+    slideDirection={slideDirection}
     onOpen={onOpen}
     onImageError={onImageError}
   />
@@ -138,9 +179,7 @@ const VideoCarousel = ({
             <button
               type="button"
               data-carousel-control
-              onClick={
-                goToPrevious
-              }
+              onClick={handlePrevious}
               aria-label="Previous departure video"
               className="absolute left-2 top-1/2 z-40 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/30 bg-white text-primary shadow-xl transition duration-300 hover:scale-110 hover:bg-secondary sm:left-5 sm:h-12 sm:w-12"
             >
@@ -153,7 +192,7 @@ const VideoCarousel = ({
             <button
               type="button"
               data-carousel-control
-              onClick={goToNext}
+              onClick={handleNext}
               aria-label="Next departure video"
               className="absolute right-2 top-1/2 z-40 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/30 bg-white text-primary shadow-xl transition duration-300 hover:scale-110 hover:bg-secondary sm:right-5 sm:h-12 sm:w-12"
             >
@@ -191,7 +230,7 @@ const VideoCarousel = ({
                       : undefined
                   }
                   onClick={() =>
-                    goToIndex(index)
+                    handleGoToIndex(index)
                   }
                   className={cn(`
                     shrink-0 rounded-full

@@ -2,8 +2,6 @@
 
 import {
     useCallback,
-    useEffect,
-    useRef,
     useState,
 } from "react";
 
@@ -17,19 +15,28 @@ import {
 import VideoCarousel from "./VideoCarousel";
 import VideoModal from "./VideoModal";
 
-import {
-    EmptyState,
-    ErrorState,
-    LoadingState,
-} from "./VideoState";
-
 import useCarouselController from "./hooks/useCarouselController";
-import useDepartureVideos from "./hooks/useDepartureVideos";
 
 import {
     FALLBACK,
 } from "./utils/videoUtils";
 import Link from "next/link";
+import { PREDEPARTURE_VIDEO_IDS } from "@/lib/predepartureVideoData";
+
+const HOME_DEPARTURE_VIDEOS = PREDEPARTURE_VIDEO_IDS.map(
+    (youtubeId, index) => {
+        const number = String(index + 1).padStart(2, "0");
+
+        return {
+            id: youtubeId,
+            youtubeId,
+            title: `Pre-departure video ${number}`,
+            videoUrl: `https://www.youtube.com/shorts/${youtubeId}`,
+            poster: `https://img.youtube.com/vi/${youtubeId}/maxresdefault.jpg`,
+            placeholder: `https://img.youtube.com/vi/${youtubeId}/hqdefault.jpg`,
+        };
+    }
+);
 
 /* =========================================================
    RECENT DEPARTURE THUMBNAIL
@@ -47,17 +54,6 @@ function RecentDepartureThumbnail({
             video?.placeholder ||
             FALLBACK
     );
-
-    useEffect(() => {
-        setImageSrc(
-            video?.poster ||
-                video?.placeholder ||
-                FALLBACK
-        );
-    }, [
-        video?.poster,
-        video?.placeholder,
-    ]);
 
     const handleImageError =
         () => {
@@ -118,7 +114,8 @@ function RecentDepartureThumbnail({
                     "Medcity Study Abroad student departure"
                 }
                 fill
-                sizes="78px"
+                sizes="156px"
+                quality={90}
                 onError={
                     handleImageError
                 }
@@ -186,25 +183,12 @@ function RecentDepartureThumbnail({
 
 const DepartureStoriesSection =
     () => {
-        const {
-            videos,
-            loading,
-            error,
-        } =
-            useDepartureVideos();
+        const videos = HOME_DEPARTURE_VIDEOS;
 
         const [
             selectedVideo,
             setSelectedVideo,
         ] = useState(null);
-
-        const [
-            previewMuted,
-            setPreviewMuted,
-        ] = useState(true);
-
-        const previewVideoRef =
-            useRef(null);
 
         const controller =
             useCarouselController(
@@ -215,42 +199,8 @@ const DepartureStoriesSection =
             );
 
         const {
-            activeIndex,
-            hasDraggedRef,
             stopAutoplay,
         } = controller;
-
-        /* =====================================================
-           PREVIEW VIDEO
-        ===================================================== */
-
-        useEffect(() => {
-            const preview =
-                previewVideoRef.current;
-
-            if (
-                !preview ||
-                selectedVideo
-            ) {
-                return;
-            }
-
-            preview.currentTime =
-                0;
-
-            preview.muted =
-                previewMuted;
-
-            preview
-                .play()
-                .catch(
-                    () => {}
-                );
-        }, [
-            activeIndex,
-            previewMuted,
-            selectedVideo,
-        ]);
 
         /* =====================================================
            OPEN VIDEO
@@ -265,22 +215,13 @@ const DepartureStoriesSection =
                         return;
                     }
 
-                    if (
-                        hasDraggedRef.current
-                    ) {
-                        return;
-                    }
-
                     stopAutoplay();
-
-                    previewVideoRef.current?.pause();
 
                     setSelectedVideo(
                         video
                     );
                 },
                 [
-                    hasDraggedRef,
                     stopAutoplay,
                 ]
             );
@@ -294,51 +235,6 @@ const DepartureStoriesSection =
                 () => {
                     setSelectedVideo(
                         null
-                    );
-                },
-                []
-            );
-
-        /* =====================================================
-           PREVIEW SOUND
-        ===================================================== */
-
-        const togglePreviewSound =
-            useCallback(
-                (event) => {
-                    event.preventDefault();
-                    event.stopPropagation();
-
-                    setPreviewMuted(
-                        (
-                            current
-                        ) => {
-                            const next =
-                                !current;
-
-                            const preview =
-                                previewVideoRef.current;
-
-                            if (
-                                preview
-                            ) {
-                                preview.muted =
-                                    next;
-
-                                if (
-                                    !next
-                                ) {
-                                    preview
-                                        .play()
-                                        .catch(
-                                            () =>
-                                                {}
-                                        );
-                                }
-                            }
-
-                            return next;
-                        }
                     );
                 },
                 []
@@ -382,34 +278,6 @@ const DepartureStoriesSection =
 
                         image.src =
                             FALLBACK;
-                    }
-                },
-                []
-            );
-
-        /* =====================================================
-           PREVIEW ERROR
-        ===================================================== */
-
-        const handlePreviewError =
-            useCallback(
-                (event) => {
-                    const preview =
-                        event.currentTarget;
-
-                    preview.style.display =
-                        "none";
-
-                    const fallback =
-                        preview.parentElement?.querySelector(
-                            "[data-video-fallback]"
-                        );
-
-                    if (
-                        fallback
-                    ) {
-                        fallback.style.display =
-                            "block";
                     }
                 },
                 []
@@ -717,9 +585,7 @@ const DepartureStoriesSection =
                             RECENT DEPARTURES
                         ===================================== */}
 
-                        {!loading &&
-                            recentVideos.length >
-                                0 && (
+                        {recentVideos.length > 0 && (
                                 <div className="mt-8">
                                     <div
                                         className="
@@ -796,32 +662,12 @@ const DepartureStoriesSection =
                             scroll-mt-24
                         "
                     >
-                        {loading ? (
-                            <LoadingState />
-                        ) : error ? (
-                            <ErrorState
-                                message={
-                                    error
-                                }
-                            />
-                        ) : !videos.length ? (
-                            <EmptyState />
-                        ) : (
-                            <VideoCarousel
-                                videos={
-                                    videos
-                                }
-                                controller={
-                                    controller
-                                }
-                                onOpen={
-                                    openVideo
-                                }
-                                onImageError={
-                                    handleImageError
-                                }
-                            />
-                        )}
+                        <VideoCarousel
+                            videos={videos}
+                            controller={controller}
+                            onOpen={openVideo}
+                            onImageError={handleImageError}
+                        />
                     </div>
                 </div>
 
