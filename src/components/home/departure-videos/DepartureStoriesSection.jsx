@@ -29,6 +29,7 @@ import useDepartureVideos from "./hooks/useDepartureVideos";
 import {
     FALLBACK,
 } from "./utils/videoUtils";
+import Link from "next/link";
 
 /* =========================================================
    RECENT DEPARTURE THUMBNAIL
@@ -669,11 +670,10 @@ const DepartureStoriesSection =
                             and endless
                             possibilities.
                         </p>
-
+ 
                         {/* CTA */}
 
-                        <a
-                            href="#departure-videos"
+                        <Link href="/predeparture-videos"
                             className="
                                 mx-auto
                                 mt-7
@@ -711,7 +711,7 @@ const DepartureStoriesSection =
                             Watch
                             Departure
                             Videos
-                        </a>
+                        </Link>
 
                         {/* =====================================
                             RECENT DEPARTURES
