@@ -3,7 +3,7 @@ export default function FooterHeading({
 }) {
     return (
         <div
-            className="text-center sm:text-left"
+            className="text-center lg:text-left"
         >
             <h3
                 className="
@@ -18,7 +18,7 @@ export default function FooterHeading({
 
             <div
                 aria-hidden="true"
-                className="mx-auto mt-2.5 flex items-center sm:mx-0"
+                className="mx-auto mt-2.5 flex items-center lg:mx-0"
             >
                 <span
                     className="

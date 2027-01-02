@@ -7,9 +7,9 @@ import FooterServiceIcons from "./FooterServiceIcons";
 
 export default function FooterBrand() {
     return (
-        <div className="flex w-full flex-col items-center gap-8 text-center sm:items-start sm:text-left lg:max-w-md">
+        <div className="flex w-full flex-col items-center gap-8 text-center lg:items-start lg:text-left lg:max-w-md">
             {/* Left block: Logo + Description */}
-            <div className="flex w-full flex-col items-center sm:items-start">
+            <div className="flex w-full flex-col items-center lg:items-start">
                 <Link
                     href="/"
                     aria-label="Medcity Study Abroad home"
@@ -25,9 +25,9 @@ export default function FooterBrand() {
                 </Link>
 
                 {/* Accent */}
-                <div className="mt-4 flex items-center gap-2">
+                <div className="mt-4 flex items-center justify-center gap-2 lg:justify-start">
                     <span className="h-[2px] w-8 rounded-full bg-[#c01f53]" />
-                    <span className="text-[10px] font-bold uppercase tracking-[0.24em] text-white/40">
+                    <span className="text-[10px] font-bold uppercase tracking-[0.24em] text-white/50">
                         Your Global Journey
                     </span>
                 </div>

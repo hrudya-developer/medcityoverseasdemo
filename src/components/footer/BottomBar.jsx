@@ -52,7 +52,7 @@ export default function BottomBar() {
                     px-6
                     py-3
 
-                    sm:flex-row
+                    md:flex-row
                     sm:px-8
 
                     lg:px-10

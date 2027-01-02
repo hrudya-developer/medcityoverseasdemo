@@ -6,6 +6,7 @@ import FooterContact from "./FooterContact";
 import FooterExploreLinks from "./FooterExploreLinks";
 import BottomBar from "./BottomBar";
 import FooterBottom from "./FooterBottom";
+import FooterFamilyLinks from "./FooterFamilyLinks";
 
 export default function Footer() {
   return (
@@ -29,8 +30,6 @@ export default function Footer() {
         }}
       />
 
-    
-
       {/* Explore links section */}
       <div className="relative z-10">
         <FooterExploreLinks />
@@ -38,9 +37,6 @@ export default function Footer() {
 
       {/* Main footer content */}
       <div className="relative z-10 mx-auto w-full max-w-[1440px] px-5 py-12 sm:px-8 sm:py-14 lg:px-10 lg:py-16 2xl:px-12">
-      
-     
-
         <div className="relative z-10 grid grid-cols-1 gap-y-10 md:grid-cols-2 md:gap-x-10 lg:grid-cols-[1.15fr_0.8fr_1.05fr] lg:gap-x-10 xl:gap-x-14 2xl:gap-x-16">
 
           {/* Brand */}
@@ -59,6 +55,8 @@ export default function Footer() {
           </div>
         </div>
       </div>
+
+      <FooterFamilyLinks />
 
       {/* Bottom section */}
       <div className="relative z-10 border-t border-white/[0.08] bg-[#050914]/75">

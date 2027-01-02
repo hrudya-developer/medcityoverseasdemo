@@ -30,15 +30,15 @@ export default function FooterContact() {
             {/* Heading */}
            
 {/* Heading */}
-            <div className="flex w-full flex-col items-center justify-center text-center sm:items-start sm:text-left">
+            <div className="flex w-full flex-col items-center justify-center text-center lg:items-start lg:text-left">
                 <div className="mb-3 flex size-11 shrink-0 items-center justify-center rounded-xl border border-[#c01f53]/20 bg-[#c01f53]/10">
                     <MapPin className="size-5 text-[#ed7196]" />
                 </div>
 
-                <div className="flex w-full flex-col items-center justify-center text-center sm:items-start sm:text-left">
+                <div className="flex w-full flex-col items-center justify-center text-center lg:items-start lg:text-left">
                     <FooterHeading>Contact Us</FooterHeading>
 
-                    <p className="mt-1.5 w-full text-center text-[11px] leading-4 text-white/40 sm:text-left">
+                    <p className="mt-1.5 w-full text-center text-[11px] leading-4 text-white/40 lg:text-left">
                         We're always happy to help
                     </p>
                 </div>
@@ -46,7 +46,7 @@ export default function FooterContact() {
 
 
             {/* Contact details */}
-            <address className="mx-auto mt-6 grid w-full max-w-[420px] grid-cols-1 gap-3 not-italic sm:mx-0 md:max-w-none">
+            <address className="mx-auto mt-6 grid w-full max-w-[420px] grid-cols-1 gap-3 not-italic lg:mx-0 lg:max-w-none">
                 {contacts.map((contact) => {
                     const Icon = contact.icon;
 
@@ -56,7 +56,7 @@ export default function FooterContact() {
                             href={contact.href}
                             target={contact.external ? "_blank" : undefined}
                             rel={contact.external ? "noopener noreferrer" : undefined}
-                            className="group flex min-w-0 flex-col items-center gap-3 rounded-xl border border-white/[0.07] bg-white/[0.025] p-4 text-center transition-all duration-300 hover:border-[#c01f53]/30 hover:bg-white/[0.055] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c01f53] sm:flex-row sm:items-center sm:gap-4 sm:text-left"
+                            className="group flex min-w-0 flex-col items-center gap-3 rounded-xl border border-white/[0.07] bg-white/[0.025] p-4 text-center transition-all duration-300 hover:border-[#c01f53]/30 hover:bg-white/[0.055] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c01f53] lg:flex-row lg:items-center lg:gap-4 lg:text-left"
                         >
                             {/* Icon */}
                             <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-white/[0.08] bg-white/[0.05] transition-all duration-300 group-hover:border-[#c01f53]/30 group-hover:bg-[#c01f53]/10">

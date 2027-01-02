@@ -27,7 +27,9 @@ export default function FooterServiceIcons() {
                 mt-4
                 flex
                 flex-wrap
+                justify-center
                 gap-2
+                lg:justify-start
             "
         >
             {services.map((service) => {

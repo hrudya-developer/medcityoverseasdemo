@@ -1,4 +1,3 @@
-import Image from "next/image";
 import {
     ArrowDown,
     ArrowRight,
@@ -58,22 +57,6 @@ export default function PreDepartureVideosPage() {
                     bg-[#040b16]
                 "
             >
-                <Image
-                    src="/assets/pre-departure.png"
-                    alt=""
-                    fill
-                    loading="eager"
-                    sizes="100vw"
-                    className="
-                        pointer-events-none
-                        -z-20
-                        object-cover
-                        object-[72%_center]
-                        opacity-[0.1]
-                        mix-blend-screen
-                        sm:object-center
-                    "
-                />
                 <div
                     aria-hidden="true"
                     className="
